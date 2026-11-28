@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,163 +90,17 @@
           }
         },
         {
-          "id": "chtv-0c2d768867",
-          "name": "Han Yu vs Shasha Liu | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0c2d768867",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0c2d768867",
-                  "name": "Han Yu vs Shasha Liu",
-                  "streams": [
-                    {
-                      "id": "st-0c2d768867",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0c2d768867",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10728/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "san-antonio",
-            "team_a": "Han Yu",
-            "team_b": "Shasha Liu",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795884548735_Screenshot%202026-11-28%20234900.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795884566532_Screenshot%202026-11-28%20234919.png",
-            "time": "00:30:00",
-            "date": "29/11",
-            "blv": "Kèn Kèn",
-            "is_live": true,
-            "time_sort": 1795887000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0c2d768867_34eb5ea2_20261129.png?v=34eb5ea2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-7cdc8fae10",
-          "name": "Team USA vs Team Europe | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7cdc8fae10",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7cdc8fae10",
-                  "name": "Team USA vs Team Europe",
-                  "streams": [
-                    {
-                      "id": "st-7cdc8fae10",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7cdc8fae10",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10723/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Mosconi CUP",
-            "team_a": "Team USA",
-            "team_b": "Team Europe",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795883863643_Screenshot%202026-11-28%20233736.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795883886776_Screenshot%202026-11-28%20233759.png",
-            "time": "01:00:00",
-            "date": "29/11",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1795888800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7cdc8fae10_3b2d6740_20261129.png?v=3b2d6740",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-fd9de3fc6d",
-          "name": "Fedor Gorst vs Francisco Sánchez Ruiz | 02:00 29/11 | GIÀNG A PHỌ",
+          "name": "Fedor Gorst vs Francisco Sánchez Ruiz | GIÀNG A PHỌ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -295,7 +149,7 @@
             "time": "02:00:00",
             "date": "29/11",
             "blv": "GIÀNG A PHỌ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1795892400,
             "cate_type": "billiards"
           },
