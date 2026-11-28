@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-bc20f55fd7",
-          "name": "Man United vs Brentford | VÁNG",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bc20f55fd7",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-bc20f55fd7",
-                  "name": "Man United vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-bc20f55fd7",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bc20f55fd7",
-                          "name": "VÁNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10706/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Man United",
-            "team_b": "Brentford",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795858460376_Screenshot%202026-11-28%20163408.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795858489728_Screenshot%202026-11-28%20163443.png",
-            "time": "22:00:00",
-            "date": "28/11",
-            "blv": "VÁNG",
-            "is_live": true,
-            "time_sort": 1795878000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bc20f55fd7_118d9e28_20261128.png?v=118d9e28",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-52d67d910e",
           "name": "quang con va uỷen nhi vs tung kêu hoa vit | Thập Cẩm",
           "type": "single",
@@ -237,16 +164,16 @@
         },
         {
           "id": "chtv-1cc34f4da4",
-          "name": "Xin-Yu Hong vs Pia Filler | 23:31 28/11 | BÚN CHÓ",
+          "name": "Xin-Yu Hong vs Pia Filler | BÚN CHÓ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -295,7 +222,7 @@
             "time": "23:31:00",
             "date": "28/11",
             "blv": "BÚN CHÓ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1795883460,
             "cate_type": "billiards"
           },
