@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,38 +163,38 @@
           }
         },
         {
-          "id": "chtv-73c6fa731a",
-          "name": "Inter Milan vs Genoa CFC | 02:45 29/11",
+          "id": "chtv-1f5a42283e",
+          "name": "Wojciech Szewczyk vs Aloysius Yapp | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-73c6fa731a",
+              "id": "src-1f5a42283e",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-73c6fa731a",
-                  "name": "Inter Milan vs Genoa CFC",
+                  "id": "ct-1f5a42283e",
+                  "name": "Wojciech Szewczyk vs Aloysius Yapp",
                   "streams": [
                     {
-                      "id": "st-73c6fa731a",
+                      "id": "st-1f5a42283e",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-73c6fa731a",
-                          "name": "Stream",
+                          "id": "lnk-1f5a42283e",
+                          "name": "Thập Cẩm",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10708/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10729/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -214,23 +214,23 @@
             }
           ],
           "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Inter Milan",
-            "team_b": "Genoa CFC",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795859076690_Screenshot%202026-11-28%20164431.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795859113296_Screenshot%202026-11-28%20164507.png",
-            "time": "02:45:00",
+            "league": "𝗦𝗲𝗺𝗶 𝗳𝗶𝗻𝗮𝗹 𝗯𝘆 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗧𝗩",
+            "team_a": "Wojciech Szewczyk",
+            "team_b": "Aloysius Yapp",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795891552708_Aloysius%20Yapp.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795891554891_Aloysius%20Yapp.png",
+            "time": "03:00:00",
             "date": "29/11",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1795895100,
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1795896000,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-73c6fa731a_2a1f2904_20261129.png?v=2a1f2904",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1f5a42283e_8880f8e2_20261129.png?v=8880f8e2",
             "width": 1600,
             "height": 1200
           }
@@ -309,6 +309,79 @@
           }
         },
         {
+          "id": "chtv-73c6fa731a",
+          "name": "Inter Milan vs Genoa CFC | 02:45 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-73c6fa731a",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-73c6fa731a",
+                  "name": "Inter Milan vs Genoa CFC",
+                  "streams": [
+                    {
+                      "id": "st-73c6fa731a",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-73c6fa731a",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10708/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Inter Milan",
+            "team_b": "Genoa CFC",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795859076690_Screenshot%202026-11-28%20164431.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795859113296_Screenshot%202026-11-28%20164507.png",
+            "time": "02:45:00",
+            "date": "29/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795895100,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-73c6fa731a_2a1f2904_20261129.png?v=2a1f2904",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-cc2daa43f6",
           "name": "Albin Ouschan vs Hsieh Chia Chen | 03:00 29/11",
           "type": "single",
@@ -382,8 +455,8 @@
           }
         },
         {
-          "id": "chtv-1f5a42283e",
-          "name": "Wojciech Szewczyk vs Aloysius Yapp | 03:00 29/11 | Thập Cẩm",
+          "id": "chtv-34f98a7d0f",
+          "name": "Real Madrid vs Alaves | 03:00 29/11",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -397,23 +470,23 @@
           ],
           "sources": [
             {
-              "id": "src-1f5a42283e",
+              "id": "src-34f98a7d0f",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-1f5a42283e",
-                  "name": "Wojciech Szewczyk vs Aloysius Yapp",
+                  "id": "ct-34f98a7d0f",
+                  "name": "Real Madrid vs Alaves",
                   "streams": [
                     {
-                      "id": "st-1f5a42283e",
+                      "id": "st-34f98a7d0f",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-1f5a42283e",
-                          "name": "Thập Cẩm",
+                          "id": "lnk-34f98a7d0f",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10729/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10710/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -433,14 +506,14 @@
             }
           ],
           "org_metadata": {
-            "league": "𝗦𝗲𝗺𝗶 𝗳𝗶𝗻𝗮𝗹 𝗯𝘆 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗧𝗩",
-            "team_a": "Wojciech Szewczyk",
-            "team_b": "Aloysius Yapp",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795891552708_Aloysius%20Yapp.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795891554891_Aloysius%20Yapp.png",
+            "league": "bóng bánh",
+            "team_a": "Real Madrid",
+            "team_b": "Alaves",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795859442618_Screenshot%202026-11-28%20165036.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795859471817_Screenshot%202026-11-28%20165106.png",
             "time": "03:00:00",
             "date": "29/11",
-            "blv": "Thập Cẩm",
+            "blv": "",
             "is_live": false,
             "time_sort": 1795896000,
             "cate_type": "billiards"
@@ -449,7 +522,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1f5a42283e_8880f8e2_20261129.png?v=8880f8e2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-34f98a7d0f_fe927d75_20261129.png?v=fe927d75",
             "width": 1600,
             "height": 1200
           }
@@ -523,79 +596,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-307aa40f6c_f9c55edf_20261129.png?v=f9c55edf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-34f98a7d0f",
-          "name": "Real Madrid vs Alaves | 03:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-34f98a7d0f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-34f98a7d0f",
-                  "name": "Real Madrid vs Alaves",
-                  "streams": [
-                    {
-                      "id": "st-34f98a7d0f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-34f98a7d0f",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10710/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Real Madrid",
-            "team_b": "Alaves",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795859442618_Screenshot%202026-11-28%20165036.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795859471817_Screenshot%202026-11-28%20165106.png",
-            "time": "03:00:00",
-            "date": "29/11",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1795896000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-34f98a7d0f_fe927d75_20261129.png?v=fe927d75",
             "width": 1600,
             "height": 1200
           }
