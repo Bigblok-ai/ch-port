@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-38e21c3d86",
-          "name": "PBS Filler / Zielinski vs PBS Han Yu / Wu KL | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-38e21c3d86",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-38e21c3d86",
-                  "name": "PBS Filler / Zielinski vs PBS Han Yu / Wu KL",
-                  "streams": [
-                    {
-                      "id": "st-38e21c3d86",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-38e21c3d86",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10718/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "san-antonio",
-            "team_a": "PBS Filler / Zielinski",
-            "team_b": "PBS Han Yu / Wu KL",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795876630521_Screenshot%202026-11-27%20215836.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795876634733_Screenshot%202026-11-27%20215850.png",
-            "time": "21:37:00",
-            "date": "28/11",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1795876620,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-38e21c3d86_3ddebf99_20261128.png?v=3ddebf99",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-bc20f55fd7",
           "name": "Man United vs Brentford | VÁNG",
@@ -742,6 +669,225 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-34f98a7d0f_fe927d75_20261128.png?v=fe927d75",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-307aa40f6c",
+          "name": "Gorst/styer vs Joshua Filler/David Alcaide | 03:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-307aa40f6c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-307aa40f6c",
+                  "name": "Gorst/styer vs Joshua Filler/David Alcaide",
+                  "streams": [
+                    {
+                      "id": "st-307aa40f6c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-307aa40f6c",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10725/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Mosconi CUP",
+            "team_a": "Gorst/styer",
+            "team_b": "Joshua Filler/David Alcaide",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795884064309_Screenshot%202026-11-24%20211823.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795884113468_Screenshot%202026-11-28%20234146.png",
+            "time": "03:00:00",
+            "date": "29/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795896000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-307aa40f6c_f9c55edf_20261128.png?v=f9c55edf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-de12d689ec",
+          "name": "Justin Bergman vs Jayson Shaw | 04:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-de12d689ec",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-de12d689ec",
+                  "name": "Justin Bergman vs Jayson Shaw",
+                  "streams": [
+                    {
+                      "id": "st-de12d689ec",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-de12d689ec",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10726/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Mosconi CUP",
+            "team_a": "Justin Bergman",
+            "team_b": "Jayson Shaw",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795884162286_Screenshot%202026-11-28%20234235.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795884195586_Screenshot%202026-11-28%20234308.png",
+            "time": "04:00:00",
+            "date": "29/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795899600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-de12d689ec_2a861701_20261128.png?v=2a861701",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3d6654485b",
+          "name": "SVB/Skyler vs PECELJ/FSR | 05:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3d6654485b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3d6654485b",
+                  "name": "SVB/Skyler vs PECELJ/FSR",
+                  "streams": [
+                    {
+                      "id": "st-3d6654485b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3d6654485b",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10727/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Mosconi CUP",
+            "team_a": "SVB/Skyler",
+            "team_b": "PECELJ/FSR",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795884228539_Screenshot%202026-11-24%20211823.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795884303733_Screenshot%202026-11-28%20234448.png",
+            "time": "05:00:00",
+            "date": "29/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795903200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3d6654485b_2a5b9ca1_20261128.png?v=2a5b9ca1",
             "width": 1600,
             "height": 1200
           }
