@@ -526,6 +526,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-1e269a1d5e",
+          "name": "Dortmund vs Leverkusen | 01:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1e269a1d5e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-1e269a1d5e",
+                  "name": "Dortmund vs Leverkusen",
+                  "streams": [
+                    {
+                      "id": "st-1e269a1d5e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1e269a1d5e",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10748/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Dortmund",
+            "team_b": "Leverkusen",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795944486998_Screenshot%202026-11-29%20162759.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795944515366_Screenshot%202026-11-29%20162827.png",
+            "time": "01:30:00",
+            "date": "30/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795977000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1e269a1d5e_dab45c1a_20261129.png?v=dab45c1a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
