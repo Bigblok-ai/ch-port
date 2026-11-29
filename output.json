@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -236,38 +236,38 @@
           }
         },
         {
-          "id": "chtv-c5e34b0aa3",
-          "name": "Sunderland vs Tottenham | 21:05 29/11",
+          "id": "chtv-f5c3871164",
+          "name": "Hiếu Ken vs Quốc Triệu | GIÀNG A PHỌ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-c5e34b0aa3",
+              "id": "src-f5c3871164",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-c5e34b0aa3",
-                  "name": "Sunderland vs Tottenham",
+                  "id": "ct-f5c3871164",
+                  "name": "Hiếu Ken vs Quốc Triệu",
                   "streams": [
                     {
-                      "id": "st-c5e34b0aa3",
+                      "id": "st-f5c3871164",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-c5e34b0aa3",
-                          "name": "Stream",
+                          "id": "lnk-f5c3871164",
+                          "name": "GIÀNG A PHỌ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10744/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10754/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -287,23 +287,23 @@
             }
           ],
           "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Sunderland",
-            "team_b": "Tottenham",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795944111188_Screenshot%202026-11-29%20162143.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795944141042_Screenshot%202026-11-29%20162213.png",
-            "time": "21:05:00",
+            "league": "VOLUME OPEN POOL CHAMPIONSHIP",
+            "team_a": "Hiếu Ken",
+            "team_b": "Quốc Triệu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795959692543_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795959694806_Screenshot%202026-11-19%20180418.png",
+            "time": "20:41:00",
             "date": "29/11",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1795961100,
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1795959660,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c5e34b0aa3_0f2bea2b_20261129.png?v=0f2bea2b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f5c3871164_a0ea4da4_20261129.png?v=a0ea4da4",
             "width": 1600,
             "height": 1200
           }
@@ -377,6 +377,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e02d034a9a_6ba390d0_20261129.png?v=6ba390d0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c5e34b0aa3",
+          "name": "Sunderland vs Tottenham | 21:05 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c5e34b0aa3",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c5e34b0aa3",
+                  "name": "Sunderland vs Tottenham",
+                  "streams": [
+                    {
+                      "id": "st-c5e34b0aa3",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c5e34b0aa3",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10744/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Sunderland",
+            "team_b": "Tottenham",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795944111188_Screenshot%202026-11-29%20162143.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795944141042_Screenshot%202026-11-29%20162213.png",
+            "time": "21:05:00",
+            "date": "29/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795961100,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c5e34b0aa3_0f2bea2b_20261129.png?v=0f2bea2b",
             "width": 1600,
             "height": 1200
           }
@@ -596,6 +669,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1e269a1d5e_dab45c1a_20261129.png?v=dab45c1a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ea66f47235",
+          "name": "Como 1907 vs Juventus | 02:45 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ea66f47235",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ea66f47235",
+                  "name": "Como 1907 vs Juventus",
+                  "streams": [
+                    {
+                      "id": "st-ea66f47235",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ea66f47235",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10747/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Como 1907",
+            "team_b": "Juventus",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795944393267_Screenshot%202026-11-29%20162625.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795944427501_Screenshot%202026-11-29%20162659.png",
+            "time": "02:45:00",
+            "date": "30/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795981500,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ea66f47235_f8c3c32b_20261129.png?v=f8c3c32b",
             "width": 1600,
             "height": 1200
           }
