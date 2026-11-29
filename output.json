@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fd655f8573_3f272bf7_20261129.png?v=3f272bf7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0365990177",
+          "name": "MARK RYAN HIDALGO vs HENRICK DOGUELIS | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0365990177",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0365990177",
+                  "name": "MARK RYAN HIDALGO vs HENRICK DOGUELIS",
+                  "streams": [
+                    {
+                      "id": "st-0365990177",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0365990177",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10763/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "MARK RYAN HIDALGO",
+            "team_b": "HENRICK DOGUELIS",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795970027366_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795970029409_Screenshot%202026-11-24%20165734.png",
+            "time": "23:33:00",
+            "date": "29/11",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1795969980,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0365990177_25a96a01_20261129.png?v=25a96a01",
             "width": 1600,
             "height": 1200
           }
