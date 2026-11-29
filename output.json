@@ -17,6 +17,79 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "chtv-1a45fdd9b4",
+          "name": "Đỗ Thế Kiên vs Lô Văn Xuân | 09:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1a45fdd9b4",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-1a45fdd9b4",
+                  "name": "Đỗ Thế Kiên vs Lô Văn Xuân",
+                  "streams": [
+                    {
+                      "id": "st-1a45fdd9b4",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1a45fdd9b4",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10735/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🏆 Tứ kết – Pool 10 bi nam",
+            "team_a": "Đỗ Thế Kiên",
+            "team_b": "Lô Văn Xuân",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1778587777808_Screenshot%202026-05-12%20190932.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1765348908885_t%E1%BA%A3i%20xu%E1%BB%91ng.png",
+            "time": "09:00:00",
+            "date": "29/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795917600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1a45fdd9b4_af069bf3_20261129.png?v=af069bf3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-bac4796977",
           "name": "Dương Quốc Hoàng vs Lâm Hoàng Minh | 09:00 29/11",
           "type": "single",
