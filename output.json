@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -236,38 +236,38 @@
           }
         },
         {
-          "id": "chtv-c5e34b0aa3",
-          "name": "Sunderland vs Tottenham | 21:05 29/11",
+          "id": "chtv-fac5eb7c37",
+          "name": "THIỆN TRẮNG vs ĐÌNH ĐẠT | BÚN CHÓ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-c5e34b0aa3",
+              "id": "src-fac5eb7c37",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-c5e34b0aa3",
-                  "name": "Sunderland vs Tottenham",
+                  "id": "ct-fac5eb7c37",
+                  "name": "THIỆN TRẮNG vs ĐÌNH ĐẠT",
                   "streams": [
                     {
-                      "id": "st-c5e34b0aa3",
+                      "id": "st-fac5eb7c37",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-c5e34b0aa3",
-                          "name": "Stream",
+                          "id": "lnk-fac5eb7c37",
+                          "name": "BÚN CHÓ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10744/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10753/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -287,23 +287,23 @@
             }
           ],
           "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Sunderland",
-            "team_b": "Tottenham",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795944111188_Screenshot%202026-11-29%20162143.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795944141042_Screenshot%202026-11-29%20162213.png",
-            "time": "21:05:00",
+            "league": "GIẢI YOLO 9 BALL ALLSTAR 2026",
+            "team_a": "THIỆN TRẮNG",
+            "team_b": "ĐÌNH ĐẠT",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795956824928_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795956827151_Screenshot%202026-11-19%20180418.png",
+            "time": "19:53:00",
             "date": "29/11",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1795961100,
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1795956780,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c5e34b0aa3_0f2bea2b_20261129.png?v=0f2bea2b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fac5eb7c37_8815a99e_20261129.png?v=8815a99e",
             "width": 1600,
             "height": 1200
           }
@@ -377,6 +377,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e02d034a9a_6ba390d0_20261129.png?v=6ba390d0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c5e34b0aa3",
+          "name": "Sunderland vs Tottenham | 21:05 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c5e34b0aa3",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c5e34b0aa3",
+                  "name": "Sunderland vs Tottenham",
+                  "streams": [
+                    {
+                      "id": "st-c5e34b0aa3",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c5e34b0aa3",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10744/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Sunderland",
+            "team_b": "Tottenham",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795944111188_Screenshot%202026-11-29%20162143.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795944141042_Screenshot%202026-11-29%20162213.png",
+            "time": "21:05:00",
+            "date": "29/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795961100,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c5e34b0aa3_0f2bea2b_20261129.png?v=0f2bea2b",
             "width": 1600,
             "height": 1200
           }
