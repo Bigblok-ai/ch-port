@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-7dbe0e44bb",
-          "name": "WOODWORD/BERGMAN vs PECELJ/ALCAIDE | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7dbe0e44bb",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7dbe0e44bb",
-                  "name": "WOODWORD/BERGMAN vs PECELJ/ALCAIDE",
-                  "streams": [
-                    {
-                      "id": "st-7dbe0e44bb",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7dbe0e44bb",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10785/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Mosconi CUP",
-            "team_a": "WOODWORD/BERGMAN",
-            "team_b": "PECELJ/ALCAIDE",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796055421243_Screenshot%202026-11-30%20231652.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796055459418_Screenshot%202026-11-30%20231734.png",
-            "time": "04:00:00",
-            "date": "01/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1796072400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7dbe0e44bb_87aa3c68_20261201.png?v=87aa3c68",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-3b6ab85194",
           "name": "Fedor Gorst vs Jayson Shaw | 05:00 01/12 | GIÀNG A PHỌ",
