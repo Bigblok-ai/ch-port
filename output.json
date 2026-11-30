@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-d105a9ab29",
-          "name": "ĐÌNH HỮU vs KIÊN K CƠ | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d105a9ab29",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-d105a9ab29",
-                  "name": "ĐÌNH HỮU vs KIÊN K CƠ",
-                  "streams": [
-                    {
-                      "id": "st-d105a9ab29",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d105a9ab29",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10767/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "toptop",
-            "team_a": "ĐÌNH HỮU",
-            "team_b": "KIÊN K CƠ",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796019743643_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796019813516_Vi%E1%BB%87t%20Nam.png",
-            "time": "12:22:00",
-            "date": "30/11",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1796016120,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d105a9ab29_04fd3c40_20261130.png?v=04fd3c40",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-1138f1aa87",
           "name": "Dũng Lợn vs Cường chậm chạp | Bỉm Sữa",
