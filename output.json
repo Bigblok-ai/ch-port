@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -231,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-80adb40adf_d8b90ce7_20261130.png?v=d8b90ce7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0f475dc308",
+          "name": "TATA CDO vs DOKLOY CEBU | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0f475dc308",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0f475dc308",
+                  "name": "TATA CDO vs DOKLOY CEBU",
+                  "streams": [
+                    {
+                      "id": "st-0f475dc308",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0f475dc308",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10777/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "TATA CDO",
+            "team_b": "DOKLOY CEBU",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796043143930_Philippines.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796043144212_Philippines.png",
+            "time": "19:52:00",
+            "date": "30/11",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1796043120,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f475dc308_d8a71203_20261130.png?v=d8a71203",
             "width": 1600,
             "height": 1200
           }
