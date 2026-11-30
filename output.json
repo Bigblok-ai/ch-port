@@ -88,6 +88,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-77c0257817",
+          "name": "Lecce vs Atalanta | 00:30 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-77c0257817",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-77c0257817",
+                  "name": "Lecce vs Atalanta",
+                  "streams": [
+                    {
+                      "id": "st-77c0257817",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-77c0257817",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10771/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Lecce",
+            "team_b": "Atalanta",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796032056204_Screenshot%202026-11-30%20164729.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796032080031_Screenshot%202026-11-30%20164753.png",
+            "time": "00:30:00",
+            "date": "01/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796059800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-77c0257817_bb2234b4_20261130.png?v=bb2234b4",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
