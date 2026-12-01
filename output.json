@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fe951765f9_f3d2bb1c_20261201.png?v=f3d2bb1c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-4c95f89318",
+          "name": "Phương Nam vs Đình Hữu | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4c95f89318",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4c95f89318",
+                  "name": "Phương Nam vs Đình Hữu",
+                  "streams": [
+                    {
+                      "id": "st-4c95f89318",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4c95f89318",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10792/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CHOANGTV",
+            "team_a": "Phương Nam",
+            "team_b": "Đình Hữu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796103181004_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796103180670_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:00:00",
+            "date": "01/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1796104800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4c95f89318_3471b032_20261201.png?v=3471b032",
             "width": 1600,
             "height": 1200
           }
@@ -164,16 +237,16 @@
         },
         {
           "id": "chtv-d8147d2b34",
-          "name": "HẢO HẢO vs HIẾU (7-8) | 14:40 01/12 | Kèn Kèn",
+          "name": "HẢO HẢO vs HIẾU (7-8) | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -222,7 +295,7 @@
             "time": "14:40:00",
             "date": "01/12",
             "blv": "Kèn Kèn",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1796110800,
             "cate_type": "billiards"
           },
