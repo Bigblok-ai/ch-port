@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f41879483d_d1374035_20261201.png?v=d1374035",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-cdc78ed73b",
+          "name": "ROLAND GARCIA vs ASSIS ADO TADIQUE | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cdc78ed73b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-cdc78ed73b",
+                  "name": "ROLAND GARCIA vs ASSIS ADO TADIQUE",
+                  "streams": [
+                    {
+                      "id": "st-cdc78ed73b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cdc78ed73b",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10798/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "ROLAND GARCIA",
+            "team_b": "ASSIS ADO TADIQUE",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796121272758_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796121275267_Screenshot%202026-11-24%20165734.png",
+            "time": "17:34:00",
+            "date": "01/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1796121240,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-cdc78ed73b_3d68e93a_20261201.png?v=3d68e93a",
             "width": 1600,
             "height": 1200
           }
