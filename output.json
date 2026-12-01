@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-4c95f89318",
-          "name": "Phương Nam vs Đình Hữu | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4c95f89318",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4c95f89318",
-                  "name": "Phương Nam vs Đình Hữu",
-                  "streams": [
-                    {
-                      "id": "st-4c95f89318",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4c95f89318",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10792/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "CHOANGTV",
-            "team_a": "Phương Nam",
-            "team_b": "Đình Hữu",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796103181004_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796103180670_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:00:00",
-            "date": "01/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1796104800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4c95f89318_3471b032_20261201.png?v=3471b032",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-cdc78ed73b",
           "name": "ROLAND GARCIA vs ASSIS ADO TADIQUE | Thập Cẩm",
           "type": "single",
@@ -456,16 +383,16 @@
         },
         {
           "id": "chtv-c2599a2005",
-          "name": "sean vs harold | 19:50 01/12 | Tào A Man",
+          "name": "sean vs harold | Tào A Man",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -514,7 +441,7 @@
             "time": "19:50:00",
             "date": "01/12",
             "blv": "Tào A Man",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1796129400,
             "cate_type": "billiards"
           },
@@ -523,6 +450,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c2599a2005_ccd83f9c_20261201.png?v=ccd83f9c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-7cbc6601ce",
+          "name": "JERICO BANARES vs MICHAEL FELICIANO | 19:53 01/12 | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7cbc6601ce",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7cbc6601ce",
+                  "name": "JERICO BANARES vs MICHAEL FELICIANO",
+                  "streams": [
+                    {
+                      "id": "st-7cbc6601ce",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7cbc6601ce",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10804/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UNDERGROUND KINGS",
+            "team_a": "JERICO BANARES",
+            "team_b": "MICHAEL FELICIANO",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796129556683_Screenshot%202026-12-01%20195230.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796129589874_Screenshot%202026-12-01%20195304.png",
+            "time": "19:53:00",
+            "date": "01/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": false,
+            "time_sort": 1796129580,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7cbc6601ce_df89e81f_20261201.png?v=df89e81f",
             "width": 1600,
             "height": 1200
           }
