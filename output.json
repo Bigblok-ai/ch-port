@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-d8147d2b34",
+          "name": "HẢO HẢO vs HIẾU (7-8) | 14:40 01/12 | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d8147d2b34",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d8147d2b34",
+                  "name": "HẢO HẢO vs HIẾU (7-8)",
+                  "streams": [
+                    {
+                      "id": "st-d8147d2b34",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d8147d2b34",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10793/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "TOPTOP",
+            "team_a": "HẢO HẢO",
+            "team_b": "HIẾU (7-8)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796110802819_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796110802793_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:40:00",
+            "date": "01/12",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1796110800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d8147d2b34_6953df12_20261201.png?v=6953df12",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
