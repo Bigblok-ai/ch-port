@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-7cbc6601ce",
-          "name": "JERICO BANARES vs MICHAEL FELICIANO | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7cbc6601ce",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7cbc6601ce",
-                  "name": "JERICO BANARES vs MICHAEL FELICIANO",
-                  "streams": [
-                    {
-                      "id": "st-7cbc6601ce",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7cbc6601ce",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10804/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UNDERGROUND KINGS",
-            "team_a": "JERICO BANARES",
-            "team_b": "MICHAEL FELICIANO",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796129556683_Screenshot%202026-12-01%20195230.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796129589874_Screenshot%202026-12-01%20195304.png",
-            "time": "19:53:00",
-            "date": "01/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1796129580,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7cbc6601ce_df89e81f_20261201.png?v=df89e81f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-4aa3bfbca1",
           "name": "WANING SURIGAO vs VANNIE CARBON (9-10 up) | BÚN CHÓ",
