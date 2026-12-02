@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-6122c37f0d",
+          "name": "ĐiChây MaNát vs PHƯƠNG NAM | 19:00 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6122c37f0d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-6122c37f0d",
+                  "name": "ĐiChây MaNát vs PHƯƠNG NAM",
+                  "streams": [
+                    {
+                      "id": "st-6122c37f0d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6122c37f0d",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10813/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗗𝗔̣𝗜 𝗖𝗛𝗜𝗘̂́𝗡 𝗩𝗜𝗘̣̂𝗧 – 𝗣𝗛𝗜:",
+            "team_a": "ĐiChây MaNát",
+            "team_b": "PHƯƠNG NAM",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796190457601_images%20(8).jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796190466416_577611155_3861883080775932_7114663175609467453_n.jpg",
+            "time": "19:00:00",
+            "date": "02/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796212800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6122c37f0d_df89251d_20261202.png?v=df89251d",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
