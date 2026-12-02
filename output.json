@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-5e4b56f0d0",
-          "name": "Newcastle vs Manchester United | VÁNG",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5e4b56f0d0",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-5e4b56f0d0",
-                  "name": "Newcastle vs Manchester United",
-                  "streams": [
-                    {
-                      "id": "st-5e4b56f0d0",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5e4b56f0d0",
-                          "name": "VÁNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10823/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Newcastle",
-            "team_b": "Manchester United",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796204270724_Screenshot%202026-12-02%20163744.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796204310680_Screenshot%202026-12-02%20163824.png",
-            "time": "03:15:00",
-            "date": "03/12",
-            "blv": "VÁNG",
-            "is_live": true,
-            "time_sort": 1796242500,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5e4b56f0d0_034eafc4_20261203.png?v=034eafc4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-79ceb4d914",
           "name": "Aston Villa vs Everton | 03:15 03/12",
