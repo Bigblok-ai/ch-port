@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -236,6 +236,79 @@
           }
         },
         {
+          "id": "chtv-51822fda13",
+          "name": "Harry Vergara vs Michael Quinay | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-51822fda13",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-51822fda13",
+                  "name": "Harry Vergara vs Michael Quinay",
+                  "streams": [
+                    {
+                      "id": "st-51822fda13",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-51822fda13",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10833/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "Harry Vergara",
+            "team_b": "Michael Quinay",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796220694681_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796220696485_Screenshot%202026-11-24%20165734.png",
+            "time": "21:11:00",
+            "date": "02/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1796220660,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-51822fda13_2bffd68d_20261202.png?v=2bffd68d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-4fe13ff577",
           "name": "Sociedad vs Real Madrid | 01:00 03/12",
           "type": "single",
@@ -382,6 +455,79 @@
           }
         },
         {
+          "id": "chtv-3d4ce279e0",
+          "name": "Man City vs Leeds United | 02:30 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3d4ce279e0",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3d4ce279e0",
+                  "name": "Man City vs Leeds United",
+                  "streams": [
+                    {
+                      "id": "st-3d4ce279e0",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3d4ce279e0",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10820/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Man City",
+            "team_b": "Leeds United",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796204013158_Screenshot%202026-12-02%20163326.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796204042838_Screenshot%202026-12-02%20163356.png",
+            "time": "02:30:00",
+            "date": "03/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796239800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3d4ce279e0_89e4bdce_20261202.png?v=89e4bdce",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-8fc13783f2",
           "name": "Chelsea vs Crystal Palace | 02:30 03/12",
           "type": "single",
@@ -455,8 +601,8 @@
           }
         },
         {
-          "id": "chtv-3d4ce279e0",
-          "name": "Man City vs Leeds United | 02:30 03/12",
+          "id": "chtv-79ceb4d914",
+          "name": "Aston Villa vs Everton | 03:15 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -470,23 +616,23 @@
           ],
           "sources": [
             {
-              "id": "src-3d4ce279e0",
+              "id": "src-79ceb4d914",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-3d4ce279e0",
-                  "name": "Man City vs Leeds United",
+                  "id": "ct-79ceb4d914",
+                  "name": "Aston Villa vs Everton",
                   "streams": [
                     {
-                      "id": "st-3d4ce279e0",
+                      "id": "st-79ceb4d914",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-3d4ce279e0",
+                          "id": "lnk-79ceb4d914",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10820/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10821/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -507,22 +653,168 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Man City",
-            "team_b": "Leeds United",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796204013158_Screenshot%202026-12-02%20163326.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796204042838_Screenshot%202026-12-02%20163356.png",
-            "time": "02:30:00",
+            "team_a": "Aston Villa",
+            "team_b": "Everton",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796204092810_Screenshot%202026-12-02%20163446.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796204116853_Screenshot%202026-12-02%20163510.png",
+            "time": "03:15:00",
             "date": "03/12",
             "blv": "",
             "is_live": false,
-            "time_sort": 1796239800,
+            "time_sort": 1796242500,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3d4ce279e0_89e4bdce_20261202.png?v=89e4bdce",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-79ceb4d914_e90852f3_20261202.png?v=e90852f3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-5e4b56f0d0",
+          "name": "Newcastle vs Manchester United | 03:15 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5e4b56f0d0",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5e4b56f0d0",
+                  "name": "Newcastle vs Manchester United",
+                  "streams": [
+                    {
+                      "id": "st-5e4b56f0d0",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5e4b56f0d0",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10823/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Newcastle",
+            "team_b": "Manchester United",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796204270724_Screenshot%202026-12-02%20163744.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796204310680_Screenshot%202026-12-02%20163824.png",
+            "time": "03:15:00",
+            "date": "03/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796242500,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5e4b56f0d0_034eafc4_20261202.png?v=034eafc4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-be20c0f1ec",
+          "name": "Brentford vs Arsenal | 03:15 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-be20c0f1ec",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-be20c0f1ec",
+                  "name": "Brentford vs Arsenal",
+                  "streams": [
+                    {
+                      "id": "st-be20c0f1ec",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-be20c0f1ec",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10822/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Brentford",
+            "team_b": "Arsenal",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796204165674_Screenshot%202026-12-02%20163600.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796204206434_Screenshot%202026-12-02%20163640.png",
+            "time": "03:15:00",
+            "date": "03/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796242500,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-be20c0f1ec_bae3e8d4_20261202.png?v=bae3e8d4",
             "width": 1600,
             "height": 1200
           }
