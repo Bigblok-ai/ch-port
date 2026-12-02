@@ -818,6 +818,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-0116b4bb8d",
+          "name": "Barcelona vs Atletico Madrid | 03:30 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0116b4bb8d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0116b4bb8d",
+                  "name": "Barcelona vs Atletico Madrid",
+                  "streams": [
+                    {
+                      "id": "st-0116b4bb8d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0116b4bb8d",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10825/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Barcelona",
+            "team_b": "Atletico Madrid",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796204462344_Screenshot%202026-12-02%20164056.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796204499962_Screenshot%202026-12-02%20164133.png",
+            "time": "03:30:00",
+            "date": "03/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796243400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0116b4bb8d_1146889c_20261202.png?v=1146889c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
