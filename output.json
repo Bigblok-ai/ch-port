@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-dc12b216ee",
-          "name": "ĐÌNH HỮU vs XUÂN NA | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-dc12b216ee",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-dc12b216ee",
-                  "name": "ĐÌNH HỮU vs XUÂN NA",
-                  "streams": [
-                    {
-                      "id": "st-dc12b216ee",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-dc12b216ee",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10826/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "toptop game 3",
-            "team_a": "ĐÌNH HỮU",
-            "team_b": "XUÂN NA",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796189662846_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796189662584_Vi%E1%BB%87t%20Nam.png",
-            "time": "17:00:00",
-            "date": "02/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1796205600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dc12b216ee_cb77a3d8_20261202.png?v=cb77a3d8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-a3c2299ecc",
           "name": "JIM2X GRACIA vs PATANI CEBU | Kèn Kèn",
           "type": "single",
@@ -231,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3c2299ecc_3cc2b705_20261202.png?v=3cc2b705",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-082bf770b7",
+          "name": "ĐÌNH HỮU vs XUÂN NA | 18:40 02/12 | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-082bf770b7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-082bf770b7",
+                  "name": "ĐÌNH HỮU vs XUÂN NA",
+                  "streams": [
+                    {
+                      "id": "st-082bf770b7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-082bf770b7",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10829/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "toptop game 5",
+            "team_a": "ĐÌNH HỮU",
+            "team_b": "XUÂN NA",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796189662846_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796189662584_Vi%E1%BB%87t%20Nam.png",
+            "time": "18:40:00",
+            "date": "02/12",
+            "blv": "BÚN CHÓ",
+            "is_live": false,
+            "time_sort": 1796211600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-082bf770b7_cb77a3d8_20261202.png?v=cb77a3d8",
             "width": 1600,
             "height": 1200
           }
