@@ -11,11 +11,157 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-a17f0e4f6d",
+          "name": "Đãng BN vs Duy Đinh | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a17f0e4f6d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a17f0e4f6d",
+                  "name": "Đãng BN vs Duy Đinh",
+                  "streams": [
+                    {
+                      "id": "st-a17f0e4f6d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a17f0e4f6d",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10859/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 𝗩𝟰 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "Đãng BN",
+            "team_b": "Duy Đinh",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796267007668_Screenshot%202026-12-03%20100322.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796266988176_Screenshot%202026-12-03%20100305.png",
+            "time": "14:00:00",
+            "date": "03/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1796281200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a17f0e4f6d_bffc0b11_20261203.png?v=bffc0b11",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c782fc6a81",
+          "name": "DENNIS ORCOLLO vs TÙNG LINH | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c782fc6a81",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c782fc6a81",
+                  "name": "DENNIS ORCOLLO vs TÙNG LINH",
+                  "streams": [
+                    {
+                      "id": "st-c782fc6a81",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c782fc6a81",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10870/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 𝗩𝟰 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "DENNIS ORCOLLO",
+            "team_b": "TÙNG LINH",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796281304950_Philippines.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796281304618_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:00:00",
+            "date": "03/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1796281200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c782fc6a81_231f9950_20261203.png?v=231f9950",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-402f95d5f5",
           "name": "Thiện Lương vs Khải Tony | Bỉm Sữa",
@@ -163,79 +309,6 @@
           }
         },
         {
-          "id": "chtv-a17f0e4f6d",
-          "name": "Đãng BN vs Duy Đinh | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a17f0e4f6d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a17f0e4f6d",
-                  "name": "Đãng BN vs Duy Đinh",
-                  "streams": [
-                    {
-                      "id": "st-a17f0e4f6d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a17f0e4f6d",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10859/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 𝗩𝟰 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Đãng BN",
-            "team_b": "Duy Đinh",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796267007668_Screenshot%202026-12-03%20100322.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796266988176_Screenshot%202026-12-03%20100305.png",
-            "time": "14:00:00",
-            "date": "03/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1796281200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a17f0e4f6d_bffc0b11_20261203.png?v=bffc0b11",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-3951aa8bc7",
           "name": "Bình Ốc vs Văn Bản | 14:00 03/12 | Thập Cẩm",
           "type": "single",
@@ -304,79 +377,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3951aa8bc7_a706e467_20261203.png?v=a706e467",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-8207ca13d7",
-          "name": "Tkon vs Tùng Gái | 16:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8207ca13d7",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-8207ca13d7",
-                  "name": "Tkon vs Tùng Gái",
-                  "streams": [
-                    {
-                      "id": "st-8207ca13d7",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8207ca13d7",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10866/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 𝗩𝟰 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Tkon",
-            "team_b": "Tùng Gái",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796274410778_Screenshot%202026-12-03%20120645.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796273904443_Vi%E1%BB%87t%20Nam.png",
-            "time": "16:00:00",
-            "date": "03/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796288400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8207ca13d7_63eb6f74_20261203.png?v=63eb6f74",
             "width": 1600,
             "height": 1200
           }
@@ -1034,6 +1034,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-19d0d4348a_f5b51b16_20261203.png?v=f5b51b16",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-8207ca13d7",
+          "name": "Tkon vs Tùng Gái | 16:00 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8207ca13d7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-8207ca13d7",
+                  "name": "Tkon vs Tùng Gái",
+                  "streams": [
+                    {
+                      "id": "st-8207ca13d7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8207ca13d7",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10866/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 𝗩𝟰 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "Tkon",
+            "team_b": "Tùng Gái",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796274410778_Screenshot%202026-12-03%20120645.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796273904443_Vi%E1%BB%87t%20Nam.png",
+            "time": "16:00:00",
+            "date": "03/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796288400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8207ca13d7_63eb6f74_20261203.png?v=63eb6f74",
             "width": 1600,
             "height": 1200
           }
