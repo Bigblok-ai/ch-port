@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -309,38 +309,38 @@
           }
         },
         {
-          "id": "chtv-0c10fc140c",
-          "name": "Juventus vs Sassuolo | 03:00 04/12",
+          "id": "chtv-b8fb82cc9e",
+          "name": "JANJAN CDO vs BASA MEDINA | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-0c10fc140c",
+              "id": "src-b8fb82cc9e",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-0c10fc140c",
-                  "name": "Juventus vs Sassuolo",
+                  "id": "ct-b8fb82cc9e",
+                  "name": "JANJAN CDO vs BASA MEDINA",
                   "streams": [
                     {
-                      "id": "st-0c10fc140c",
+                      "id": "st-b8fb82cc9e",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-0c10fc140c",
-                          "name": "Stream",
+                          "id": "lnk-b8fb82cc9e",
+                          "name": "Thập Cẩm",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10888/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10893/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -360,23 +360,23 @@
             }
           ],
           "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Juventus",
-            "team_b": "Sassuolo",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796302925686_Screenshot%202026-12-03%20200159.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796302962360_Screenshot%202026-12-03%20200236.png",
-            "time": "03:00:00",
-            "date": "04/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796328000,
+            "league": "phi bịp",
+            "team_a": "JANJAN CDO",
+            "team_b": "BASA MEDINA",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796309728921_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796309731137_Screenshot%202026-11-24%20165734.png",
+            "time": "21:55:00",
+            "date": "03/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1796309700,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0c10fc140c_c8dfe5c9_20261203.png?v=c8dfe5c9",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b8fb82cc9e_0920fe57_20261203.png?v=0920fe57",
             "width": 1600,
             "height": 1200
           }
@@ -450,6 +450,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-eb5c36ec6a_de741fb2_20261203.png?v=de741fb2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0c10fc140c",
+          "name": "Juventus vs Sassuolo | 03:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0c10fc140c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0c10fc140c",
+                  "name": "Juventus vs Sassuolo",
+                  "streams": [
+                    {
+                      "id": "st-0c10fc140c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0c10fc140c",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10888/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Juventus",
+            "team_b": "Sassuolo",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796302925686_Screenshot%202026-12-03%20200159.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796302962360_Screenshot%202026-12-03%20200236.png",
+            "time": "03:00:00",
+            "date": "04/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796328000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0c10fc140c_c8dfe5c9_20261203.png?v=c8dfe5c9",
             "width": 1600,
             "height": 1200
           }
