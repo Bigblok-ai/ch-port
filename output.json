@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-782a008976_1ecf9bc6_20261203.png?v=1ecf9bc6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-bc2db8c282",
+          "name": "duy đen vs mạnh tê | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bc2db8c282",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-bc2db8c282",
+                  "name": "duy đen vs mạnh tê",
+                  "streams": [
+                    {
+                      "id": "st-bc2db8c282",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bc2db8c282",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10890/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "duy đen",
+            "team_b": "mạnh tê",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796303807036_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796303809295_Screenshot%202026-11-19%20180418.png",
+            "time": "20:16:00",
+            "date": "03/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1796303760,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bc2db8c282_df5476d6_20261203.png?v=df5476d6",
             "width": 1600,
             "height": 1200
           }
