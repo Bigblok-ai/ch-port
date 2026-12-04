@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-7f92f35c39",
-          "name": "Dũng Phạm vs Nguyên HT | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7f92f35c39",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7f92f35c39",
-                  "name": "Dũng Phạm vs Nguyên HT",
-                  "streams": [
-                    {
-                      "id": "st-7f92f35c39",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7f92f35c39",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10920/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Dũng Phạm",
-            "team_b": "Nguyên HT",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796349866624_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796356493641_NGUY%C3%8AN%20HT.jpg",
-            "time": "14:00:00",
-            "date": "04/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1796367600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7f92f35c39_eb4db35c_20261204.png?v=eb4db35c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-fbf19a4121",
           "name": "Tuyên Con vs Huy Black | Lee Min Hoo",
@@ -163,8 +90,8 @@
           }
         },
         {
-          "id": "chtv-46233be487",
-          "name": "Lương Văn Nam vs Bình Ốc | BÚN CHÓ",
+          "id": "chtv-0bc91538d7",
+          "name": "Tùng Kều vs AJ Manas | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -178,23 +105,23 @@
           ],
           "sources": [
             {
-              "id": "src-46233be487",
+              "id": "src-0bc91538d7",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-46233be487",
-                  "name": "Lương Văn Nam vs Bình Ốc",
+                  "id": "ct-0bc91538d7",
+                  "name": "Tùng Kều vs AJ Manas",
                   "streams": [
                     {
-                      "id": "st-46233be487",
+                      "id": "st-0bc91538d7",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-46233be487",
-                          "name": "BÚN CHÓ",
+                          "id": "lnk-0bc91538d7",
+                          "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10923/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10931/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -215,22 +142,22 @@
           ],
           "org_metadata": {
             "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Lương Văn Nam",
-            "team_b": "Bình Ốc",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796361404913_L%C6%B0%C6%A1ng%20V%C4%83n%20Nam.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796356507865_B%C3%8CNH%20%E1%BB%90C.jpg",
-            "time": "14:00:00",
+            "team_a": "Tùng Kều",
+            "team_b": "AJ Manas",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796364677305_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796364677068_AJ%20Manas.png",
+            "time": "16:00:00",
             "date": "04/12",
-            "blv": "BÚN CHÓ",
+            "blv": "Bỉm Sữa",
             "is_live": true,
-            "time_sort": 1796367600,
+            "time_sort": 1796374800,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-46233be487_ab42498c_20261204.png?v=ab42498c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0bc91538d7_8a50725b_20261204.png?v=8a50725b",
             "width": 1600,
             "height": 1200
           }
@@ -304,152 +231,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d4b125c29d_d4f45c48_20261204.png?v=d4f45c48",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-e305ad758b",
-          "name": "James Verano vs Nam Phạm | 16:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e305ad758b",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-e305ad758b",
-                  "name": "James Verano vs Nam Phạm",
-                  "streams": [
-                    {
-                      "id": "st-e305ad758b",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e305ad758b",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10930/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "James Verano",
-            "team_b": "Nam Phạm",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796364650381_Philippines.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796364650109_Vi%E1%BB%87t%20Nam.png",
-            "time": "16:00:00",
-            "date": "04/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796374800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e305ad758b_a603d70f_20261204.png?v=a603d70f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-0bc91538d7",
-          "name": "Tùng Kều vs AJ Manas | 16:00 04/12 | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0bc91538d7",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0bc91538d7",
-                  "name": "Tùng Kều vs AJ Manas",
-                  "streams": [
-                    {
-                      "id": "st-0bc91538d7",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0bc91538d7",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10931/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Tùng Kều",
-            "team_b": "AJ Manas",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796364677305_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796364677068_AJ%20Manas.png",
-            "time": "16:00:00",
-            "date": "04/12",
-            "blv": "Bỉm Sữa",
-            "is_live": false,
-            "time_sort": 1796374800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0bc91538d7_8a50725b_20261204.png?v=8a50725b",
             "width": 1600,
             "height": 1200
           }
@@ -601,6 +382,79 @@
           }
         },
         {
+          "id": "chtv-e305ad758b",
+          "name": "James Verano vs Nam Phạm | 16:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e305ad758b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e305ad758b",
+                  "name": "James Verano vs Nam Phạm",
+                  "streams": [
+                    {
+                      "id": "st-e305ad758b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e305ad758b",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10930/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "James Verano",
+            "team_b": "Nam Phạm",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796364650381_Philippines.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796364650109_Vi%E1%BB%87t%20Nam.png",
+            "time": "16:00:00",
+            "date": "04/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796374800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e305ad758b_a603d70f_20261204.png?v=a603d70f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-5bc6b6c8f0",
           "name": "Dave vs Miraflor | 16:00 04/12",
           "type": "single",
@@ -669,79 +523,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5bc6b6c8f0_535876b2_20261204.png?v=535876b2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-ca7678fa29",
-          "name": "Tùng Hip vs Paolo Gallito | 18:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ca7678fa29",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ca7678fa29",
-                  "name": "Tùng Hip vs Paolo Gallito",
-                  "streams": [
-                    {
-                      "id": "st-ca7678fa29",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ca7678fa29",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10914/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Tùng Hip",
-            "team_b": "Paolo Gallito",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796349754251_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796349812497_Philippines.png",
-            "time": "18:00:00",
-            "date": "04/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796382000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca7678fa29_c5cb1d4c_20261204.png?v=c5cb1d4c",
             "width": 1600,
             "height": 1200
           }
@@ -820,79 +601,6 @@
           }
         },
         {
-          "id": "chtv-d450d223fe",
-          "name": "Linh TQ vs Kiên Sếu | 18:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d450d223fe",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-d450d223fe",
-                  "name": "Linh TQ vs Kiên Sếu",
-                  "streams": [
-                    {
-                      "id": "st-d450d223fe",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d450d223fe",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10912/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Linh TQ",
-            "team_b": "Kiên Sếu",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1769521068648_T%E1%BA%A1%20V%C4%83n%20Linh.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1766292831344_Screenshot%202025-12-21%20010653.png",
-            "time": "18:00:00",
-            "date": "04/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796382000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d450d223fe_29469e9d_20261204.png?v=29469e9d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-40b19f92d6",
           "name": "Tkon vs Magpantay | 18:00 04/12",
           "type": "single",
@@ -961,225 +669,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-40b19f92d6_21657d97_20261204.png?v=21657d97",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-ad6032d58e",
-          "name": "Phùng Quý vs Tùng Bão Táp | 18:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ad6032d58e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ad6032d58e",
-                  "name": "Phùng Quý vs Tùng Bão Táp",
-                  "streams": [
-                    {
-                      "id": "st-ad6032d58e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ad6032d58e",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10917/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Phùng Quý",
-            "team_b": "Tùng Bão Táp",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796349866624_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796356476954_T%C3%99NG%20B%C3%83O%20T%C3%81P.jpg",
-            "time": "18:00:00",
-            "date": "04/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796382000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ad6032d58e_d29aae84_20261204.png?v=d29aae84",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-d030345959",
-          "name": "Kiên Magic vs Quang Con | 18:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d030345959",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-d030345959",
-                  "name": "Kiên Magic vs Quang Con",
-                  "streams": [
-                    {
-                      "id": "st-d030345959",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d030345959",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10913/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Kiên Magic",
-            "team_b": "Quang Con",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796361148864_Ki%C3%AAn%20Magic.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796361152602_quang%20con.png",
-            "time": "18:00:00",
-            "date": "04/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796382000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d030345959_926bea79_20261204.png?v=926bea79",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-0f9e80424a",
-          "name": "Văn Sinh vs Nguyễn Phúc Long | 18:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0f9e80424a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0f9e80424a",
-                  "name": "Văn Sinh vs Nguyễn Phúc Long",
-                  "streams": [
-                    {
-                      "id": "st-0f9e80424a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0f9e80424a",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10909/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Văn Sinh",
-            "team_b": "Nguyễn Phúc Long",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796356342393_V%C4%83n%20Sinh.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796349686150_Vi%E1%BB%87t%20Nam.png",
-            "time": "18:00:00",
-            "date": "04/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796382000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f9e80424a_f55346a9_20261204.png?v=f55346a9",
             "width": 1600,
             "height": 1200
           }
@@ -1258,8 +747,8 @@
           }
         },
         {
-          "id": "chtv-0fc7283d0b",
-          "name": "Mickey Krause vs Jaycee Garcia | 18:00 04/12",
+          "id": "chtv-0f9e80424a",
+          "name": "Văn Sinh vs Nguyễn Phúc Long | 18:00 04/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1273,23 +762,23 @@
           ],
           "sources": [
             {
-              "id": "src-0fc7283d0b",
+              "id": "src-0f9e80424a",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-0fc7283d0b",
-                  "name": "Mickey Krause vs Jaycee Garcia",
+                  "id": "ct-0f9e80424a",
+                  "name": "Văn Sinh vs Nguyễn Phúc Long",
                   "streams": [
                     {
-                      "id": "st-0fc7283d0b",
+                      "id": "st-0f9e80424a",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-0fc7283d0b",
+                          "id": "lnk-0f9e80424a",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10911/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10909/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1310,10 +799,10 @@
           ],
           "org_metadata": {
             "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Mickey Krause",
-            "team_b": "Jaycee Garcia",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796349728764_Mickey%20Krause.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796356557074_Jaycee%20Garcia.jpg",
+            "team_a": "Văn Sinh",
+            "team_b": "Nguyễn Phúc Long",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796356342393_V%C4%83n%20Sinh.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796349686150_Vi%E1%BB%87t%20Nam.png",
             "time": "18:00:00",
             "date": "04/12",
             "blv": "",
@@ -1325,80 +814,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0fc7283d0b_539c93a0_20261204.png?v=539c93a0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-0957a53c53",
-          "name": "Lương Chí Dũng vs Dũng TB | 18:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0957a53c53",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0957a53c53",
-                  "name": "Lương Chí Dũng vs Dũng TB",
-                  "streams": [
-                    {
-                      "id": "st-0957a53c53",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0957a53c53",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10918/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Lương Chí Dũng",
-            "team_b": "Dũng TB",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796361457624_L%C6%B0%C6%A1ng%20Ch%C3%AD%20D%C5%A9ng.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796361471696_D%C5%A9ng%20TB.jpg",
-            "time": "18:00:00",
-            "date": "04/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796382000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0957a53c53_cff8537b_20261204.png?v=cff8537b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f9e80424a_f55346a9_20261204.png?v=f55346a9",
             "width": 1600,
             "height": 1200
           }
@@ -1472,6 +888,225 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fbd775cfb4_86d9bf01_20261204.png?v=86d9bf01",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0fc7283d0b",
+          "name": "Mickey Krause vs Jaycee Garcia | 18:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0fc7283d0b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0fc7283d0b",
+                  "name": "Mickey Krause vs Jaycee Garcia",
+                  "streams": [
+                    {
+                      "id": "st-0fc7283d0b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0fc7283d0b",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10911/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "Mickey Krause",
+            "team_b": "Jaycee Garcia",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796349728764_Mickey%20Krause.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796356557074_Jaycee%20Garcia.jpg",
+            "time": "18:00:00",
+            "date": "04/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796382000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0fc7283d0b_539c93a0_20261204.png?v=539c93a0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ad6032d58e",
+          "name": "Phùng Quý vs Tùng Bão Táp | 18:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ad6032d58e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ad6032d58e",
+                  "name": "Phùng Quý vs Tùng Bão Táp",
+                  "streams": [
+                    {
+                      "id": "st-ad6032d58e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ad6032d58e",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10917/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "Phùng Quý",
+            "team_b": "Tùng Bão Táp",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796349866624_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796356476954_T%C3%99NG%20B%C3%83O%20T%C3%81P.jpg",
+            "time": "18:00:00",
+            "date": "04/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796382000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ad6032d58e_d29aae84_20261204.png?v=d29aae84",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0957a53c53",
+          "name": "Lương Chí Dũng vs Dũng TB | 18:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0957a53c53",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0957a53c53",
+                  "name": "Lương Chí Dũng vs Dũng TB",
+                  "streams": [
+                    {
+                      "id": "st-0957a53c53",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0957a53c53",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10918/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "Lương Chí Dũng",
+            "team_b": "Dũng TB",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796361457624_L%C6%B0%C6%A1ng%20Ch%C3%AD%20D%C5%A9ng.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796361471696_D%C5%A9ng%20TB.jpg",
+            "time": "18:00:00",
+            "date": "04/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796382000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0957a53c53_cff8537b_20261204.png?v=cff8537b",
             "width": 1600,
             "height": 1200
           }
@@ -1623,6 +1258,79 @@
           }
         },
         {
+          "id": "chtv-d450d223fe",
+          "name": "Linh TQ vs Kiên Sếu | 18:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d450d223fe",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d450d223fe",
+                  "name": "Linh TQ vs Kiên Sếu",
+                  "streams": [
+                    {
+                      "id": "st-d450d223fe",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d450d223fe",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10912/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "Linh TQ",
+            "team_b": "Kiên Sếu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1769521068648_T%E1%BA%A1%20V%C4%83n%20Linh.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1766292831344_Screenshot%202025-12-21%20010653.png",
+            "time": "18:00:00",
+            "date": "04/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796382000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d450d223fe_29469e9d_20261204.png?v=29469e9d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-0e0b0ad510",
           "name": "Hoàng PT vs Phong Nam | 18:00 04/12",
           "type": "single",
@@ -1691,6 +1399,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0e0b0ad510_dae6c89e_20261204.png?v=dae6c89e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ca7678fa29",
+          "name": "Tùng Hip vs Paolo Gallito | 18:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ca7678fa29",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ca7678fa29",
+                  "name": "Tùng Hip vs Paolo Gallito",
+                  "streams": [
+                    {
+                      "id": "st-ca7678fa29",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ca7678fa29",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10914/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "Tùng Hip",
+            "team_b": "Paolo Gallito",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796349754251_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796349812497_Philippines.png",
+            "time": "18:00:00",
+            "date": "04/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796382000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca7678fa29_c5cb1d4c_20261204.png?v=c5cb1d4c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-d030345959",
+          "name": "Kiên Magic vs Quang Con | 18:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d030345959",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d030345959",
+                  "name": "Kiên Magic vs Quang Con",
+                  "streams": [
+                    {
+                      "id": "st-d030345959",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d030345959",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10913/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
+            "team_a": "Kiên Magic",
+            "team_b": "Quang Con",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796361148864_Ki%C3%AAn%20Magic.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796361152602_quang%20con.png",
+            "time": "18:00:00",
+            "date": "04/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796382000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d030345959_926bea79_20261204.png?v=926bea79",
             "width": 1600,
             "height": 1200
           }
