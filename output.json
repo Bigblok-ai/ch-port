@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-0957a53c53",
-          "name": "Lương Chí Dũng vs Dũng TB | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0957a53c53",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0957a53c53",
-                  "name": "Lương Chí Dũng vs Dũng TB",
-                  "streams": [
-                    {
-                      "id": "st-0957a53c53",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0957a53c53",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10918/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Lương Chí Dũng",
-            "team_b": "Dũng TB",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796361457624_L%C6%B0%C6%A1ng%20Ch%C3%AD%20D%C5%A9ng.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796361471696_D%C5%A9ng%20TB.jpg",
-            "time": "18:00:00",
-            "date": "04/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1796382000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0957a53c53_cff8537b_20261204.png?v=cff8537b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-059f315c85",
           "name": "RELIVE RICA RENDAL vs ORGE IGOT | Thập Cẩm",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-059f315c85_a329b27e_20261204.png?v=a329b27e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-46b2c5e679",
+          "name": "JAYBEE SUCAL vs JUNJUN CORILLA (7-10) | 20:18 04/12 | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-46b2c5e679",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-46b2c5e679",
+                  "name": "JAYBEE SUCAL vs JUNJUN CORILLA (7-10)",
+                  "streams": [
+                    {
+                      "id": "st-46b2c5e679",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-46b2c5e679",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10941/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "JAYBEE SUCAL",
+            "team_b": "JUNJUN CORILLA (7-10)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796390352334_Screenshot%202026-12-03%20001209.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796390363496_Screenshot%202026-11-24%20165734.png",
+            "time": "20:18:00",
+            "date": "04/12",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1796390280,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-46b2c5e679_3a6472b1_20261204.png?v=3a6472b1",
             "width": 1600,
             "height": 1200
           }
