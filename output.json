@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-059f315c85",
-          "name": "RELIVE RICA RENDAL vs ORGE IGOT | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-059f315c85",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-059f315c85",
-                  "name": "RELIVE RICA RENDAL vs ORGE IGOT",
-                  "streams": [
-                    {
-                      "id": "st-059f315c85",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-059f315c85",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10940/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "RELIVE RICA RENDAL",
-            "team_b": "ORGE IGOT",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796389711369_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796389714302_Screenshot%202026-11-24%20165734.png",
-            "time": "20:08:00",
-            "date": "04/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1796389680,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-059f315c85_a329b27e_20261204.png?v=a329b27e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-408e5bf1cc",
           "name": "BÌNH CHUẨN vs ma nát | SÊ KÔÔ",
@@ -163,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-810d4ae746",
-          "name": "RICA RENDAL vs JORGE | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-810d4ae746",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-810d4ae746",
-                  "name": "RICA RENDAL vs JORGE",
-                  "streams": [
-                    {
-                      "id": "st-810d4ae746",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-810d4ae746",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10944/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "RICA RENDAL",
-            "team_b": "JORGE",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796395292381_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796395294329_Screenshot%202026-11-24%20165734.png",
-            "time": "21:41:00",
-            "date": "04/12",
-            "blv": "Kèn Kèn",
-            "is_live": true,
-            "time_sort": 1796395260,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-810d4ae746_e66e032f_20261204.png?v=e66e032f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-5034ad4719",
           "name": "OWAT vs Assis Villegas Tadique | Tào A Man",
           "type": "single",
@@ -304,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5034ad4719_76acc197_20261204.png?v=76acc197",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-2ae7d02626",
+          "name": "Anthony Raga vs Jeffrey Ignacio | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2ae7d02626",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-2ae7d02626",
+                  "name": "Anthony Raga vs Jeffrey Ignacio",
+                  "streams": [
+                    {
+                      "id": "st-2ae7d02626",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2ae7d02626",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10947/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "Anthony Raga",
+            "team_b": "Jeffrey Ignacio",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796396785071_Screenshot%202026-12-04%20220609.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796396785434_Screenshot%202026-12-04%20220619.png",
+            "time": "22:00:00",
+            "date": "04/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1796396400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2ae7d02626_687176f8_20261204.png?v=687176f8",
             "width": 1600,
             "height": 1200
           }
