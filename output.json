@@ -11,44 +11,44 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-c77bcd1349",
-          "name": "Lương Chí Dũng vs Tuyên Con | 15:00 05/12",
+          "id": "chtv-262378448f",
+          "name": "Bình Chuẩn vs Hoàng PT | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-c77bcd1349",
+              "id": "src-262378448f",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-c77bcd1349",
-                  "name": "Lương Chí Dũng vs Tuyên Con",
+                  "id": "ct-262378448f",
+                  "name": "Bình Chuẩn vs Hoàng PT",
                   "streams": [
                     {
-                      "id": "st-c77bcd1349",
+                      "id": "st-262378448f",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-c77bcd1349",
-                          "name": "Stream",
+                          "id": "lnk-262378448f",
+                          "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10984/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10973/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -69,14 +69,14 @@
           ],
           "org_metadata": {
             "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Lương Chí Dũng",
-            "team_b": "Tuyên Con",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796456012171_L%C6%B0%C6%A1ng%20Ch%C3%AD%20D%C5%A9ng.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796456015279_TUY%C3%8AN%20CON.jpg",
+            "team_a": "Bình Chuẩn",
+            "team_b": "Hoàng PT",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796455364607_Screenshot%202026-12-03%20120523.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796455541556_Ho%C3%A0ng%20PT.jpg",
             "time": "15:00:00",
             "date": "05/12",
-            "blv": "",
-            "is_live": false,
+            "blv": "Bỉm Sữa",
+            "is_live": true,
             "time_sort": 1796457600,
             "cate_type": "billiards"
           },
@@ -84,7 +84,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c77bcd1349_5df761bc_20261205.png?v=5df761bc",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-262378448f_9ebd04ac_20261205.png?v=9ebd04ac",
             "width": 1600,
             "height": 1200
           }
@@ -309,6 +309,79 @@
           }
         },
         {
+          "id": "chtv-c77bcd1349",
+          "name": "Lương Chí Dũng vs Tuyên Con | 15:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c77bcd1349",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c77bcd1349",
+                  "name": "Lương Chí Dũng vs Tuyên Con",
+                  "streams": [
+                    {
+                      "id": "st-c77bcd1349",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c77bcd1349",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10984/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Lương Chí Dũng",
+            "team_b": "Tuyên Con",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796456012171_L%C6%B0%C6%A1ng%20Ch%C3%AD%20D%C5%A9ng.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796456015279_TUY%C3%8AN%20CON.jpg",
+            "time": "15:00:00",
+            "date": "05/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796457600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c77bcd1349_5df761bc_20261205.png?v=5df761bc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-fdfb260265",
           "name": "Mickey Krause vs Nguyễn Phúc Long | 15:00 05/12",
           "type": "single",
@@ -450,79 +523,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d5cb1703cb_35d32af5_20261205.png?v=35d32af5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-262378448f",
-          "name": "Bình Chuẩn vs Hoàng PT | 15:00 05/12 | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-262378448f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-262378448f",
-                  "name": "Bình Chuẩn vs Hoàng PT",
-                  "streams": [
-                    {
-                      "id": "st-262378448f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-262378448f",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10973/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Bình Chuẩn",
-            "team_b": "Hoàng PT",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796455364607_Screenshot%202026-12-03%20120523.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796455541556_Ho%C3%A0ng%20PT.jpg",
-            "time": "15:00:00",
-            "date": "05/12",
-            "blv": "Bỉm Sữa",
-            "is_live": false,
-            "time_sort": 1796457600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-262378448f_9ebd04ac_20261205.png?v=9ebd04ac",
             "width": 1600,
             "height": 1200
           }
