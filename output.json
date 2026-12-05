@@ -11,11 +11,84 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-d15e70300d",
+          "name": "Đãng BN vs Nguyên HT | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d15e70300d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d15e70300d",
+                  "name": "Đãng BN vs Nguyên HT",
+                  "streams": [
+                    {
+                      "id": "st-d15e70300d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d15e70300d",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10950/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Đãng BN",
+            "team_b": "Nguyên HT",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796432918859_%C4%90%C3%83NG%20BN.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1766293425558_Screenshot%202025-12-21%20120321.png",
+            "time": "10:00:00",
+            "date": "05/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1796439600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d15e70300d_3a824654_20261205.png?v=3a824654",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-4356e4d59d",
           "name": "AJ Manas vs Hoàng Sao | SÊ KÔÔ",
@@ -90,8 +163,8 @@
           }
         },
         {
-          "id": "chtv-d15e70300d",
-          "name": "Đãng BN vs Nguyên HT | Lee Min Hoo",
+          "id": "chtv-91b7f5919e",
+          "name": "Aivhan Maluto vs Dũng Hàn | Tào A Man",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -105,23 +178,23 @@
           ],
           "sources": [
             {
-              "id": "src-d15e70300d",
+              "id": "src-91b7f5919e",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-d15e70300d",
-                  "name": "Đãng BN vs Nguyên HT",
+                  "id": "ct-91b7f5919e",
+                  "name": "Aivhan Maluto vs Dũng Hàn",
                   "streams": [
                     {
-                      "id": "st-d15e70300d",
+                      "id": "st-91b7f5919e",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-d15e70300d",
-                          "name": "Lee Min Hoo",
+                          "id": "lnk-91b7f5919e",
+                          "name": "Tào A Man",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10950/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10952/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -142,13 +215,13 @@
           ],
           "org_metadata": {
             "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Đãng BN",
-            "team_b": "Nguyên HT",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796432918859_%C4%90%C3%83NG%20BN.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1766293425558_Screenshot%202025-12-21%20120321.png",
+            "team_a": "Aivhan Maluto",
+            "team_b": "Dũng Hàn",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796433027612_AIVHAN%20MALUTO.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796433031539_D%C5%A9ng%20h%C3%A0n.jpg",
             "time": "10:00:00",
             "date": "05/12",
-            "blv": "Lee Min Hoo",
+            "blv": "Tào A Man",
             "is_live": true,
             "time_sort": 1796439600,
             "cate_type": "billiards"
@@ -157,7 +230,80 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d15e70300d_3a824654_20261205.png?v=3a824654",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-91b7f5919e_2f60a416_20261205.png?v=2f60a416",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0b8d02b48f",
+          "name": "Lương Văn Nam vs Chris Alexander | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0b8d02b48f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0b8d02b48f",
+                  "name": "Lương Văn Nam vs Chris Alexander",
+                  "streams": [
+                    {
+                      "id": "st-0b8d02b48f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0b8d02b48f",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10958/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Lương Văn Nam",
+            "team_b": "Chris Alexander",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796439534308_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796439533934_VQ%20Anh.png",
+            "time": "10:00:00",
+            "date": "05/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1796439600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0b8d02b48f_4d1cd4af_20261205.png?v=4d1cd4af",
             "width": 1600,
             "height": 1200
           }
@@ -236,6 +382,79 @@
           }
         },
         {
+          "id": "chtv-0494261f1a",
+          "name": "Sean Mark Malayan vs Nam Tạ | 10:00 05/12 | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0494261f1a",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0494261f1a",
+                  "name": "Sean Mark Malayan vs Nam Tạ",
+                  "streams": [
+                    {
+                      "id": "st-0494261f1a",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0494261f1a",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10957/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Sean Mark Malayan",
+            "team_b": "Nam Tạ",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796433289111_SEAN%20MARK%20MALAYAN.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796433292294_Nam%20Ph%E1%BA%A1m.jpg",
+            "time": "10:00:00",
+            "date": "05/12",
+            "blv": "Thập Cẩm",
+            "is_live": false,
+            "time_sort": 1796439600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0494261f1a_e18fe4cf_20261205.png?v=e18fe4cf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-cf6bb2f883",
           "name": "Định Vạn vs Bora Duru | 10:00 05/12",
           "type": "single",
@@ -304,152 +523,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-cf6bb2f883_b3b25560_20261205.png?v=b3b25560",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-91b7f5919e",
-          "name": "Aivhan Maluto vs Dũng Hàn | 10:00 05/12 | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-91b7f5919e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-91b7f5919e",
-                  "name": "Aivhan Maluto vs Dũng Hàn",
-                  "streams": [
-                    {
-                      "id": "st-91b7f5919e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-91b7f5919e",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10952/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Aivhan Maluto",
-            "team_b": "Dũng Hàn",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796433027612_AIVHAN%20MALUTO.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796433031539_D%C5%A9ng%20h%C3%A0n.jpg",
-            "time": "10:00:00",
-            "date": "05/12",
-            "blv": "Tào A Man",
-            "is_live": false,
-            "time_sort": 1796439600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-91b7f5919e_2f60a416_20261205.png?v=2f60a416",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-0494261f1a",
-          "name": "Sean Mark Malayan vs Nam Tạ | 10:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0494261f1a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0494261f1a",
-                  "name": "Sean Mark Malayan vs Nam Tạ",
-                  "streams": [
-                    {
-                      "id": "st-0494261f1a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0494261f1a",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10957/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Sean Mark Malayan",
-            "team_b": "Nam Tạ",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796433289111_SEAN%20MARK%20MALAYAN.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796433292294_Nam%20Ph%E1%BA%A1m.jpg",
-            "time": "10:00:00",
-            "date": "05/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796439600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0494261f1a_e18fe4cf_20261205.png?v=e18fe4cf",
             "width": 1600,
             "height": 1200
           }
