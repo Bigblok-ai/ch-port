@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-0b8d02b48f",
-          "name": "Lương Văn Nam vs Chris Alexander | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0b8d02b48f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0b8d02b48f",
-                  "name": "Lương Văn Nam vs Chris Alexander",
-                  "streams": [
-                    {
-                      "id": "st-0b8d02b48f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0b8d02b48f",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10958/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Lương Văn Nam",
-            "team_b": "Chris Alexander",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796439534308_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796439533934_VQ%20Anh.png",
-            "time": "10:00:00",
-            "date": "05/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1796439600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0b8d02b48f_4d1cd4af_20261205.png?v=4d1cd4af",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-cf6bb2f883",
           "name": "Định Vạn vs Bora Duru | Thập Cẩm",
@@ -158,6 +85,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-cf6bb2f883_b3b25560_20261205.png?v=b3b25560",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-be2d35f259",
+          "name": "An Nhiệt vs Phùng Quý | 12:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-be2d35f259",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-be2d35f259",
+                  "name": "An Nhiệt vs Phùng Quý",
+                  "streams": [
+                    {
+                      "id": "st-be2d35f259",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-be2d35f259",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10962/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "An Nhiệt",
+            "team_b": "Phùng Quý",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796443303645_Screenshot%202026-12-03%20100100.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796444762972_Vi%E1%BB%87t%20Nam.png",
+            "time": "12:00:00",
+            "date": "05/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796446800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-be2d35f259_898b2401_20261205.png?v=898b2401",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-baf01c800a",
+          "name": "Lợi CF vs Tkon | 12:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-baf01c800a",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-baf01c800a",
+                  "name": "Lợi CF vs Tkon",
+                  "streams": [
+                    {
+                      "id": "st-baf01c800a",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-baf01c800a",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10960/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Lợi CF",
+            "team_b": "Tkon",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796443252743_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796443252489_Screenshot%202026-12-03%20120645.png",
+            "time": "12:00:00",
+            "date": "05/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796446800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-baf01c800a_378dfe84_20261205.png?v=378dfe84",
             "width": 1600,
             "height": 1200
           }
@@ -747,8 +820,8 @@
           }
         },
         {
-          "id": "chtv-be2d35f259",
-          "name": "An Nhiệt vs Phùng Quý | 12:00 05/12",
+          "id": "chtv-9cc763438b",
+          "name": "Lương Văn Nam vs Văn Sinh | 12:00 05/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -762,23 +835,23 @@
           ],
           "sources": [
             {
-              "id": "src-be2d35f259",
+              "id": "src-9cc763438b",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-be2d35f259",
-                  "name": "An Nhiệt vs Phùng Quý",
+                  "id": "ct-9cc763438b",
+                  "name": "Lương Văn Nam vs Văn Sinh",
                   "streams": [
                     {
-                      "id": "st-be2d35f259",
+                      "id": "st-9cc763438b",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-be2d35f259",
+                          "id": "lnk-9cc763438b",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10962/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10970/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -799,10 +872,10 @@
           ],
           "org_metadata": {
             "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "An Nhiệt",
-            "team_b": "Phùng Quý",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796443303645_Screenshot%202026-12-03%20100100.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796444762972_Vi%E1%BB%87t%20Nam.png",
+            "team_a": "Lương Văn Nam",
+            "team_b": "Văn Sinh",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796445272702_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796445583969_Vi%E1%BB%87t%20Nam.png",
             "time": "12:00:00",
             "date": "05/12",
             "blv": "",
@@ -814,80 +887,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-be2d35f259_898b2401_20261205.png?v=898b2401",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-baf01c800a",
-          "name": "Lợi CF vs Tkon | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-baf01c800a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-baf01c800a",
-                  "name": "Lợi CF vs Tkon",
-                  "streams": [
-                    {
-                      "id": "st-baf01c800a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-baf01c800a",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10960/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Lợi CF",
-            "team_b": "Tkon",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796443252743_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796443252489_Screenshot%202026-12-03%20120645.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796446800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-baf01c800a_378dfe84_20261205.png?v=378dfe84",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9cc763438b_d1e2357d_20261205.png?v=d1e2357d",
             "width": 1600,
             "height": 1200
           }
