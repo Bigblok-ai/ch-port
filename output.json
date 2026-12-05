@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-4a64850038",
-          "name": "Paolo Gallito vs AJ Manas | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4a64850038",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4a64850038",
-                  "name": "Paolo Gallito vs AJ Manas",
-                  "streams": [
-                    {
-                      "id": "st-4a64850038",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4a64850038",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10980/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Paolo Gallito",
-            "team_b": "AJ Manas",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796455441006_Philippines.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796455699647_AJ%20MANAS.jpg",
-            "time": "15:00:00",
-            "date": "05/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1796457600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4a64850038_c8e6f09f_20261205.png?v=c8e6f09f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-fdfb260265",
           "name": "Mickey Krause vs Nguyễn Phúc Long | Kèn Kèn",
           "type": "single",
@@ -377,6 +304,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7a5c4ee8e1_0b10668c_20261205.png?v=0b10668c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-4a64850038",
+          "name": "Paolo Gallito vs AJ Manas | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4a64850038",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4a64850038",
+                  "name": "Paolo Gallito vs AJ Manas",
+                  "streams": [
+                    {
+                      "id": "st-4a64850038",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4a64850038",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10980/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Paolo Gallito",
+            "team_b": "AJ Manas",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796455441006_Philippines.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796455699647_AJ%20MANAS.jpg",
+            "time": "15:00:00",
+            "date": "05/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1796457600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4a64850038_c8e6f09f_20261205.png?v=c8e6f09f",
             "width": 1600,
             "height": 1200
           }
