@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-d304d0d7e2",
-          "name": "Tiến Minh TH vs Hoàng PT | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d304d0d7e2",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-d304d0d7e2",
-                  "name": "Tiến Minh TH vs Hoàng PT",
-                  "streams": [
-                    {
-                      "id": "st-d304d0d7e2",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d304d0d7e2",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10985/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Tiến Minh TH",
-            "team_b": "Hoàng PT",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796466364228_Ti%E1%BA%BFn%20Minh%20TH.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796466369378_Ho%C3%A0ng%20PT.jpg",
-            "time": "17:00:00",
-            "date": "05/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1796464800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d304d0d7e2_a35aa88f_20261205.png?v=a35aa88f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-75512570c0",
           "name": "Baseth Mocaibat vs Mickey Krause | Kèn Kèn",
           "type": "single",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-75512570c0_27117b71_20261205.png?v=27117b71",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-d304d0d7e2",
+          "name": "Tiến Minh TH vs Hoàng PT | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d304d0d7e2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d304d0d7e2",
+                  "name": "Tiến Minh TH vs Hoàng PT",
+                  "streams": [
+                    {
+                      "id": "st-d304d0d7e2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d304d0d7e2",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10985/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Tiến Minh TH",
+            "team_b": "Hoàng PT",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796466364228_Ti%E1%BA%BFn%20Minh%20TH.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796466369378_Ho%C3%A0ng%20PT.jpg",
+            "time": "17:00:00",
+            "date": "05/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1796464800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d304d0d7e2_a35aa88f_20261205.png?v=a35aa88f",
             "width": 1600,
             "height": 1200
           }
@@ -304,79 +304,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-97fd9b7f63_8ebfc07b_20261205.png?v=8ebfc07b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-c5a80d06ba",
-          "name": "AJ Manas vs Dũng Quốc Oai | 18:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c5a80d06ba",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c5a80d06ba",
-                  "name": "AJ Manas vs Dũng Quốc Oai",
-                  "streams": [
-                    {
-                      "id": "st-c5a80d06ba",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c5a80d06ba",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10992/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "AJ Manas",
-            "team_b": "Dũng Quốc Oai",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796468733392_AJ%20MANAS.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796468736488_D%C5%A8NG%20QU%E1%BB%90C%20OAI.jpg",
-            "time": "18:30:00",
-            "date": "05/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796470200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c5a80d06ba_8948861e_20261205.png?v=8948861e",
             "width": 1600,
             "height": 1200
           }
