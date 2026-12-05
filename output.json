@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-180c591e41",
-          "name": "Orcollo vs Linh TQ | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-180c591e41",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-180c591e41",
-                  "name": "Orcollo vs Linh TQ",
-                  "streams": [
-                    {
-                      "id": "st-180c591e41",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-180c591e41",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10987/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "Orcollo",
-            "team_b": "Linh TQ",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796466030468_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796466036573_Screenshot%202026-11-19%20180418.png",
-            "time": "17:00:00",
-            "date": "05/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1796464800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-180c591e41_b83e432a_20261205.png?v=b83e432a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-75512570c0",
           "name": "Baseth Mocaibat vs Mickey Krause | Kèn Kèn",
@@ -231,6 +158,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d304d0d7e2_a35aa88f_20261205.png?v=a35aa88f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-180c591e41",
+          "name": "Orcollo vs Linh TQ | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-180c591e41",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-180c591e41",
+                  "name": "Orcollo vs Linh TQ",
+                  "streams": [
+                    {
+                      "id": "st-180c591e41",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-180c591e41",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10987/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Orcollo",
+            "team_b": "Linh TQ",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796466030468_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796466036573_Screenshot%202026-11-19%20180418.png",
+            "time": "17:00:00",
+            "date": "05/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1796464800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-180c591e41_b83e432a_20261205.png?v=b83e432a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-021f97274b",
+          "name": "Tuyên con vs Tkon | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-021f97274b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-021f97274b",
+                  "name": "Tuyên con vs Tkon",
+                  "streams": [
+                    {
+                      "id": "st-021f97274b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-021f97274b",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10991/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Tuyên con",
+            "team_b": "Tkon",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796468579406_TUY%C3%8AN%20CON.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1777147422361_Screenshot%202026-04-26%20030339.png",
+            "time": "18:10:00",
+            "date": "05/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1796469000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-021f97274b_be0d1fc0_20261205.png?v=be0d1fc0",
             "width": 1600,
             "height": 1200
           }
