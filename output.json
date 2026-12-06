@@ -380,6 +380,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-98130db08f",
+          "name": "Mỗi Cái Bát vs AJ Ma Nắc | 19:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-98130db08f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-98130db08f",
+                  "name": "Mỗi Cái Bát vs AJ Ma Nắc",
+                  "streams": [
+                    {
+                      "id": "st-98130db08f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-98130db08f",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11001/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗛𝗨𝗡𝗚 𝗞𝗘̂́𝗧 !!!!!! 𝗦𝗜𝗘̂𝗨 𝗧𝗢 𝗞𝗛𝗢̂̉𝗡𝗚 𝗟𝗢̂̀",
+            "team_a": "Mỗi Cái Bát",
+            "team_b": "AJ Ma Nắc",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1769486498537_BASETH%20MOCAIBAT.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796520833841_AJ%20MANAS.jpg",
+            "time": "19:00:00",
+            "date": "06/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796558400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-98130db08f_90bda013_20261206.png?v=90bda013",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
