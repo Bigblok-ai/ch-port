@@ -11,11 +11,84 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-1206dd028e",
+          "name": "Thiện Lương vs Tkon | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1206dd028e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-1206dd028e",
+                  "name": "Thiện Lương vs Tkon",
+                  "streams": [
+                    {
+                      "id": "st-1206dd028e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1206dd028e",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10998/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗧𝘂̛́ 𝗞𝗲̂́𝘁 𝟵𝟵 𝗯𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
+            "team_a": "Thiện Lương",
+            "team_b": "Tkon",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796517503377_thi%E1%BB%87n%20l%C6%B0%C6%A1ng.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796517506533_TKON.png",
+            "time": "12:00:00",
+            "date": "06/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1796533200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1206dd028e_40cc3630_20261206.png?v=40cc3630",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-4d35674aff",
           "name": "Geronimo vs AJ Manas | Bỉm Sữa",
@@ -158,79 +231,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2044a0620b_c9065f25_20261206.png?v=c9065f25",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-1206dd028e",
-          "name": "Thiện Lương vs Tkon | 12:00 06/12 | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1206dd028e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-1206dd028e",
-                  "name": "Thiện Lương vs Tkon",
-                  "streams": [
-                    {
-                      "id": "st-1206dd028e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1206dd028e",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10998/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗧𝘂̛́ 𝗞𝗲̂́𝘁 𝟵𝟵 𝗯𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
-            "team_a": "Thiện Lương",
-            "team_b": "Tkon",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796517503377_thi%E1%BB%87n%20l%C6%B0%C6%A1ng.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796517506533_TKON.png",
-            "time": "12:00:00",
-            "date": "06/12",
-            "blv": "Tào A Man",
-            "is_live": false,
-            "time_sort": 1796533200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1206dd028e_40cc3630_20261206.png?v=40cc3630",
             "width": 1600,
             "height": 1200
           }
