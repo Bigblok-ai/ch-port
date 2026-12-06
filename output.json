@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-2044a0620b",
-          "name": "Hoàng PT vs Mỗi Cái Bát | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2044a0620b",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-2044a0620b",
-                  "name": "Hoàng PT vs Mỗi Cái Bát",
-                  "streams": [
-                    {
-                      "id": "st-2044a0620b",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2044a0620b",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10995/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗧𝘂̛́ 𝗞𝗲̂́𝘁 𝟵𝟵 𝗯𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
-            "team_a": "Hoàng PT",
-            "team_b": "Mỗi Cái Bát",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796516905129_Ho%C3%A0ng%20PT.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1769486498537_BASETH%20MOCAIBAT.png",
-            "time": "12:00:00",
-            "date": "06/12",
-            "blv": "Kèn Kèn",
-            "is_live": true,
-            "time_sort": 1796533200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2044a0620b_c9065f25_20261206.png?v=c9065f25",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-4d35674aff",
           "name": "Geronimo vs AJ Manas | Bỉm Sữa",
@@ -163,8 +90,8 @@
           }
         },
         {
-          "id": "chtv-1206dd028e",
-          "name": "Thiện Lương vs Tkon | Tào A Man",
+          "id": "chtv-2044a0620b",
+          "name": "Hoàng PT vs Mỗi Cái Bát | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -178,23 +105,23 @@
           ],
           "sources": [
             {
-              "id": "src-1206dd028e",
+              "id": "src-2044a0620b",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-1206dd028e",
-                  "name": "Thiện Lương vs Tkon",
+                  "id": "ct-2044a0620b",
+                  "name": "Hoàng PT vs Mỗi Cái Bát",
                   "streams": [
                     {
-                      "id": "st-1206dd028e",
+                      "id": "st-2044a0620b",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-1206dd028e",
-                          "name": "Tào A Man",
+                          "id": "lnk-2044a0620b",
+                          "name": "Kèn Kèn",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10998/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10995/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -215,13 +142,13 @@
           ],
           "org_metadata": {
             "league": "𝗧𝘂̛́ 𝗞𝗲̂́𝘁 𝟵𝟵 𝗯𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
-            "team_a": "Thiện Lương",
-            "team_b": "Tkon",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796517503377_thi%E1%BB%87n%20l%C6%B0%C6%A1ng.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796517506533_TKON.png",
+            "team_a": "Hoàng PT",
+            "team_b": "Mỗi Cái Bát",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796516905129_Ho%C3%A0ng%20PT.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1769486498537_BASETH%20MOCAIBAT.png",
             "time": "12:00:00",
             "date": "06/12",
-            "blv": "Tào A Man",
+            "blv": "Kèn Kèn",
             "is_live": true,
             "time_sort": 1796533200,
             "cate_type": "billiards"
@@ -230,7 +157,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1206dd028e_40cc3630_20261206.png?v=40cc3630",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2044a0620b_c9065f25_20261206.png?v=c9065f25",
             "width": 1600,
             "height": 1200
           }
