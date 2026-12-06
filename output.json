@@ -11,87 +11,14 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-34d03af710",
-          "name": "Mất bàn tay vs Mỗi Cái Bát | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-34d03af710",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-34d03af710",
-                  "name": "Mất bàn tay vs Mỗi Cái Bát",
-                  "streams": [
-                    {
-                      "id": "st-34d03af710",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-34d03af710",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11002/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗕𝗮́𝗻 𝗸𝗲̂́𝘁 𝟵𝟵 𝗯𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
-            "team_a": "Mất bàn tay",
-            "team_b": "Mỗi Cái Bát",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796520620718_JONAS%20MAGPANTAY.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1769486498537_BASETH%20MOCAIBAT.png",
-            "time": "15:00:00",
-            "date": "06/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1796544000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-34d03af710_a7b0b64c_20261206.png?v=a7b0b64c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-98130db08f",
-          "name": "Mỗi Cái Bát vs 1 | 19:00 06/12",
+          "name": "Mỗi Cái Bát vs thiện lương | 19:00 06/12 | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -110,7 +37,7 @@
               "contents": [
                 {
                   "id": "ct-98130db08f",
-                  "name": "Mỗi Cái Bát vs 1",
+                  "name": "Mỗi Cái Bát vs thiện lương",
                   "streams": [
                     {
                       "id": "st-98130db08f",
@@ -118,7 +45,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-98130db08f",
-                          "name": "Stream",
+                          "name": "Kèn Kèn",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11001/index.m3u8",
@@ -143,12 +70,12 @@
           "org_metadata": {
             "league": "𝗖𝗛𝗨𝗡𝗚 𝗞𝗘̂́𝗧 !!!!!! 𝗦𝗜𝗘̂𝗨 𝗧𝗢 𝗞𝗛𝗢̂̉𝗡𝗚 𝗟𝗢̂̀",
             "team_a": "Mỗi Cái Bát",
-            "team_b": "1",
+            "team_b": "thiện lương",
             "logo_a": "https://cdn-choangtv.com/img/logo/1769486498537_BASETH%20MOCAIBAT.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796538751443_Screenshot%202026-12-05%20115315.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796551530916_Screenshot%202026-12-06%20170513.png",
             "time": "19:00:00",
             "date": "06/12",
-            "blv": "",
+            "blv": "Kèn Kèn",
             "is_live": false,
             "time_sort": 1796558400,
             "cate_type": "billiards"
@@ -157,80 +84,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-98130db08f_07d0ca83_20261206.png?v=07d0ca83",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-13086cc4a2",
-          "name": "Newcastle vs Sunderland | 21:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-13086cc4a2",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-13086cc4a2",
-                  "name": "Newcastle vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-13086cc4a2",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-13086cc4a2",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11004/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Newcastle",
-            "team_b": "Sunderland",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796546699616_Screenshot%202026-12-06%20154451.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796546728570_Screenshot%202026-12-06%20154521.png",
-            "time": "21:00:00",
-            "date": "06/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796565600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-13086cc4a2_a0107abe_20261206.png?v=a0107abe",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-98130db08f_97ea746b_20261206.png?v=97ea746b",
             "width": 1600,
             "height": 1200
           }
@@ -304,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-491290ac7f_14a999d9_20261206.png?v=14a999d9",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-13086cc4a2",
+          "name": "Newcastle vs Sunderland | 21:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-13086cc4a2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-13086cc4a2",
+                  "name": "Newcastle vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-13086cc4a2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-13086cc4a2",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11004/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Newcastle",
+            "team_b": "Sunderland",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796546699616_Screenshot%202026-12-06%20154451.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796546728570_Screenshot%202026-12-06%20154521.png",
+            "time": "21:00:00",
+            "date": "06/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796565600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-13086cc4a2_a0107abe_20261206.png?v=a0107abe",
             "width": 1600,
             "height": 1200
           }
