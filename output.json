@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-4d35674aff",
-          "name": "Geronimo vs AJ Manas | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4d35674aff",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4d35674aff",
-                  "name": "Geronimo vs AJ Manas",
-                  "streams": [
-                    {
-                      "id": "st-4d35674aff",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4d35674aff",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10997/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗧𝘂̛́ 𝗞𝗲̂́𝘁 𝟵𝟵 𝗯𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
-            "team_a": "Geronimo",
-            "team_b": "AJ Manas",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796517477139_Eddie%20Rodrigo%20Geronimo.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796517043098_AJ%20MANAS.jpg",
-            "time": "12:00:00",
-            "date": "06/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1796533200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4d35674aff_45be3899_20261206.png?v=45be3899",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-2044a0620b",
           "name": "Hoàng PT vs Mỗi Cái Bát | Kèn Kèn",
@@ -237,7 +164,7 @@
         },
         {
           "id": "chtv-550442c2a3",
-          "name": "AJ Manas vs Thiện Lương | 15:00 06/12",
+          "name": "Geronimo vs Thiện Lương | 15:00 06/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -256,7 +183,7 @@
               "contents": [
                 {
                   "id": "ct-550442c2a3",
-                  "name": "AJ Manas vs Thiện Lương",
+                  "name": "Geronimo vs Thiện Lương",
                   "streams": [
                     {
                       "id": "st-550442c2a3",
@@ -288,9 +215,9 @@
           ],
           "org_metadata": {
             "league": "𝗕𝗮́𝗻 𝗸𝗲̂́𝘁 𝟵𝟵 𝗯𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
-            "team_a": "AJ Manas",
+            "team_a": "Geronimo",
             "team_b": "Thiện Lương",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796520657551_AJ%20MANAS.jpg",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796538702568_Screenshot%202026-12-06%20133130.png",
             "logo_b": "https://cdn-choangtv.com/img/logo/1796538095922_Screenshot%202026-12-03%20100150.png",
             "time": "15:00:00",
             "date": "06/12",
@@ -303,14 +230,14 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-550442c2a3_e818719d_20261206.png?v=e818719d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-550442c2a3_cb074ea1_20261206.png?v=cb074ea1",
             "width": 1600,
             "height": 1200
           }
         },
         {
           "id": "chtv-98130db08f",
-          "name": "Mỗi Cái Bát vs AJ Ma Nắc | 19:00 06/12",
+          "name": "Mỗi Cái Bát vs 1 | 19:00 06/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -329,7 +256,7 @@
               "contents": [
                 {
                   "id": "ct-98130db08f",
-                  "name": "Mỗi Cái Bát vs AJ Ma Nắc",
+                  "name": "Mỗi Cái Bát vs 1",
                   "streams": [
                     {
                       "id": "st-98130db08f",
@@ -362,9 +289,9 @@
           "org_metadata": {
             "league": "𝗖𝗛𝗨𝗡𝗚 𝗞𝗘̂́𝗧 !!!!!! 𝗦𝗜𝗘̂𝗨 𝗧𝗢 𝗞𝗛𝗢̂̉𝗡𝗚 𝗟𝗢̂̀",
             "team_a": "Mỗi Cái Bát",
-            "team_b": "AJ Ma Nắc",
+            "team_b": "1",
             "logo_a": "https://cdn-choangtv.com/img/logo/1769486498537_BASETH%20MOCAIBAT.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796520833841_AJ%20MANAS.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796538751443_Screenshot%202026-12-05%20115315.png",
             "time": "19:00:00",
             "date": "06/12",
             "blv": "",
@@ -376,7 +303,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-98130db08f_90bda013_20261206.png?v=90bda013",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-98130db08f_07d0ca83_20261206.png?v=07d0ca83",
             "width": 1600,
             "height": 1200
           }
