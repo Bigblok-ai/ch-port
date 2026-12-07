@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-87cae68e0a_706b7ce1_20261207.png?v=706b7ce1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-39ecef94ac",
+          "name": "yanu bonero vs tommy ipi | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-39ecef94ac",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-39ecef94ac",
+                  "name": "yanu bonero vs tommy ipi",
+                  "streams": [
+                    {
+                      "id": "st-39ecef94ac",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-39ecef94ac",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11027/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "yanu bonero",
+            "team_b": "tommy ipi",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796642622767_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796642625022_Screenshot%202026-11-24%20165734.png",
+            "time": "18:23:00",
+            "date": "07/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1796642580,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-39ecef94ac_2f402042_20261207.png?v=2f402042",
             "width": 1600,
             "height": 1200
           }
