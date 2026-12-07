@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-a241ad17da",
+          "name": "Kledio Kaci vs Eklent Kaci | 00:30 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a241ad17da",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a241ad17da",
+                  "name": "Kledio Kaci vs Eklent Kaci",
+                  "streams": [
+                    {
+                      "id": "st-a241ad17da",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a241ad17da",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11035/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗲𝘇𝘇 𝘀𝗲𝘃𝗶𝗹𝗹𝗮 𝗼𝗽𝗲𝗻 𝟮𝟬𝟮𝟲",
+            "team_a": "Kledio Kaci",
+            "team_b": "Eklent Kaci",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796662136065_Kledio%20Kaci.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796662146236_Eklent%20Kaci.jpg",
+            "time": "00:30:00",
+            "date": "08/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796664600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a241ad17da_64cc58e3_20261208.png?v=64cc58e3",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
