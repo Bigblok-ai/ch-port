@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-c7e04b80c6",
-          "name": "TKON vs Magpantay | Thập Cẩm",
+          "id": "chtv-d2ba12552b",
+          "name": "ROLAND GARCIA vs MARK ESTIOLA | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-c7e04b80c6",
+              "id": "src-d2ba12552b",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-c7e04b80c6",
-                  "name": "TKON vs Magpantay",
+                  "id": "ct-d2ba12552b",
+                  "name": "ROLAND GARCIA vs MARK ESTIOLA",
                   "streams": [
                     {
-                      "id": "st-c7e04b80c6",
+                      "id": "st-d2ba12552b",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-c7e04b80c6",
-                          "name": "Thập Cẩm",
+                          "id": "lnk-d2ba12552b",
+                          "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11088/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11089/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,23 +68,96 @@
             }
           ],
           "org_metadata": {
-            "league": "𝗚𝗶𝗮̉𝗶 𝗱𝗮̂́𝘂 𝗦𝗶𝗲̂𝘂 𝗕𝗶̣𝗽 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩  Chung Kết 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
-            "team_a": "TKON",
-            "team_b": "Magpantay",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796729118586_Screenshot%202026-12-08%20161604.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796729359822_Screenshot%202026-12-08%20162138.png",
-            "time": "19:00:00",
+            "league": "phi bịp",
+            "team_a": "ROLAND GARCIA",
+            "team_b": "MARK ESTIOLA",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796736032069_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796736033778_Screenshot%202026-11-24%20165734.png",
+            "time": "20:19:00",
             "date": "08/12",
-            "blv": "Thập Cẩm",
+            "blv": "Bỉm Sữa",
             "is_live": true,
-            "time_sort": 1796731200,
+            "time_sort": 1796735940,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c7e04b80c6_8ef3f988_20261208.png?v=8ef3f988",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d2ba12552b_6164dbfb_20261208.png?v=6164dbfb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-5e01083807",
+          "name": "QUANG CON vs TAM BẮC NINH | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5e01083807",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5e01083807",
+                  "name": "QUANG CON vs TAM BẮC NINH",
+                  "streams": [
+                    {
+                      "id": "st-5e01083807",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5e01083807",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11090/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "QUANG CON",
+            "team_b": "TAM BẮC NINH",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796736175844_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796736178331_Screenshot%202026-11-19%20180418.png",
+            "time": "20:22:00",
+            "date": "08/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1796736120,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5e01083807_cb1c1d67_20261208.png?v=cb1c1d67",
             "width": 1600,
             "height": 1200
           }
