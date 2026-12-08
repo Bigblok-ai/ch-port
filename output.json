@@ -11,23 +11,23 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
           "id": "chtv-f7865f36ab",
-          "name": "Magpantay vs Minh Tài | 15:00 08/12",
+          "name": "Magpantay vs Minh Tài | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -45,7 +45,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-f7865f36ab",
-                          "name": "Stream",
+                          "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11076/index.m3u8",
@@ -75,8 +75,8 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1796709064597_Vi%E1%BB%87t%20Nam.png",
             "time": "15:00:00",
             "date": "08/12",
-            "blv": "",
-            "is_live": false,
+            "blv": "Bỉm Sữa",
+            "is_live": true,
             "time_sort": 1796716800,
             "cate_type": "billiards"
           },
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f7865f36ab_3ff13733_20261208.png?v=3ff13733",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-46bb756ef2",
+          "name": "Bình Chuẩn vs Tkon BỊPVL | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-46bb756ef2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-46bb756ef2",
+                  "name": "Bình Chuẩn vs Tkon BỊPVL",
+                  "streams": [
+                    {
+                      "id": "st-46bb756ef2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-46bb756ef2",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11079/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗚𝗶𝗮̉𝗶 𝗱𝗮̂́𝘂 𝗦𝗶𝗲̂𝘂 𝗕𝗶̣𝗽 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
+            "team_a": "Bình Chuẩn",
+            "team_b": "Tkon BỊPVL",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796713477591_Screenshot%202026-12-03%20120523.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1777147422361_Screenshot%202026-04-26%20030339.png",
+            "time": "15:00:00",
+            "date": "08/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": true,
+            "time_sort": 1796716800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-46bb756ef2_6a7f0cf6_20261208.png?v=6a7f0cf6",
             "width": 1600,
             "height": 1200
           }
@@ -164,7 +237,7 @@
         },
         {
           "id": "chtv-5c748837ef",
-          "name": "Thiện Lương vs 1 | 15:00 08/12",
+          "name": "Thiện Lương vs Dũng Moi | 15:00 08/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -183,7 +256,7 @@
               "contents": [
                 {
                   "id": "ct-5c748837ef",
-                  "name": "Thiện Lương vs 1",
+                  "name": "Thiện Lương vs Dũng Moi",
                   "streams": [
                     {
                       "id": "st-5c748837ef",
@@ -216,9 +289,9 @@
           "org_metadata": {
             "league": "𝗚𝗶𝗮̉𝗶 𝗱𝗮̂́𝘂 𝗦𝗶𝗲̂𝘂 𝗕𝗶̣𝗽 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
             "team_a": "Thiện Lương",
-            "team_b": "1",
+            "team_b": "Dũng Moi",
             "logo_a": "https://cdn-choangtv.com/img/logo/1796713215735_Thi%E1%BB%87n%20L%C6%B0%C6%A1ng.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796713231313_Screenshot%202026-12-05%20115315.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796715943872_Screenshot%202026-12-08%20144535.png",
             "time": "15:00:00",
             "date": "08/12",
             "blv": "",
@@ -230,80 +303,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5c748837ef_46468b92_20261208.png?v=46468b92",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-46bb756ef2",
-          "name": "Bình Chuẩn vs Tkon BỊPVL | 15:00 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-46bb756ef2",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-46bb756ef2",
-                  "name": "Bình Chuẩn vs Tkon BỊPVL",
-                  "streams": [
-                    {
-                      "id": "st-46bb756ef2",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-46bb756ef2",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11079/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗚𝗶𝗮̉𝗶 𝗱𝗮̂́𝘂 𝗦𝗶𝗲̂𝘂 𝗕𝗶̣𝗽 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
-            "team_a": "Bình Chuẩn",
-            "team_b": "Tkon BỊPVL",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796713477591_Screenshot%202026-12-03%20120523.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1777147422361_Screenshot%202026-04-26%20030339.png",
-            "time": "15:00:00",
-            "date": "08/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796716800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-46bb756ef2_6a7f0cf6_20261208.png?v=6a7f0cf6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5c748837ef_90b12637_20261208.png?v=90b12637",
             "width": 1600,
             "height": 1200
           }
