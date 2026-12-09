@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-c9788341bd",
-          "name": "Sỹ Beep vs Hải Đăng | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c9788341bd",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c9788341bd",
-                  "name": "Sỹ Beep vs Hải Đăng",
-                  "streams": [
-                    {
-                      "id": "st-c9788341bd",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c9788341bd",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11098/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "toptop",
-            "team_a": "Sỹ Beep",
-            "team_b": "Hải Đăng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796791224407_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796791224063_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:20:00",
-            "date": "09/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1796797200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c9788341bd_4e860dbc_20261209.png?v=4e860dbc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-494469824f",
           "name": "QUÂN CON vs DŨNG MOI | Lee Min Hoo",
