@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,6 +163,79 @@
           }
         },
         {
+          "id": "chtv-f378a88b0c",
+          "name": "Reden “lipa” vs honjoe | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f378a88b0c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-f378a88b0c",
+                  "name": "Reden “lipa” vs honjoe",
+                  "streams": [
+                    {
+                      "id": "st-f378a88b0c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f378a88b0c",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11119/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "hẹ hẹ",
+            "team_a": "Reden “lipa”",
+            "team_b": "honjoe",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796830566733_Philippines.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796830566929_Philippines.png",
+            "time": "22:35:00",
+            "date": "09/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1796830500,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f378a88b0c_fe5fa8b6_20261209.png?v=fe5fa8b6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-1f88ac286d",
           "name": "Arsenal vs Real Madrid | 03:00 10/12",
           "type": "single",
@@ -231,6 +304,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1f88ac286d_707a82b0_20261209.png?v=707a82b0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3a9358d1f5",
+          "name": "PSV Eindhoven vs Atletico Madrid | 03:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3a9358d1f5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3a9358d1f5",
+                  "name": "PSV Eindhoven vs Atletico Madrid",
+                  "streams": [
+                    {
+                      "id": "st-3a9358d1f5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3a9358d1f5",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11105/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "PSV Eindhoven",
+            "team_b": "Atletico Madrid",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796807971097_Screenshot%202026-12-09%20161923.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796808002575_Screenshot%202026-12-02%20164133.png",
+            "time": "03:00:00",
+            "date": "10/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796846400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3a9358d1f5_74bd37b0_20261209.png?v=74bd37b0",
             "width": 1600,
             "height": 1200
           }
@@ -377,79 +523,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-efc7308a00_63c03f1e_20261209.png?v=63c03f1e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-3a9358d1f5",
-          "name": "PSV Eindhoven vs Atletico Madrid | 03:00 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3a9358d1f5",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-3a9358d1f5",
-                  "name": "PSV Eindhoven vs Atletico Madrid",
-                  "streams": [
-                    {
-                      "id": "st-3a9358d1f5",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3a9358d1f5",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11105/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "PSV Eindhoven",
-            "team_b": "Atletico Madrid",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796807971097_Screenshot%202026-12-09%20161923.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796808002575_Screenshot%202026-12-02%20164133.png",
-            "time": "03:00:00",
-            "date": "10/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796846400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3a9358d1f5_74bd37b0_20261209.png?v=74bd37b0",
             "width": 1600,
             "height": 1200
           }
