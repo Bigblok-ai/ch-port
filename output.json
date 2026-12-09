@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -231,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d769464089_d47b7ec9_20261209.png?v=d47b7ec9",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c6c4cf12c1",
+          "name": "Bình chuẩn vs maluto | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c6c4cf12c1",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c6c4cf12c1",
+                  "name": "Bình chuẩn vs maluto",
+                  "streams": [
+                    {
+                      "id": "st-c6c4cf12c1",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c6c4cf12c1",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11113/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "Bình chuẩn",
+            "team_b": "maluto",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796819161340_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796819163502_Screenshot%202026-11-24%20165734.png",
+            "time": "19:26:00",
+            "date": "09/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1796819160,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c6c4cf12c1_72ea5325_20261209.png?v=72ea5325",
             "width": 1600,
             "height": 1200
           }
