@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-9795f54c57",
-          "name": "yogi vs ponco | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9795f54c57",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-9795f54c57",
-                  "name": "yogi vs ponco",
-                  "streams": [
-                    {
-                      "id": "st-9795f54c57",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9795f54c57",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11106/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "yogi",
-            "team_b": "ponco",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796808406867_Screenshot%202026-11-27%20215836.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796808468625_Screenshot%202026-11-27%20215850.png",
-            "time": "16:26:00",
-            "date": "09/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1796808360,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9795f54c57_cfaa5ef7_20261209.png?v=cfaa5ef7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-4782bc9e68",
           "name": "quân con vs kiên sếu | Kèn Kèn",
