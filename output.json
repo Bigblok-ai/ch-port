@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-a82f80875d",
-          "name": "ko ping chung vs Zhao Jinbo | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a82f80875d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a82f80875d",
-                  "name": "ko ping chung vs Zhao Jinbo",
-                  "streams": [
-                    {
-                      "id": "st-a82f80875d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a82f80875d",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11189/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "chinese pool",
-            "team_a": "ko ping chung",
-            "team_b": "Zhao Jinbo",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796901677749_Screenshot%202026-12-10%20182111.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796901692669_Screenshot%202026-12-10%20182125.png",
-            "time": "19:00:00",
-            "date": "10/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1796904000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a82f80875d_276ba937_20261210.png?v=276ba937",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-b84cb206f5",
           "name": "Hoàng vs đạt phi | SÊ KÔÔ",
