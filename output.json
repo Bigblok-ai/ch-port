@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-7b44ca55eb",
-          "name": "LƯƠNG VĂN NAM vs NGUYỄN VĂN HOÀNG | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7b44ca55eb",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7b44ca55eb",
-                  "name": "LƯƠNG VĂN NAM vs NGUYỄN VĂN HOÀNG",
-                  "streams": [
-                    {
-                      "id": "st-7b44ca55eb",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7b44ca55eb",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11188/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "LƯƠNG VĂN NAM",
-            "team_b": "NGUYỄN VĂN HOÀNG",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796890153482_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796890153100_Vi%E1%BB%87t%20Nam.png",
-            "time": "15:00:00",
-            "date": "10/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1796889600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7b44ca55eb_cdc39099_20261210.png?v=cdc39099",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-1df4ce24ca",
           "name": "Nguyễn Đức Trung vs Bora Duru | Lee Min Hoo",
@@ -236,6 +163,152 @@
           }
         },
         {
+          "id": "chtv-7b44ca55eb",
+          "name": "LƯƠNG VĂN NAM vs NGUYỄN VĂN HOÀNG | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7b44ca55eb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7b44ca55eb",
+                  "name": "LƯƠNG VĂN NAM vs NGUYỄN VĂN HOÀNG",
+                  "streams": [
+                    {
+                      "id": "st-7b44ca55eb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7b44ca55eb",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11188/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "LƯƠNG VĂN NAM",
+            "team_b": "NGUYỄN VĂN HOÀNG",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796890153482_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796890153100_Vi%E1%BB%87t%20Nam.png",
+            "time": "15:00:00",
+            "date": "10/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1796889600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7b44ca55eb_cdc39099_20261210.png?v=cdc39099",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-5c4de82574",
+          "name": "Baseth Mocaibat vs Nguyễn Văn Huynh | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5c4de82574",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5c4de82574",
+                  "name": "Baseth Mocaibat vs Nguyễn Văn Huynh",
+                  "streams": [
+                    {
+                      "id": "st-5c4de82574",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5c4de82574",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11178/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Baseth Mocaibat",
+            "team_b": "Nguyễn Văn Huynh",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796873021895_Baseth%20Mocaibat.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796873030083_V%C4%82N%20HUYNH.jpg",
+            "time": "17:00:00",
+            "date": "10/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1796896800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5c4de82574_4471f90f_20261210.png?v=4471f90f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-694d245e92",
           "name": "Rodrigo geronimo vs Chen Chen Wei | 17:00 10/12",
           "type": "single",
@@ -309,8 +382,8 @@
           }
         },
         {
-          "id": "chtv-5c4de82574",
-          "name": "Baseth Mocaibat vs Nguyễn Văn Huynh | 17:00 10/12 | Xinh Yeu",
+          "id": "chtv-0f2cb7f5f0",
+          "name": "Đinh Chấn Kiệt vs Đỗ Văn Khải | 17:00 10/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -324,23 +397,23 @@
           ],
           "sources": [
             {
-              "id": "src-5c4de82574",
+              "id": "src-0f2cb7f5f0",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-5c4de82574",
-                  "name": "Baseth Mocaibat vs Nguyễn Văn Huynh",
+                  "id": "ct-0f2cb7f5f0",
+                  "name": "Đinh Chấn Kiệt vs Đỗ Văn Khải",
                   "streams": [
                     {
-                      "id": "st-5c4de82574",
+                      "id": "st-0f2cb7f5f0",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-5c4de82574",
-                          "name": "Xinh Yeu",
+                          "id": "lnk-0f2cb7f5f0",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11178/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11174/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -361,13 +434,13 @@
           ],
           "org_metadata": {
             "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Baseth Mocaibat",
-            "team_b": "Nguyễn Văn Huynh",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796873021895_Baseth%20Mocaibat.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796873030083_V%C4%82N%20HUYNH.jpg",
+            "team_a": "Đinh Chấn Kiệt",
+            "team_b": "Đỗ Văn Khải",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796871355716_D%C5%A9ng%20%20Moii.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796871375270_%C4%90%E1%BB%97%20V%C4%83n%20Kh%E1%BA%A3i.jpg",
             "time": "17:00:00",
             "date": "10/12",
-            "blv": "Xinh Yeu",
+            "blv": "",
             "is_live": false,
             "time_sort": 1796896800,
             "cate_type": "billiards"
@@ -376,7 +449,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5c4de82574_4471f90f_20261210.png?v=4471f90f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f2cb7f5f0_a198f5af_20261210.png?v=a198f5af",
             "width": 1600,
             "height": 1200
           }
@@ -1107,79 +1180,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6522d38559_a934a74c_20261210.png?v=a934a74c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-0f2cb7f5f0",
-          "name": "Đinh Chấn Kiệt vs Đỗ Văn Khải | 17:00 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0f2cb7f5f0",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0f2cb7f5f0",
-                  "name": "Đinh Chấn Kiệt vs Đỗ Văn Khải",
-                  "streams": [
-                    {
-                      "id": "st-0f2cb7f5f0",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0f2cb7f5f0",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11174/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Đinh Chấn Kiệt",
-            "team_b": "Đỗ Văn Khải",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796871355716_D%C5%A9ng%20%20Moii.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796871375270_%C4%90%E1%BB%97%20V%C4%83n%20Kh%E1%BA%A3i.jpg",
-            "time": "17:00:00",
-            "date": "10/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796896800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f2cb7f5f0_a198f5af_20261210.png?v=a198f5af",
             "width": 1600,
             "height": 1200
           }
