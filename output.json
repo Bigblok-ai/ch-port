@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-1df4ce24ca",
-          "name": "Nguyễn Đức Trung vs Bora Duru | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1df4ce24ca",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-1df4ce24ca",
-                  "name": "Nguyễn Đức Trung vs Bora Duru",
-                  "streams": [
-                    {
-                      "id": "st-1df4ce24ca",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1df4ce24ca",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11158/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Nguyễn Đức Trung",
-            "team_b": "Bora Duru",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1766638122501_HUY.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796870798570_Bora%20Duru.png",
-            "time": "15:00:00",
-            "date": "10/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1796889600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1df4ce24ca_4f6d03d6_20261210.png?v=4f6d03d6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-ce76184ada",
           "name": "Alexis Ferrer vs Đinh Ngọc Duy | Xinh Yeu",
           "type": "single",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ce76184ada_0c45f99e_20261210.png?v=0c45f99e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-1df4ce24ca",
+          "name": "Nguyễn Đức Trung vs Bora Duru | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1df4ce24ca",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-1df4ce24ca",
+                  "name": "Nguyễn Đức Trung vs Bora Duru",
+                  "streams": [
+                    {
+                      "id": "st-1df4ce24ca",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1df4ce24ca",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11158/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Nguyễn Đức Trung",
+            "team_b": "Bora Duru",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1766638122501_HUY.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796870798570_Bora%20Duru.png",
+            "time": "15:00:00",
+            "date": "10/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1796889600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1df4ce24ca_4f6d03d6_20261210.png?v=4f6d03d6",
             "width": 1600,
             "height": 1200
           }
