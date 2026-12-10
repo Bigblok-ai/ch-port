@@ -307,6 +307,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-82d2e08991",
+          "name": "AC Milan vs Sunderland | 03:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-82d2e08991",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-82d2e08991",
+                  "name": "AC Milan vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-82d2e08991",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-82d2e08991",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11191/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "AC Milan",
+            "team_b": "Sunderland",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796902281949_Screenshot%202026-12-06%20154936.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796902300923_Screenshot%202026-12-02%20163209.png",
+            "time": "03:00:00",
+            "date": "11/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796932800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-82d2e08991_780a616b_20261210.png?v=780a616b",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
