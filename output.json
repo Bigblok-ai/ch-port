@@ -11,44 +11,44 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-83641b9a95",
-          "name": "Anthony Cortes Raga vs Đỗ Thế Kiên | 17:00 11/12 | Xinh Yeu",
+          "id": "chtv-a55ad093ba",
+          "name": "Jonas Ruga Magpantay vs Trịnh Văn Bình | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-83641b9a95",
+              "id": "src-a55ad093ba",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-83641b9a95",
-                  "name": "Anthony Cortes Raga vs Đỗ Thế Kiên",
+                  "id": "ct-a55ad093ba",
+                  "name": "Jonas Ruga Magpantay vs Trịnh Văn Bình",
                   "streams": [
                     {
-                      "id": "st-83641b9a95",
+                      "id": "st-a55ad093ba",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-83641b9a95",
-                          "name": "Xinh Yeu",
+                          "id": "lnk-a55ad093ba",
+                          "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11246/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11249/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -69,14 +69,14 @@
           ],
           "org_metadata": {
             "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Anthony Cortes Raga",
-            "team_b": "Đỗ Thế Kiên",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796979553268_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796979563360_Screenshot%202026-11-19%20180418.png",
+            "team_a": "Jonas Ruga Magpantay",
+            "team_b": "Trịnh Văn Bình",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796979820972_Screenshot%202026-12-11%20160334.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796979834992_Screenshot%202026-11-19%20180418.png",
             "time": "17:00:00",
             "date": "11/12",
-            "blv": "Xinh Yeu",
-            "is_live": false,
+            "blv": "Bỉm Sữa",
+            "is_live": true,
             "time_sort": 1796983200,
             "cate_type": "billiards"
           },
@@ -84,23 +84,96 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-83641b9a95_e0682403_20261211.png?v=e0682403",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a55ad093ba_119c962d_20261211.png?v=119c962d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-29432bd5de",
+          "name": "Dương Quốc Hoàng vs Nguyễn Phúc Long | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-29432bd5de",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-29432bd5de",
+                  "name": "Dương Quốc Hoàng vs Nguyễn Phúc Long",
+                  "streams": [
+                    {
+                      "id": "st-29432bd5de",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-29432bd5de",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11250/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Dương Quốc Hoàng",
+            "team_b": "Nguyễn Phúc Long",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796979889985_Screenshot%202026-12-11%20160440.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796979905141_Screenshot%202026-11-19%20180418.png",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1796983200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-29432bd5de_636b423c_20261211.png?v=636b423c",
             "width": 1600,
             "height": 1200
           }
         },
         {
           "id": "chtv-2848b343ea",
-          "name": "Albert James Manas vs Chu Việt Hoàng | 17:00 11/12 | Thập Cẩm",
+          "name": "Albert James Manas vs Chu Việt Hoàng | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -149,7 +222,7 @@
             "time": "17:00:00",
             "date": "11/12",
             "blv": "Thập Cẩm",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1796983200,
             "cate_type": "billiards"
           },
@@ -158,444 +231,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2848b343ea_b30ec6b5_20261211.png?v=b30ec6b5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-b3e59951b8",
-          "name": "Bryant Saguiped vs Nguyễn Văn Huynh | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b3e59951b8",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-b3e59951b8",
-                  "name": "Bryant Saguiped vs Nguyễn Văn Huynh",
-                  "streams": [
-                    {
-                      "id": "st-b3e59951b8",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b3e59951b8",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11255/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Bryant Saguiped",
-            "team_b": "Nguyễn Văn Huynh",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796980349760_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796980358463_Screenshot%202026-11-19%20180418.png",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796983200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b3e59951b8_20078930_20261211.png?v=20078930",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-1621105ecc",
-          "name": "Nguyễn Trường Quốc vs Dennis Orcollo | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1621105ecc",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-1621105ecc",
-                  "name": "Nguyễn Trường Quốc vs Dennis Orcollo",
-                  "streams": [
-                    {
-                      "id": "st-1621105ecc",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1621105ecc",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11244/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Nguyễn Trường Quốc",
-            "team_b": "Dennis Orcollo",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796979459875_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796979469426_Screenshot%202026-11-24%20165734.png",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796983200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1621105ecc_81304e80_20261211.png?v=81304e80",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-48adb16657",
-          "name": "Drahcir Mauricio vs Jeffrey Ignacioph | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-48adb16657",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-48adb16657",
-                  "name": "Drahcir Mauricio vs Jeffrey Ignacioph",
-                  "streams": [
-                    {
-                      "id": "st-48adb16657",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-48adb16657",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11245/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Drahcir Mauricio",
-            "team_b": "Jeffrey Ignacioph",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796979518158_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796979520853_Screenshot%202026-11-24%20165734.png",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796983200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-48adb16657_dcccf1dc_20261211.png?v=dcccf1dc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-3b609fe052",
-          "name": "Michael Feliciano vs Sean Mark Malayan | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3b609fe052",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-3b609fe052",
-                  "name": "Michael Feliciano vs Sean Mark Malayan",
-                  "streams": [
-                    {
-                      "id": "st-3b609fe052",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3b609fe052",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11247/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Michael Feliciano",
-            "team_b": "Sean Mark Malayan",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796979669300_Screenshot%202026-12-11%20160103.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796979642706_Screenshot%202026-12-11%20160036.png",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796983200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3b609fe052_a9740d8f_20261211.png?v=a9740d8f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-d130578d46",
-          "name": "Nguyễn Anh Tuấn vs Nguyễn Hoàng Minh Tài | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d130578d46",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-d130578d46",
-                  "name": "Nguyễn Anh Tuấn vs Nguyễn Hoàng Minh Tài",
-                  "streams": [
-                    {
-                      "id": "st-d130578d46",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d130578d46",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11252/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Nguyễn Anh Tuấn",
-            "team_b": "Nguyễn Hoàng Minh Tài",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796980061004_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796980070159_Screenshot%202026-11-19%20180418.png",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796983200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d130578d46_f7b7c39d_20261211.png?v=f7b7c39d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-90c13808c8",
-          "name": "Jefrey Roda vs Kiên Magic | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-90c13808c8",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-90c13808c8",
-                  "name": "Jefrey Roda vs Kiên Magic",
-                  "streams": [
-                    {
-                      "id": "st-90c13808c8",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-90c13808c8",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11248/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Jefrey Roda",
-            "team_b": "Kiên Magic",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796979702105_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796979775279_Screenshot%202026-12-11%20160247.png",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796983200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-90c13808c8_890e9cd6_20261211.png?v=890e9cd6",
             "width": 1600,
             "height": 1200
           }
@@ -820,79 +455,6 @@
           }
         },
         {
-          "id": "chtv-a55ad093ba",
-          "name": "Jonas Ruga Magpantay vs Trịnh Văn Bình | 17:00 11/12 | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a55ad093ba",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a55ad093ba",
-                  "name": "Jonas Ruga Magpantay vs Trịnh Văn Bình",
-                  "streams": [
-                    {
-                      "id": "st-a55ad093ba",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a55ad093ba",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11249/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Jonas Ruga Magpantay",
-            "team_b": "Trịnh Văn Bình",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796979820972_Screenshot%202026-12-11%20160334.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796979834992_Screenshot%202026-11-19%20180418.png",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "Bỉm Sữa",
-            "is_live": false,
-            "time_sort": 1796983200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a55ad093ba_119c962d_20261211.png?v=119c962d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-f4514caa5f",
           "name": "Zoren James Aranas vs Jerson Cumayas | 17:00 11/12",
           "type": "single",
@@ -966,8 +528,8 @@
           }
         },
         {
-          "id": "chtv-29432bd5de",
-          "name": "Dương Quốc Hoàng vs Nguyễn Phúc Long | 17:00 11/12 | Kèn Kèn",
+          "id": "chtv-b3e59951b8",
+          "name": "Bryant Saguiped vs Nguyễn Văn Huynh | 17:00 11/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -981,23 +543,23 @@
           ],
           "sources": [
             {
-              "id": "src-29432bd5de",
+              "id": "src-b3e59951b8",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-29432bd5de",
-                  "name": "Dương Quốc Hoàng vs Nguyễn Phúc Long",
+                  "id": "ct-b3e59951b8",
+                  "name": "Bryant Saguiped vs Nguyễn Văn Huynh",
                   "streams": [
                     {
-                      "id": "st-29432bd5de",
+                      "id": "st-b3e59951b8",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-29432bd5de",
-                          "name": "Kèn Kèn",
+                          "id": "lnk-b3e59951b8",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11250/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11255/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1018,13 +580,13 @@
           ],
           "org_metadata": {
             "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Dương Quốc Hoàng",
-            "team_b": "Nguyễn Phúc Long",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796979889985_Screenshot%202026-12-11%20160440.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796979905141_Screenshot%202026-11-19%20180418.png",
+            "team_a": "Bryant Saguiped",
+            "team_b": "Nguyễn Văn Huynh",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796980349760_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796980358463_Screenshot%202026-11-19%20180418.png",
             "time": "17:00:00",
             "date": "11/12",
-            "blv": "Kèn Kèn",
+            "blv": "",
             "is_live": false,
             "time_sort": 1796983200,
             "cate_type": "billiards"
@@ -1033,7 +595,445 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-29432bd5de_636b423c_20261211.png?v=636b423c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b3e59951b8_20078930_20261211.png?v=20078930",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-1621105ecc",
+          "name": "Nguyễn Trường Quốc vs Dennis Orcollo | 17:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1621105ecc",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-1621105ecc",
+                  "name": "Nguyễn Trường Quốc vs Dennis Orcollo",
+                  "streams": [
+                    {
+                      "id": "st-1621105ecc",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1621105ecc",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11244/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Nguyễn Trường Quốc",
+            "team_b": "Dennis Orcollo",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796979459875_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796979469426_Screenshot%202026-11-24%20165734.png",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796983200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1621105ecc_81304e80_20261211.png?v=81304e80",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3b609fe052",
+          "name": "Michael Feliciano vs Sean Mark Malayan | 17:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3b609fe052",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3b609fe052",
+                  "name": "Michael Feliciano vs Sean Mark Malayan",
+                  "streams": [
+                    {
+                      "id": "st-3b609fe052",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3b609fe052",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11247/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Michael Feliciano",
+            "team_b": "Sean Mark Malayan",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796979669300_Screenshot%202026-12-11%20160103.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796979642706_Screenshot%202026-12-11%20160036.png",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796983200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3b609fe052_a9740d8f_20261211.png?v=a9740d8f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-d130578d46",
+          "name": "Nguyễn Anh Tuấn vs Nguyễn Hoàng Minh Tài | 17:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d130578d46",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d130578d46",
+                  "name": "Nguyễn Anh Tuấn vs Nguyễn Hoàng Minh Tài",
+                  "streams": [
+                    {
+                      "id": "st-d130578d46",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d130578d46",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11252/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Nguyễn Anh Tuấn",
+            "team_b": "Nguyễn Hoàng Minh Tài",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796980061004_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796980070159_Screenshot%202026-11-19%20180418.png",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796983200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d130578d46_f7b7c39d_20261211.png?v=f7b7c39d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-90c13808c8",
+          "name": "Jefrey Roda vs Kiên Magic | 17:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-90c13808c8",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-90c13808c8",
+                  "name": "Jefrey Roda vs Kiên Magic",
+                  "streams": [
+                    {
+                      "id": "st-90c13808c8",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-90c13808c8",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11248/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Jefrey Roda",
+            "team_b": "Kiên Magic",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796979702105_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796979775279_Screenshot%202026-12-11%20160247.png",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796983200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-90c13808c8_890e9cd6_20261211.png?v=890e9cd6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-48adb16657",
+          "name": "Drahcir Mauricio vs Jeffrey Ignacioph | 17:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-48adb16657",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-48adb16657",
+                  "name": "Drahcir Mauricio vs Jeffrey Ignacioph",
+                  "streams": [
+                    {
+                      "id": "st-48adb16657",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-48adb16657",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11245/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Drahcir Mauricio",
+            "team_b": "Jeffrey Ignacioph",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796979518158_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796979520853_Screenshot%202026-11-24%20165734.png",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796983200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-48adb16657_dcccf1dc_20261211.png?v=dcccf1dc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-83641b9a95",
+          "name": "Anthony Cortes Raga vs Đỗ Thế Kiên | 17:00 11/12 | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-83641b9a95",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-83641b9a95",
+                  "name": "Anthony Cortes Raga vs Đỗ Thế Kiên",
+                  "streams": [
+                    {
+                      "id": "st-83641b9a95",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-83641b9a95",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11246/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Anthony Cortes Raga",
+            "team_b": "Đỗ Thế Kiên",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796979553268_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796979563360_Screenshot%202026-11-19%20180418.png",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "Xinh Yeu",
+            "is_live": false,
+            "time_sort": 1796983200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-83641b9a95_e0682403_20261211.png?v=e0682403",
             "width": 1600,
             "height": 1200
           }
