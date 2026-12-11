@@ -11,11 +11,84 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-48b7163ae7",
+          "name": "LÊ ĐỨC THÀNH vs HOÀNG JK | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-48b7163ae7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-48b7163ae7",
+                  "name": "LÊ ĐỨC THÀNH vs HOÀNG JK",
+                  "streams": [
+                    {
+                      "id": "st-48b7163ae7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-48b7163ae7",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11258/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "LÊ ĐỨC THÀNH",
+            "team_b": "HOÀNG JK",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796989246382_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796989248582_Screenshot%202026-11-19%20180418.png",
+            "time": "17:00:00",
+            "date": "11/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1796983200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-48b7163ae7_5be8b431_20261211.png?v=5be8b431",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-83641b9a95",
           "name": "Anthony Cortes Raga vs Đỗ Thế Kiên | Xinh Yeu",
