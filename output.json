@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-4124b89a6b",
+          "name": "carding vs buboy | 22:04 11/12 | Bỉm Sữa",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4124b89a6b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4124b89a6b",
+                  "name": "carding vs buboy",
+                  "streams": [
+                    {
+                      "id": "st-4124b89a6b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4124b89a6b",
+                          "name": "Bỉm Sữa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11266/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "carding",
+            "team_b": "buboy",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797001475431_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797001477605_Screenshot%202026-11-24%20165734.png",
+            "time": "22:04:00",
+            "date": "11/12",
+            "blv": "Bỉm Sữa",
+            "is_live": false,
+            "time_sort": 1797001440,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4124b89a6b_4cb4d21e_20261211.png?v=4cb4d21e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
