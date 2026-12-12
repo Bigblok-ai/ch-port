@@ -11,11 +11,84 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-2ba0ec5d91",
+          "name": "Michael Feliciano vs Nguyễn Công Thành | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2ba0ec5d91",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-2ba0ec5d91",
+                  "name": "Michael Feliciano vs Nguyễn Công Thành",
+                  "streams": [
+                    {
+                      "id": "st-2ba0ec5d91",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2ba0ec5d91",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11354/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Michael Feliciano",
+            "team_b": "Nguyễn Công Thành",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797076021157_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797076030079_Screenshot%202026-11-19%20180418.png",
+            "time": "18:00:00",
+            "date": "12/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797073200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2ba0ec5d91_ed13774d_20261212.png?v=ed13774d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-eba620d28c",
           "name": "Dương Quốc Hoàng vs Lường Đức Thiện | SÊ KÔÔ",
@@ -85,6 +158,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-eba620d28c_2f522a2d_20261212.png?v=2f522a2d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-38d98e4d85",
+          "name": "Albert James Manas vs Tùng Hip | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-38d98e4d85",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-38d98e4d85",
+                  "name": "Albert James Manas vs Tùng Hip",
+                  "streams": [
+                    {
+                      "id": "st-38d98e4d85",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-38d98e4d85",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11342/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Albert James Manas",
+            "team_b": "Tùng Hip",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797076330919_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797076333716_Screenshot%202026-11-19%20180418.png",
+            "time": "18:00:00",
+            "date": "12/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1797073200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-38d98e4d85_859bc612_20261212.png?v=859bc612",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-4b6482db9c",
+          "name": "Nguyễn Anh Tuấn vs Chu Việt Hoàng | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4b6482db9c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4b6482db9c",
+                  "name": "Nguyễn Anh Tuấn vs Chu Việt Hoàng",
+                  "streams": [
+                    {
+                      "id": "st-4b6482db9c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4b6482db9c",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11348/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Nguyễn Anh Tuấn",
+            "team_b": "Chu Việt Hoàng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797076185078_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797076187538_Screenshot%202026-11-19%20180418.png",
+            "time": "18:00:00",
+            "date": "12/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797073200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4b6482db9c_8dc50902_20261212.png?v=8dc50902",
             "width": 1600,
             "height": 1200
           }
@@ -231,152 +450,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0572e9083a_cbf3bac2_20261212.png?v=cbf3bac2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-38d98e4d85",
-          "name": "Albert James Manas vs Tùng Hip | Xinh Yeu",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-38d98e4d85",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-38d98e4d85",
-                  "name": "Albert James Manas vs Tùng Hip",
-                  "streams": [
-                    {
-                      "id": "st-38d98e4d85",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-38d98e4d85",
-                          "name": "Xinh Yeu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11342/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Albert James Manas",
-            "team_b": "Tùng Hip",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797076330919_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797076333716_Screenshot%202026-11-19%20180418.png",
-            "time": "18:00:00",
-            "date": "12/12",
-            "blv": "Xinh Yeu",
-            "is_live": true,
-            "time_sort": 1797073200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-38d98e4d85_859bc612_20261212.png?v=859bc612",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-2ba0ec5d91",
-          "name": "Michael Feliciano vs Nguyễn Công Thành | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2ba0ec5d91",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-2ba0ec5d91",
-                  "name": "Michael Feliciano vs Nguyễn Công Thành",
-                  "streams": [
-                    {
-                      "id": "st-2ba0ec5d91",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2ba0ec5d91",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11354/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Michael Feliciano",
-            "team_b": "Nguyễn Công Thành",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797076021157_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797076030079_Screenshot%202026-11-19%20180418.png",
-            "time": "18:00:00",
-            "date": "12/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1797073200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2ba0ec5d91_ed13774d_20261212.png?v=ed13774d",
             "width": 1600,
             "height": 1200
           }
