@@ -90,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-38d98e4d85",
-          "name": "1 vs 1 | 18:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-38d98e4d85",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-38d98e4d85",
-                  "name": "1 vs 1",
-                  "streams": [
-                    {
-                      "id": "st-38d98e4d85",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-38d98e4d85",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11342/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "1",
-            "team_b": "1",
-            "logo_a": "",
-            "logo_b": "",
-            "time": "18:00:00",
-            "date": "12/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797073200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-38d98e4d85_6654c734_20261212.png?v=6654c734",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-4f2e8f43dd",
           "name": "Dortmund vs Augsburg | 21:30 12/12",
           "type": "single",
@@ -231,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4f2e8f43dd_a80a24ab_20261212.png?v=a80a24ab",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e3c392bbfb",
+          "name": "Fulham vs Brentford | 22:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e3c392bbfb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e3c392bbfb",
+                  "name": "Fulham vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-e3c392bbfb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3c392bbfb",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11331/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Fulham",
+            "team_b": "Brentford",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797068092310_Screenshot%202026-12-03%20200414.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797068107422_Screenshot%202026-12-02%20163600.png",
+            "time": "22:00:00",
+            "date": "12/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797087600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e3c392bbfb_cc68018c_20261212.png?v=cc68018c",
             "width": 1600,
             "height": 1200
           }
@@ -382,79 +382,6 @@
           }
         },
         {
-          "id": "chtv-e3c392bbfb",
-          "name": "Fulham vs Brentford | 22:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e3c392bbfb",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-e3c392bbfb",
-                  "name": "Fulham vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-e3c392bbfb",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3c392bbfb",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11331/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Fulham",
-            "team_b": "Brentford",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797068092310_Screenshot%202026-12-03%20200414.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797068107422_Screenshot%202026-12-02%20163600.png",
-            "time": "22:00:00",
-            "date": "12/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797087600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e3c392bbfb_cc68018c_20261212.png?v=cc68018c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-4e12098aae",
           "name": "Paris Saint-Germain vs Paris FC | 23:15 12/12",
           "type": "single",
@@ -523,6 +450,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4e12098aae_906b72ed_20261212.png?v=906b72ed",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-adeb18f496",
+          "name": "Man City vs Chelsea | 00:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-adeb18f496",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-adeb18f496",
+                  "name": "Man City vs Chelsea",
+                  "streams": [
+                    {
+                      "id": "st-adeb18f496",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-adeb18f496",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11336/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Man City",
+            "team_b": "Chelsea",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797068525954_Screenshot%202026-12-02%20163326.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797068532905_Screenshot%202026-12-02%20162950.png",
+            "time": "00:30:00",
+            "date": "13/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797096600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-adeb18f496_fdf4c3e0_20261212.png?v=fdf4c3e0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e78ab6b335",
+          "name": "Malaga vs Barcelona | 00:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e78ab6b335",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e78ab6b335",
+                  "name": "Malaga vs Barcelona",
+                  "streams": [
+                    {
+                      "id": "st-e78ab6b335",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e78ab6b335",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11339/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Malaga",
+            "team_b": "Barcelona",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797068754495_Screenshot%202026-12-12%20164548.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797068769936_Screenshot%202026-12-02%20164056.png",
+            "time": "00:30:00",
+            "date": "13/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797096600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e78ab6b335_11098b73_20261212.png?v=11098b73",
             "width": 1600,
             "height": 1200
           }
