@@ -90,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-4f2e8f43dd",
-          "name": "Dortmund vs Augsburg | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4f2e8f43dd",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4f2e8f43dd",
-                  "name": "Dortmund vs Augsburg",
-                  "streams": [
-                    {
-                      "id": "st-4f2e8f43dd",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4f2e8f43dd",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11334/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Dortmund",
-            "team_b": "Augsburg",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797068322167_Screenshot%202026-12-09%20161619.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797068359076_Screenshot%202026-12-11%20192138.png",
-            "time": "21:30:00",
-            "date": "12/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797085800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4f2e8f43dd_a80a24ab_20261212.png?v=a80a24ab",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-8f670531ce",
           "name": "biado vs emong 6-10 | Kèn Kèn",
           "type": "single",
@@ -237,16 +164,16 @@
         },
         {
           "id": "chtv-4e12098aae",
-          "name": "Paris Saint-Germain vs Paris FC | 23:15 12/12 | Thập Cẩm",
+          "name": "Paris Saint-Germain vs Paris FC | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -295,7 +222,7 @@
             "time": "23:15:00",
             "date": "12/12",
             "blv": "Thập Cẩm",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797092100,
             "cate_type": "billiards"
           },
