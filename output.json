@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-4449b04f9e",
-          "name": "Aivhan Maluto vs Đỗ Thế Kiên | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4449b04f9e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4449b04f9e",
-                  "name": "Aivhan Maluto vs Đỗ Thế Kiên",
-                  "streams": [
-                    {
-                      "id": "st-4449b04f9e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4449b04f9e",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11350/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Aivhan Maluto",
-            "team_b": "Đỗ Thế Kiên",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797076127019_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797076136954_Screenshot%202026-11-19%20180418.png",
-            "time": "18:00:00",
-            "date": "12/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1797073200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4449b04f9e_c813c113_20261212.png?v=c813c113",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-b69454eea4",
           "name": "Ko Ping-Chung vs Xue Zhenqi | GIÀNG A PHỌ",
