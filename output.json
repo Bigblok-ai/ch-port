@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-bcce77fd7d",
-          "name": "Jerson Cumayas vs Nguyễn Hoàng Minh Tài | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bcce77fd7d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-bcce77fd7d",
-                  "name": "Jerson Cumayas vs Nguyễn Hoàng Minh Tài",
-                  "streams": [
-                    {
-                      "id": "st-bcce77fd7d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bcce77fd7d",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11366/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Jerson Cumayas",
-            "team_b": "Nguyễn Hoàng Minh Tài",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797122367168_JERSON%20CUMAYAS.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797122363319_NGUY%E1%BB%84N%20HO%C3%80NG%20MINH%20T%C3%80I.jpg",
-            "time": "10:30:00",
-            "date": "13/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797132600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bcce77fd7d_be10c718_20261213.png?v=be10c718",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-5b04a38a75",
           "name": "Mickey Krause vs Bryant Saguiped | Lee Min Hoo",
@@ -304,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-21298c8c05_49a7dfc4_20261213.png?v=49a7dfc4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-5bdb892ac2",
+          "name": "Nguyễn Tiến Minh vs Jerson Cumayas | 13:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5bdb892ac2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5bdb892ac2",
+                  "name": "Nguyễn Tiến Minh vs Jerson Cumayas",
+                  "streams": [
+                    {
+                      "id": "st-5bdb892ac2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5bdb892ac2",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11375/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Nguyễn Tiến Minh",
+            "team_b": "Jerson Cumayas",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797140104942_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797140104781_Philippines.png",
+            "time": "13:00:00",
+            "date": "13/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797141600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5bdb892ac2_c9a5b913_20261213.png?v=c9a5b913",
             "width": 1600,
             "height": 1200
           }
