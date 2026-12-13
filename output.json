@@ -17,6 +17,79 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "chtv-d31da470b1",
+          "name": "Kristina Tkach vs Pia Filler | 00:13 14/12 | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d31da470b1",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d31da470b1",
+                  "name": "Kristina Tkach vs Pia Filler",
+                  "streams": [
+                    {
+                      "id": "st-d31da470b1",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d31da470b1",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11392/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "Kristina Tkach",
+            "team_b": "Pia Filler",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797182003644_Screenshot%202026-11-27%20215836.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797182005952_Screenshot%202026-11-27%20215850.png",
+            "time": "00:13:00",
+            "date": "14/12",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1797181980,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d31da470b1_0044e219_20261214.png?v=0044e219",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-3607cc6225",
           "name": "Crystal Palace vs Manchester United | 02:00 14/12",
           "type": "single",
