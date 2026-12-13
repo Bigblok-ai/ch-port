@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,6 +90,79 @@
           }
         },
         {
+          "id": "chtv-5bdb892ac2",
+          "name": "Nguyễn Tiến Minh vs Jerson Cumayas | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5bdb892ac2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5bdb892ac2",
+                  "name": "Nguyễn Tiến Minh vs Jerson Cumayas",
+                  "streams": [
+                    {
+                      "id": "st-5bdb892ac2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5bdb892ac2",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11375/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Nguyễn Tiến Minh",
+            "team_b": "Jerson Cumayas",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797140104942_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797140104781_Philippines.png",
+            "time": "13:00:00",
+            "date": "13/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797141600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5bdb892ac2_c9a5b913_20261213.png?v=c9a5b913",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-21298c8c05",
           "name": "Jonas Ruga Magpantay vs Anthony Cortes Raga | 13:00 13/12",
           "type": "single",
@@ -163,8 +236,8 @@
           }
         },
         {
-          "id": "chtv-5bdb892ac2",
-          "name": "Nguyễn Tiến Minh vs Jerson Cumayas | 13:00 13/12",
+          "id": "chtv-1d01a5f519",
+          "name": "Drahcir Mauricio vs 1 | 13:00 13/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -178,23 +251,23 @@
           ],
           "sources": [
             {
-              "id": "src-5bdb892ac2",
+              "id": "src-1d01a5f519",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-5bdb892ac2",
-                  "name": "Nguyễn Tiến Minh vs Jerson Cumayas",
+                  "id": "ct-1d01a5f519",
+                  "name": "Drahcir Mauricio vs 1",
                   "streams": [
                     {
-                      "id": "st-5bdb892ac2",
+                      "id": "st-1d01a5f519",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-5bdb892ac2",
+                          "id": "lnk-1d01a5f519",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11375/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11377/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -215,10 +288,10 @@
           ],
           "org_metadata": {
             "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Nguyễn Tiến Minh",
-            "team_b": "Jerson Cumayas",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797140104942_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797140104781_Philippines.png",
+            "team_a": "Drahcir Mauricio",
+            "team_b": "1",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797140643229_Philippines.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797140650228_Vi%E1%BB%87t%20Nam.png",
             "time": "13:00:00",
             "date": "13/12",
             "blv": "",
@@ -230,7 +303,80 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5bdb892ac2_c9a5b913_20261213.png?v=c9a5b913",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1d01a5f519_580d965c_20261213.png?v=580d965c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ad7825ded5",
+          "name": "Mickey Krause vs Rodrigo geronimo | 13:00 13/12 | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ad7825ded5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ad7825ded5",
+                  "name": "Mickey Krause vs Rodrigo geronimo",
+                  "streams": [
+                    {
+                      "id": "st-ad7825ded5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ad7825ded5",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11376/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Mickey Krause",
+            "team_b": "Rodrigo geronimo",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797140531985_Screenshot%202026-12-13%20124205.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797140532097_Philippines.png",
+            "time": "13:00:00",
+            "date": "13/12",
+            "blv": "Tào A Man",
+            "is_live": false,
+            "time_sort": 1797141600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ad7825ded5_b08e6690_20261213.png?v=b08e6690",
             "width": 1600,
             "height": 1200
           }
