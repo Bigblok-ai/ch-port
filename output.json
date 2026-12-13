@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,6 +163,152 @@
           }
         },
         {
+          "id": "chtv-3c132f83c8",
+          "name": "AJ Manas vs Ado Assis | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3c132f83c8",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3c132f83c8",
+                  "name": "AJ Manas vs Ado Assis",
+                  "streams": [
+                    {
+                      "id": "st-3c132f83c8",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3c132f83c8",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11391/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "AJ Manas",
+            "team_b": "Ado Assis",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797166862438_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797166864498_Screenshot%202026-11-24%20165734.png",
+            "time": "20:01:00",
+            "date": "13/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1797166860,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3c132f83c8_5569e77a_20261213.png?v=5569e77a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-76512d44b1",
+          "name": "Arsenal vs Bournemouth | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-76512d44b1",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-76512d44b1",
+                  "name": "Arsenal vs Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-76512d44b1",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-76512d44b1",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11381/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Arsenal",
+            "team_b": "Bournemouth",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797156680415_Screenshot%202026-12-02%20163640.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797156720237_Screenshot%202026-12-13%20171154.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797170400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-76512d44b1_76d1ef6f_20261213.png?v=76d1ef6f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-35f7a7f42e",
           "name": "Inter Milan vs Torino | 21:00 13/12",
           "type": "single",
@@ -309,152 +455,6 @@
           }
         },
         {
-          "id": "chtv-30cfea7d88",
-          "name": "Brighton vs Everton | 21:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-30cfea7d88",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-30cfea7d88",
-                  "name": "Brighton vs Everton",
-                  "streams": [
-                    {
-                      "id": "st-30cfea7d88",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30cfea7d88",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11382/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Brighton",
-            "team_b": "Everton",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797156762291_Screenshot%202026-12-12%20164351.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797156778257_Screenshot%202026-12-02%20163510.png",
-            "time": "21:00:00",
-            "date": "13/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797170400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-30cfea7d88_fc4cc168_20261213.png?v=fc4cc168",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-76512d44b1",
-          "name": "Arsenal vs Bournemouth | 21:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-76512d44b1",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-76512d44b1",
-                  "name": "Arsenal vs Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-76512d44b1",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-76512d44b1",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11381/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Arsenal",
-            "team_b": "Bournemouth",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797156680415_Screenshot%202026-12-02%20163640.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797156720237_Screenshot%202026-12-13%20171154.png",
-            "time": "21:00:00",
-            "date": "13/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797170400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-76512d44b1_76d1ef6f_20261213.png?v=76d1ef6f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-c249f026f2",
           "name": "carlobiado vs johanchua | 21:00 13/12 | Đại Kê",
           "type": "single",
@@ -523,6 +523,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c249f026f2_2d985f7d_20261213.png?v=2d985f7d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-30cfea7d88",
+          "name": "Brighton vs Everton | 21:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-30cfea7d88",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-30cfea7d88",
+                  "name": "Brighton vs Everton",
+                  "streams": [
+                    {
+                      "id": "st-30cfea7d88",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-30cfea7d88",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11382/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Brighton",
+            "team_b": "Everton",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797156762291_Screenshot%202026-12-12%20164351.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797156778257_Screenshot%202026-12-02%20163510.png",
+            "time": "21:00:00",
+            "date": "13/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797170400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-30cfea7d88_fc4cc168_20261213.png?v=fc4cc168",
             "width": 1600,
             "height": 1200
           }
