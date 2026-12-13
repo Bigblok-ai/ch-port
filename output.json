@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-c249f026f2",
-          "name": "carlobiado vs johanchua | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c249f026f2",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c249f026f2",
-                  "name": "carlobiado vs johanchua",
-                  "streams": [
-                    {
-                      "id": "st-c249f026f2",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c249f026f2",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11390/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "carlobiado",
-            "team_b": "johanchua",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797164719168_Screenshot%202026-12-13%20192513.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797164750106_Screenshot%202026-12-13%20192544.png",
-            "time": "21:00:00",
-            "date": "13/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1797170400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c249f026f2_2d985f7d_20261213.png?v=2d985f7d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-53dbb91162",
           "name": "Hoffenheim vs Bayern Munich | 23:30 13/12",
