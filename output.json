@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-ca2ccb1fd7",
-          "name": "Damian Pinas vs Chris Ewert | SPCHOANG",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ca2ccb1fd7",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ca2ccb1fd7",
-                  "name": "Damian Pinas vs Chris Ewert",
-                  "streams": [
-                    {
-                      "id": "st-ca2ccb1fd7",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ca2ccb1fd7",
-                          "name": "SPCHOANG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11369/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Trận 1 | UFC 335",
-            "team_a": "Damian Pinas",
-            "team_b": "Chris Ewert",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797124818655_ufc335_pinas.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797124819423_ufc335_ewert.png",
-            "time": "09:00:00",
-            "date": "13/12",
-            "blv": "SPCHOANG",
-            "is_live": true,
-            "time_sort": 1797127200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca2ccb1fd7_61741d4a_20261213.png?v=61741d4a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-23d4e634fd",
           "name": "King Green vs Jared Gordon | SPCHOANG",
@@ -382,6 +309,79 @@
           }
         },
         {
+          "id": "chtv-a6d61445bf",
+          "name": "Nguyễn Tiến Minh vs Chu Việt Hoàng | 10:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a6d61445bf",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a6d61445bf",
+                  "name": "Nguyễn Tiến Minh vs Chu Việt Hoàng",
+                  "streams": [
+                    {
+                      "id": "st-a6d61445bf",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a6d61445bf",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11365/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Nguyễn Tiến Minh",
+            "team_b": "Chu Việt Hoàng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797122379393_Ti%E1%BA%BFn%20Minh%20TH.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797122426201_HO%C3%80NG%20PH%C3%9A%20TH%E1%BB%8C.png",
+            "time": "10:30:00",
+            "date": "13/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797132600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a6d61445bf_c17a8932_20261213.png?v=c17a8932",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-7c1d68ac63",
           "name": "Lường Đức Thiện vs Đỗ Thế Kiên | 10:30 13/12",
           "type": "single",
@@ -455,8 +455,8 @@
           }
         },
         {
-          "id": "chtv-3fafbe8852",
-          "name": "Drahcir Mauricio vs Dennis Orcollo | 10:30 13/12",
+          "id": "chtv-fad813141d",
+          "name": "Anthony Cortes Raga vs Michael Feliciano | 10:30 13/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -470,23 +470,23 @@
           ],
           "sources": [
             {
-              "id": "src-3fafbe8852",
+              "id": "src-fad813141d",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-3fafbe8852",
-                  "name": "Drahcir Mauricio vs Dennis Orcollo",
+                  "id": "ct-fad813141d",
+                  "name": "Anthony Cortes Raga vs Michael Feliciano",
                   "streams": [
                     {
-                      "id": "st-3fafbe8852",
+                      "id": "st-fad813141d",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-3fafbe8852",
+                          "id": "lnk-fad813141d",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11363/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11362/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -507,10 +507,10 @@
           ],
           "org_metadata": {
             "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Drahcir Mauricio",
-            "team_b": "Dennis Orcollo",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797076055782_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797076077738_Screenshot%202026-11-24%20165734.png",
+            "team_a": "Anthony Cortes Raga",
+            "team_b": "Michael Feliciano",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797122476007_Anthony%20Cortes%20Raga.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797122479320_Michael%20Feliciano.jpg",
             "time": "10:30:00",
             "date": "13/12",
             "blv": "",
@@ -522,7 +522,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3fafbe8852_e2496312_20261213.png?v=e2496312",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fad813141d_d870fa97_20261213.png?v=d870fa97",
             "width": 1600,
             "height": 1200
           }
@@ -601,8 +601,8 @@
           }
         },
         {
-          "id": "chtv-fad813141d",
-          "name": "Anthony Cortes Raga vs Michael Feliciano | 10:30 13/12",
+          "id": "chtv-3fafbe8852",
+          "name": "Drahcir Mauricio vs Dennis Orcollo | 10:30 13/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -616,23 +616,23 @@
           ],
           "sources": [
             {
-              "id": "src-fad813141d",
+              "id": "src-3fafbe8852",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-fad813141d",
-                  "name": "Anthony Cortes Raga vs Michael Feliciano",
+                  "id": "ct-3fafbe8852",
+                  "name": "Drahcir Mauricio vs Dennis Orcollo",
                   "streams": [
                     {
-                      "id": "st-fad813141d",
+                      "id": "st-3fafbe8852",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-fad813141d",
+                          "id": "lnk-3fafbe8852",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11362/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11363/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -653,10 +653,10 @@
           ],
           "org_metadata": {
             "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Anthony Cortes Raga",
-            "team_b": "Michael Feliciano",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797122476007_Anthony%20Cortes%20Raga.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797122479320_Michael%20Feliciano.jpg",
+            "team_a": "Drahcir Mauricio",
+            "team_b": "Dennis Orcollo",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797076055782_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797076077738_Screenshot%202026-11-24%20165734.png",
             "time": "10:30:00",
             "date": "13/12",
             "blv": "",
@@ -668,7 +668,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fad813141d_d870fa97_20261213.png?v=d870fa97",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3fafbe8852_e2496312_20261213.png?v=e2496312",
             "width": 1600,
             "height": 1200
           }
@@ -888,79 +888,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bcce77fd7d_be10c718_20261213.png?v=be10c718",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a6d61445bf",
-          "name": "Nguyễn Tiến Minh vs Chu Việt Hoàng | 10:30 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a6d61445bf",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a6d61445bf",
-                  "name": "Nguyễn Tiến Minh vs Chu Việt Hoàng",
-                  "streams": [
-                    {
-                      "id": "st-a6d61445bf",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a6d61445bf",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11365/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Nguyễn Tiến Minh",
-            "team_b": "Chu Việt Hoàng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797122379393_Ti%E1%BA%BFn%20Minh%20TH.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797122426201_HO%C3%80NG%20PH%C3%9A%20TH%E1%BB%8C.png",
-            "time": "10:30:00",
-            "date": "13/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797132600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a6d61445bf_c17a8932_20261213.png?v=c17a8932",
             "width": 1600,
             "height": 1200
           }
