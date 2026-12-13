@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-ad7825ded5",
-          "name": "Mickey Krause vs Rodrigo geronimo | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ad7825ded5",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ad7825ded5",
-                  "name": "Mickey Krause vs Rodrigo geronimo",
-                  "streams": [
-                    {
-                      "id": "st-ad7825ded5",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ad7825ded5",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11376/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Mickey Krause",
-            "team_b": "Rodrigo geronimo",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797140531985_Screenshot%202026-12-13%20124205.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797140532097_Philippines.png",
-            "time": "13:00:00",
-            "date": "13/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1797141600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ad7825ded5_b08e6690_20261213.png?v=b08e6690",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-5bdb892ac2",
           "name": "Nguyễn Tiến Minh vs Jerson Cumayas | Thập Cẩm",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5bdb892ac2_c9a5b913_20261213.png?v=c9a5b913",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ad7825ded5",
+          "name": "Mickey Krause vs Rodrigo geronimo | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ad7825ded5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ad7825ded5",
+                  "name": "Mickey Krause vs Rodrigo geronimo",
+                  "streams": [
+                    {
+                      "id": "st-ad7825ded5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ad7825ded5",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11376/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Mickey Krause",
+            "team_b": "Rodrigo geronimo",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797140531985_Screenshot%202026-12-13%20124205.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797140532097_Philippines.png",
+            "time": "13:00:00",
+            "date": "13/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1797141600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ad7825ded5_b08e6690_20261213.png?v=b08e6690",
             "width": 1600,
             "height": 1200
           }
@@ -237,16 +237,16 @@
         },
         {
           "id": "chtv-21298c8c05",
-          "name": "Jonas Ruga Magpantay vs Anthony Cortes Raga | 13:00 13/12 | SÊ KÔÔ",
+          "name": "Jonas Ruga Magpantay vs Anthony Cortes Raga | SÊ KÔÔ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -295,7 +295,7 @@
             "time": "13:00:00",
             "date": "13/12",
             "blv": "SÊ KÔÔ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797141600,
             "cate_type": "billiards"
           },
