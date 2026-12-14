@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-2f4f208b01",
-          "name": "phuong te vs nhân | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2f4f208b01",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-2f4f208b01",
-                  "name": "phuong te vs nhân",
-                  "streams": [
-                    {
-                      "id": "st-2f4f208b01",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2f4f208b01",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11402/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "phuong te",
-            "team_b": "nhân",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797229096700_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797229096777_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:18:00",
-            "date": "14/12",
-            "blv": "Kèn Kèn",
-            "is_live": true,
-            "time_sort": 1797229080,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2f4f208b01_adfcbe26_20261214.png?v=adfcbe26",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-32ec408de1",
           "name": "Zhang Shuo vs Ko Pin-Yi | Bỉm Sữa",
           "type": "single",
@@ -231,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-32ec408de1_f47945d8_20261214.png?v=f47945d8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-b55ac2dc10",
+          "name": "Hsu Jui-An vs Chen Lisheng | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b55ac2dc10",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b55ac2dc10",
+                  "name": "Hsu Jui-An vs Chen Lisheng",
+                  "streams": [
+                    {
+                      "id": "st-b55ac2dc10",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b55ac2dc10",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11405/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National 9-Ball Championship",
+            "team_a": "Hsu Jui-An",
+            "team_b": "Chen Lisheng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797229644121_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797229643997_Trung%20Qu%E1%BB%91c.png",
+            "time": "13:27:00",
+            "date": "14/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797229620,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b55ac2dc10_40f529de_20261214.png?v=40f529de",
             "width": 1600,
             "height": 1200
           }
@@ -309,38 +309,38 @@
           }
         },
         {
-          "id": "chtv-b55ac2dc10",
-          "name": "Hsu Jui-An vs Chen Lisheng | GIÀNG A PHỌ",
+          "id": "chtv-9b03143bbc",
+          "name": "KO PING HAN vs 張軒碩 Zhang HSUAN SHUO | 14:00 14/12 | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-b55ac2dc10",
+              "id": "src-9b03143bbc",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-b55ac2dc10",
-                  "name": "Hsu Jui-An vs Chen Lisheng",
+                  "id": "ct-9b03143bbc",
+                  "name": "KO PING HAN vs 張軒碩 Zhang HSUAN SHUO",
                   "streams": [
                     {
-                      "id": "st-b55ac2dc10",
+                      "id": "st-9b03143bbc",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-b55ac2dc10",
-                          "name": "GIÀNG A PHỌ",
+                          "id": "lnk-9b03143bbc",
+                          "name": "Kèn Kèn",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11405/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11406/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -361,22 +361,22 @@
           ],
           "org_metadata": {
             "league": "National 9-Ball Championship",
-            "team_a": "Hsu Jui-An",
-            "team_b": "Chen Lisheng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797229644121_Trung%20Qu%E1%BB%91c.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797229643997_Trung%20Qu%E1%BB%91c.png",
-            "time": "13:27:00",
+            "team_a": "KO PING HAN",
+            "team_b": "張軒碩 Zhang HSUAN SHUO",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797232385254_%C4%90%C3%A0i%20Loan.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797232384952_Trung%20Qu%E1%BB%91c.png",
+            "time": "14:00:00",
             "date": "14/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1797229620,
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1797231600,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b55ac2dc10_40f529de_20261214.png?v=40f529de",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9b03143bbc_6a41a3a7_20261214.png?v=6a41a3a7",
             "width": 1600,
             "height": 1200
           }
