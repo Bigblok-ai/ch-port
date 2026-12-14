@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -91,7 +91,7 @@
         },
         {
           "id": "chtv-c336cb5eea",
-          "name": "Kuo Hsuan-Wei vs Lin Tsung-Han | BÚN CHÓ",
+          "name": "Liu Haitao vs Chen Shuangyou. | BÚN CHÓ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -110,7 +110,7 @@
               "contents": [
                 {
                   "id": "ct-c336cb5eea",
-                  "name": "Kuo Hsuan-Wei vs Lin Tsung-Han",
+                  "name": "Liu Haitao vs Chen Shuangyou.",
                   "streams": [
                     {
                       "id": "st-c336cb5eea",
@@ -142,8 +142,8 @@
           ],
           "org_metadata": {
             "league": "全國9號球錦標賽 (總決賽)",
-            "team_a": "Kuo Hsuan-Wei",
-            "team_b": "Lin Tsung-Han",
+            "team_a": "Liu Haitao",
+            "team_b": "Chen Shuangyou.",
             "logo_a": "https://cdn-choangtv.com/img/logo/1797249318764_Screenshot%202026-11-24%20165812.png",
             "logo_b": "https://cdn-choangtv.com/img/logo/1797249320917_Screenshot%202026-11-24%20165812.png",
             "time": "18:55:00",
@@ -231,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9d9d45c061_877d904d_20261214.png?v=877d904d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c8dc32cae3",
+          "name": "KO PING CHUNG vs YANG ZHE | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c8dc32cae3",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c8dc32cae3",
+                  "name": "KO PING CHUNG vs YANG ZHE",
+                  "streams": [
+                    {
+                      "id": "st-c8dc32cae3",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8dc32cae3",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11424/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "皮爾力‧來力盃2026CBSA",
+            "team_a": "KO PING CHUNG",
+            "team_b": "YANG ZHE",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797249634086_Screenshot%202026-12-14%20190027.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797249654121_Screenshot%202026-11-24%20165812.png",
+            "time": "19:00:00",
+            "date": "14/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797249600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c8dc32cae3_e64f78eb_20261214.png?v=e64f78eb",
             "width": 1600,
             "height": 1200
           }
