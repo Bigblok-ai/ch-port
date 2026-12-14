@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-849b1b1348_cdeb460a_20261214.png?v=cdeb460a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ad3a106ebb",
+          "name": "KO PING HAN vs ZHAO JIAN BO | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ad3a106ebb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ad3a106ebb",
+                  "name": "KO PING HAN vs ZHAO JIAN BO",
+                  "streams": [
+                    {
+                      "id": "st-ad3a106ebb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ad3a106ebb",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11415/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "皮爾力‧來力盃2026CBSA",
+            "team_a": "KO PING HAN",
+            "team_b": "ZHAO JIAN BO",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797242749239_Screenshot%202026-12-14%20170540.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797242775492_Screenshot%202026-12-14%20170606.png",
+            "time": "17:05:00",
+            "date": "14/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797242700,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ad3a106ebb_719d205f_20261214.png?v=719d205f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-69bdc25c26",
+          "name": "DEC. 14,2026 Alcano vs Daboy | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-69bdc25c26",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-69bdc25c26",
+                  "name": "DEC. 14,2026 Alcano vs Daboy",
+                  "streams": [
+                    {
+                      "id": "st-69bdc25c26",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-69bdc25c26",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11416/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "DEC. 14,2026 Alcano",
+            "team_b": "Daboy",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797242842000_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797242843860_Screenshot%202026-11-24%20165734.png",
+            "time": "17:07:00",
+            "date": "14/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797242820,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-69bdc25c26_a7a17e71_20261214.png?v=a7a17e71",
             "width": 1600,
             "height": 1200
           }
