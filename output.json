@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-8f1cf4a68b",
-          "name": "KUTING GENSAN vs TATA CDO 8-10 | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8f1cf4a68b",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-8f1cf4a68b",
-                  "name": "KUTING GENSAN vs TATA CDO 8-10",
-                  "streams": [
-                    {
-                      "id": "st-8f1cf4a68b",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8f1cf4a68b",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11436/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "KUTING GENSAN",
-            "team_b": "TATA CDO 8-10",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797263757135_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797263759752_Screenshot%202026-11-24%20165734.png",
-            "time": "22:55:00",
-            "date": "14/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797263700,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8f1cf4a68b_2f3b708f_20261215.png?v=2f3b708f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-0681f5d4b5",
           "name": "Juventus vs Monza | BÚN CHÓ",
@@ -231,79 +158,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3d5818d28_2835fd62_20261215.png?v=2835fd62",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a00a18ae09",
-          "name": "Benfica vs SC Braga | 03:15 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a00a18ae09",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a00a18ae09",
-                  "name": "Benfica vs SC Braga",
-                  "streams": [
-                    {
-                      "id": "st-a00a18ae09",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a00a18ae09",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11421/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Benfica",
-            "team_b": "SC Braga",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797247916225_Screenshot%202026-12-14%20183144.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797247940106_Screenshot%202026-12-14%20183213.png",
-            "time": "03:15:00",
-            "date": "15/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797279300,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a00a18ae09_e434ece2_20261215.png?v=e434ece2",
             "width": 1600,
             "height": 1200
           }
