@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-849b1b1348",
-          "name": "cơ thủ xăm trổ vs cơ thủ văn phòng | Xinh Yeu",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-849b1b1348",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-849b1b1348",
-                  "name": "cơ thủ xăm trổ vs cơ thủ văn phòng",
-                  "streams": [
-                    {
-                      "id": "st-849b1b1348",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-849b1b1348",
-                          "name": "Xinh Yeu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11412/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "cơ thủ xăm trổ",
-            "team_b": "cơ thủ văn phòng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797240190388_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797240192541_Screenshot%202026-11-19%20180418.png",
-            "time": "16:18:00",
-            "date": "14/12",
-            "blv": "Xinh Yeu",
-            "is_live": true,
-            "time_sort": 1797239880,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-849b1b1348_cdeb460a_20261214.png?v=cdeb460a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-ad3a106ebb",
           "name": "KO PING HAN vs ZHAO JIAN BO | BÚN CHÓ",
@@ -231,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0030216983_aca24f88_20261214.png?v=aca24f88",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-72d57cca75",
+          "name": "Atalanta vs Genoa | 00:30 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-72d57cca75",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-72d57cca75",
+                  "name": "Atalanta vs Genoa",
+                  "streams": [
+                    {
+                      "id": "st-72d57cca75",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-72d57cca75",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11419/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Atalanta",
+            "team_b": "Genoa",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797247764218_Screenshot%202026-12-14%20182918.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797247799760_Screenshot%202026-12-14%20182953.png",
+            "time": "00:30:00",
+            "date": "15/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797269400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-72d57cca75_38ab66cf_20261214.png?v=38ab66cf",
             "width": 1600,
             "height": 1200
           }
