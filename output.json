@@ -163,6 +163,79 @@
           }
         },
         {
+          "id": "chtv-9d9d45c061",
+          "name": "LI Xiang vs Fu Che-Wei | 19:00 14/12 | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9d9d45c061",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-9d9d45c061",
+                  "name": "LI Xiang vs Fu Che-Wei",
+                  "streams": [
+                    {
+                      "id": "st-9d9d45c061",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9d9d45c061",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11422/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "全國9號球錦標賽 (總決賽)",
+            "team_a": "LI Xiang",
+            "team_b": "Fu Che-Wei",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797248111233_Screenshot%202026-11-24%20165812.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797248123494_Screenshot%202026-11-24%20165812.png",
+            "time": "19:00:00",
+            "date": "14/12",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1797249600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9d9d45c061_877d904d_20261214.png?v=877d904d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-72d57cca75",
           "name": "Atalanta vs Genoa | 00:30 15/12",
           "type": "single",
