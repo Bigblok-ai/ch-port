@@ -380,6 +380,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-a3d5818d28",
+          "name": "Hull City vs Tottenham | 03:00 15/12 | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a3d5818d28",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a3d5818d28",
+                  "name": "Hull City vs Tottenham",
+                  "streams": [
+                    {
+                      "id": "st-a3d5818d28",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a3d5818d28",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11418/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Hull City",
+            "team_b": "Tottenham",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797247691499_Screenshot%202026-12-14%20182804.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797247720602_Screenshot%202026-12-14%20182832.png",
+            "time": "03:00:00",
+            "date": "15/12",
+            "blv": "Thập Cẩm",
+            "is_live": false,
+            "time_sort": 1797278400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3d5818d28_2835fd62_20261214.png?v=2835fd62",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
