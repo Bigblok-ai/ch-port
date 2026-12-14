@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -231,6 +231,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-32ec408de1_f47945d8_20261214.png?v=f47945d8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-b55ac2dc10",
+          "name": "Hsu Jui-An vs Chen Lisheng | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b55ac2dc10",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b55ac2dc10",
+                  "name": "Hsu Jui-An vs Chen Lisheng",
+                  "streams": [
+                    {
+                      "id": "st-b55ac2dc10",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b55ac2dc10",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11405/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National 9-Ball Championship",
+            "team_a": "Hsu Jui-An",
+            "team_b": "Chen Lisheng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797229644121_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797229643997_Trung%20Qu%E1%BB%91c.png",
+            "time": "13:27:00",
+            "date": "14/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797229620,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b55ac2dc10_40f529de_20261214.png?v=40f529de",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-949225b4d7",
+          "name": "Hsu Jui-An vs Chen Lisheng | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-949225b4d7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-949225b4d7",
+                  "name": "Hsu Jui-An vs Chen Lisheng",
+                  "streams": [
+                    {
+                      "id": "st-949225b4d7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-949225b4d7",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11404/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National 9-Ball Championship",
+            "team_a": "Hsu Jui-An",
+            "team_b": "Chen Lisheng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797229644121_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797229643997_Trung%20Qu%E1%BB%91c.png",
+            "time": "13:27:00",
+            "date": "14/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1797229620,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-949225b4d7_40f529de_20261214.png?v=40f529de",
             "width": 1600,
             "height": 1200
           }
