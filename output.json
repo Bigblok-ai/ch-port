@@ -234,6 +234,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-b1ec8a4507",
+          "name": "Xu Fang 徐芳 vs Tsai Pei-Chun | 15:34 14/12 | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b1ec8a4507",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b1ec8a4507",
+                  "name": "Xu Fang 徐芳 vs Tsai Pei-Chun",
+                  "streams": [
+                    {
+                      "id": "st-b1ec8a4507",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b1ec8a4507",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11410/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National 9-Ball Championship",
+            "team_a": "Xu Fang 徐芳",
+            "team_b": "Tsai Pei-Chun",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797237279103_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797237278772_Trung%20Qu%E1%BB%91c.png",
+            "time": "15:34:00",
+            "date": "14/12",
+            "blv": "Lee Min Hoo",
+            "is_live": false,
+            "time_sort": 1797237240,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b1ec8a4507_f452f7ab_20261214.png?v=f452f7ab",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
