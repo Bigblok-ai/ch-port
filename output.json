@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-ad3a106ebb",
-          "name": "KO PING HAN vs ZHAO JIAN BO | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ad3a106ebb",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ad3a106ebb",
-                  "name": "KO PING HAN vs ZHAO JIAN BO",
-                  "streams": [
-                    {
-                      "id": "st-ad3a106ebb",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ad3a106ebb",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11415/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "皮爾力‧來力盃2026CBSA",
-            "team_a": "KO PING HAN",
-            "team_b": "ZHAO JIAN BO",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797242749239_Screenshot%202026-12-14%20170540.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797242775492_Screenshot%202026-12-14%20170606.png",
-            "time": "17:05:00",
-            "date": "14/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1797242700,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ad3a106ebb_719d205f_20261214.png?v=719d205f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-0030216983",
           "name": "ALCANO vs ESTIOLA | Thập Cẩm",
           "type": "single",
@@ -164,16 +91,16 @@
         },
         {
           "id": "chtv-9d9d45c061",
-          "name": "LI Xiang vs Fu Che-Wei | 19:00 14/12 | Lee Min Hoo",
+          "name": "LI Xiang vs Fu Che-Wei | Lee Min Hoo",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -222,7 +149,7 @@
             "time": "19:00:00",
             "date": "14/12",
             "blv": "Lee Min Hoo",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797249600,
             "cate_type": "billiards"
           },
@@ -231,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9d9d45c061_877d904d_20261214.png?v=877d904d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c336cb5eea",
+          "name": "Kuo Hsuan-Wei vs Lin Tsung-Han | 18:55 14/12 | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c336cb5eea",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c336cb5eea",
+                  "name": "Kuo Hsuan-Wei vs Lin Tsung-Han",
+                  "streams": [
+                    {
+                      "id": "st-c336cb5eea",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c336cb5eea",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11423/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "全國9號球錦標賽 (總決賽)",
+            "team_a": "Kuo Hsuan-Wei",
+            "team_b": "Lin Tsung-Han",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797249318764_Screenshot%202026-11-24%20165812.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797249320917_Screenshot%202026-11-24%20165812.png",
+            "time": "18:55:00",
+            "date": "14/12",
+            "blv": "BÚN CHÓ",
+            "is_live": false,
+            "time_sort": 1797249300,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c336cb5eea_6b5e6e2c_20261214.png?v=6b5e6e2c",
             "width": 1600,
             "height": 1200
           }
