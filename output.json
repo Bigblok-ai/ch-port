@@ -11,11 +11,157 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-347347d7ac",
+          "name": "Joshua Filler vs Eklent Kaçi | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-347347d7ac",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-347347d7ac",
+                  "name": "Joshua Filler vs Eklent Kaçi",
+                  "streams": [
+                    {
+                      "id": "st-347347d7ac",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-347347d7ac",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11459/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Joshua Filler",
+            "team_b": "Eklent Kaçi",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1773531973200_Joshua%20Filler.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796662146236_Eklent%20Kaci.jpg",
+            "time": "22:00:00",
+            "date": "15/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1797346800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-347347d7ac_72379fe4_20261215.png?v=72379fe4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-4011e8c47f",
+          "name": "Jayson Shaw vs Robbie Capito | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4011e8c47f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4011e8c47f",
+                  "name": "Jayson Shaw vs Robbie Capito",
+                  "streams": [
+                    {
+                      "id": "st-4011e8c47f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4011e8c47f",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11463/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Jayson Shaw",
+            "team_b": "Robbie Capito",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1764773317282_Jayson%20Shaw.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1771697835245_Robbie%20Capito.jpg",
+            "time": "22:00:00",
+            "date": "15/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797346800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4011e8c47f_355ef4e7_20261215.png?v=355ef4e7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-99903808b5",
           "name": "Naoyuki Oi vs Daniel Macioł | Bỉm Sữa",
@@ -85,79 +231,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-99903808b5_43a3a51d_20261215.png?v=43a3a51d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-4011e8c47f",
-          "name": "Jayson Shaw vs Robbie Capito | 22:00 15/12 | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4011e8c47f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4011e8c47f",
-                  "name": "Jayson Shaw vs Robbie Capito",
-                  "streams": [
-                    {
-                      "id": "st-4011e8c47f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4011e8c47f",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11463/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Jayson Shaw",
-            "team_b": "Robbie Capito",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1764773317282_Jayson%20Shaw.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1771697835245_Robbie%20Capito.jpg",
-            "time": "22:00:00",
-            "date": "15/12",
-            "blv": "Thập Cẩm",
-            "is_live": false,
-            "time_sort": 1797346800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4011e8c47f_355ef4e7_20261215.png?v=355ef4e7",
             "width": 1600,
             "height": 1200
           }
@@ -236,8 +309,8 @@
           }
         },
         {
-          "id": "chtv-347347d7ac",
-          "name": "Joshua Filler vs Eklent Kaçi | 22:00 15/12 | BÚN CHÓ",
+          "id": "chtv-a3286991da",
+          "name": "Wu Kun Lin vs Wojciech Szewczyk | 00:30 16/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -251,23 +324,23 @@
           ],
           "sources": [
             {
-              "id": "src-347347d7ac",
+              "id": "src-a3286991da",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-347347d7ac",
-                  "name": "Joshua Filler vs Eklent Kaçi",
+                  "id": "ct-a3286991da",
+                  "name": "Wu Kun Lin vs Wojciech Szewczyk",
                   "streams": [
                     {
-                      "id": "st-347347d7ac",
+                      "id": "st-a3286991da",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-347347d7ac",
-                          "name": "BÚN CHÓ",
+                          "id": "lnk-a3286991da",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11459/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11469/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -288,22 +361,95 @@
           ],
           "org_metadata": {
             "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Joshua Filler",
-            "team_b": "Eklent Kaçi",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1773531973200_Joshua%20Filler.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796662146236_Eklent%20Kaci.jpg",
-            "time": "22:00:00",
-            "date": "15/12",
-            "blv": "BÚN CHÓ",
+            "team_a": "Wu Kun Lin",
+            "team_b": "Wojciech Szewczyk",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795227668960_WU%20KUN%20LIN.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795898471823_Wojciech%20Szewczyk.png",
+            "time": "00:30:00",
+            "date": "16/12",
+            "blv": "",
             "is_live": false,
-            "time_sort": 1797346800,
+            "time_sort": 1797355800,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-347347d7ac_72379fe4_20261215.png?v=72379fe4",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3286991da_c3bcadf3_20261215.png?v=c3bcadf3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ee2235d867",
+          "name": "Wiktor Zieliński vs Alex Kazakis | 00:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ee2235d867",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ee2235d867",
+                  "name": "Wiktor Zieliński vs Alex Kazakis",
+                  "streams": [
+                    {
+                      "id": "st-ee2235d867",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ee2235d867",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11466/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Wiktor Zieliński",
+            "team_b": "Alex Kazakis",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1764454727209_Wiktor%20Zieli%C5%84ski.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1764454625723_Alex%20Kazakis.jpg",
+            "time": "00:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797355800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ee2235d867_a02b1d1f_20261215.png?v=a02b1d1f",
             "width": 1600,
             "height": 1200
           }
@@ -450,152 +596,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8d395b651e_747d8191_20261215.png?v=747d8191",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-ee2235d867",
-          "name": "Wiktor Zieliński vs Alex Kazakis | 00:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ee2235d867",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ee2235d867",
-                  "name": "Wiktor Zieliński vs Alex Kazakis",
-                  "streams": [
-                    {
-                      "id": "st-ee2235d867",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ee2235d867",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11466/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Wiktor Zieliński",
-            "team_b": "Alex Kazakis",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1764454727209_Wiktor%20Zieli%C5%84ski.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1764454625723_Alex%20Kazakis.jpg",
-            "time": "00:30:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797355800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ee2235d867_a02b1d1f_20261215.png?v=a02b1d1f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a3286991da",
-          "name": "Wu Kun Lin vs Wojciech Szewczyk | 00:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a3286991da",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a3286991da",
-                  "name": "Wu Kun Lin vs Wojciech Szewczyk",
-                  "streams": [
-                    {
-                      "id": "st-a3286991da",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a3286991da",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11469/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Wu Kun Lin",
-            "team_b": "Wojciech Szewczyk",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795227668960_WU%20KUN%20LIN.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795898471823_Wojciech%20Szewczyk.png",
-            "time": "00:30:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797355800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3286991da_c3bcadf3_20261215.png?v=c3bcadf3",
             "width": 1600,
             "height": 1200
           }
