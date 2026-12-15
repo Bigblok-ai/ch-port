@@ -11,157 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-d1bc1967ec",
-          "name": "phan văn kiên vs phạm thanh quỳnh | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d1bc1967ec",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-d1bc1967ec",
-                  "name": "phan văn kiên vs phạm thanh quỳnh",
-                  "streams": [
-                    {
-                      "id": "st-d1bc1967ec",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d1bc1967ec",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11497/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "phan văn kiên",
-            "team_b": "phạm thanh quỳnh",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797331502081_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797331506040_Screenshot%202026-11-19%20180418.png",
-            "time": "17:44:00",
-            "date": "15/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1797331440,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d1bc1967ec_98861822_20261215.png?v=98861822",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-ca4d5a2761",
-          "name": "N. TIẾN TÙNG vs T. TRỌNG TÙNG | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ca4d5a2761",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ca4d5a2761",
-                  "name": "N. TIẾN TÙNG vs T. TRỌNG TÙNG",
-                  "streams": [
-                    {
-                      "id": "st-ca4d5a2761",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ca4d5a2761",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11502/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "N. TIẾN TÙNG",
-            "team_b": "T. TRỌNG TÙNG",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797334384721_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797334387042_Screenshot%202026-11-19%20180418.png",
-            "time": "18:32:00",
-            "date": "15/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797334320,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca4d5a2761_c0292c2c_20261215.png?v=c0292c2c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-5f9dfd24ee",
           "name": "Tsai Pei-Chun vs Qu Shuchang | BÚN CHÓ",
@@ -528,79 +382,6 @@
           }
         },
         {
-          "id": "chtv-ee2235d867",
-          "name": "Wiktor Zieliński vs Alex Kazakis | 00:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ee2235d867",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ee2235d867",
-                  "name": "Wiktor Zieliński vs Alex Kazakis",
-                  "streams": [
-                    {
-                      "id": "st-ee2235d867",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ee2235d867",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11466/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Wiktor Zieliński",
-            "team_b": "Alex Kazakis",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1764454727209_Wiktor%20Zieli%C5%84ski.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1764454625723_Alex%20Kazakis.jpg",
-            "time": "00:30:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797355800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ee2235d867_a02b1d1f_20261215.png?v=a02b1d1f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-b46ceb6005",
           "name": "Mario He vs Shane Van Boening | 00:30 16/12",
           "type": "single",
@@ -742,6 +523,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8d395b651e_747d8191_20261215.png?v=747d8191",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ee2235d867",
+          "name": "Wiktor Zieliński vs Alex Kazakis | 00:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ee2235d867",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ee2235d867",
+                  "name": "Wiktor Zieliński vs Alex Kazakis",
+                  "streams": [
+                    {
+                      "id": "st-ee2235d867",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ee2235d867",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11466/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Wiktor Zieliński",
+            "team_b": "Alex Kazakis",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1764454727209_Wiktor%20Zieli%C5%84ski.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1764454625723_Alex%20Kazakis.jpg",
+            "time": "00:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797355800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ee2235d867_a02b1d1f_20261215.png?v=a02b1d1f",
             "width": 1600,
             "height": 1200
           }
