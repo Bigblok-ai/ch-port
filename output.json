@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-ae9e25257e",
-          "name": "Ngô Quang Trung (HÀ NỘI) vs Nguyễn Đình Hữu (NGHỆ AN) | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ae9e25257e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ae9e25257e",
-                  "name": "Ngô Quang Trung (HÀ NỘI) vs Nguyễn Đình Hữu (NGHỆ AN)",
-                  "streams": [
-                    {
-                      "id": "st-ae9e25257e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ae9e25257e",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11452/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "Ngô Quang Trung (HÀ NỘI)",
-            "team_b": "Nguyễn Đình Hữu (NGHỆ AN)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797306438783_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797306439168_Vi%E1%BB%87t%20Nam.png",
-            "time": "10:00:00",
-            "date": "15/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1797303600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ae9e25257e_776d798f_20261215.png?v=776d798f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-d71941a944",
           "name": "Lường Đức Thiện vs Nguyễn Văn Dũng (TP HCM) | SÊ KÔÔ",
@@ -382,153 +309,7 @@
           }
         },
         {
-          "id": "chtv-7b77e3da7a",
-          "name": "NGUYỄN HOÀNG MINH TÀI vs QUÁCH VĨ NAM | 12:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7b77e3da7a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7b77e3da7a",
-                  "name": "NGUYỄN HOÀNG MINH TÀI vs QUÁCH VĨ NAM",
-                  "streams": [
-                    {
-                      "id": "st-7b77e3da7a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7b77e3da7a",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11455/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "GIẢI VÔ ĐỊCH HBSF - MIN TABLE 2026",
-            "team_a": "NGUYỄN HOÀNG MINH TÀI",
-            "team_b": "QUÁCH VĨ NAM",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797309657456_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797309657203_Vi%E1%BB%87t%20Nam.png",
-            "time": "12:00:00",
-            "date": "15/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797310800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7b77e3da7a_606e93d4_20261215.png?v=606e93d4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-1d1a008ed0",
-          "name": "VŨ VĂN MINH vs NGUYỄN ĐÌNH HOÀNG NAM | 12:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1d1a008ed0",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-1d1a008ed0",
-                  "name": "VŨ VĂN MINH vs NGUYỄN ĐÌNH HOÀNG NAM",
-                  "streams": [
-                    {
-                      "id": "st-1d1a008ed0",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1d1a008ed0",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11458/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "GIẢI VÔ ĐỊCH HBSF - MIN TABLE 2026",
-            "team_a": "VŨ VĂN MINH",
-            "team_b": "NGUYỄN ĐÌNH HOÀNG NAM",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797309996477_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797309996170_Vi%E1%BB%87t%20Nam.png",
-            "time": "12:00:00",
-            "date": "15/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797310800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1d1a008ed0_7e58d2d1_20261215.png?v=7e58d2d1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-bd4ec98ee8",
+          "id": "chtv-f8c95e34e2",
           "name": "NGUYỄN HỮU TUỆ vs DƯƠNG QUỐC HOÀNG | 12:00 15/12",
           "type": "single",
           "display": "thumbnail-only",
@@ -543,23 +324,23 @@
           ],
           "sources": [
             {
-              "id": "src-bd4ec98ee8",
+              "id": "src-f8c95e34e2",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-bd4ec98ee8",
+                  "id": "ct-f8c95e34e2",
                   "name": "NGUYỄN HỮU TUỆ vs DƯƠNG QUỐC HOÀNG",
                   "streams": [
                     {
-                      "id": "st-bd4ec98ee8",
+                      "id": "st-f8c95e34e2",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-bd4ec98ee8",
+                          "id": "lnk-f8c95e34e2",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11454/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11462/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -595,7 +376,153 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bd4ec98ee8_53af9b9f_20261215.png?v=53af9b9f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f8c95e34e2_53af9b9f_20261215.png?v=53af9b9f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-bc5fce31d7",
+          "name": "VŨ VĂN MINH vs NGUYỄN ĐÌNH HOÀNG NAM | 12:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bc5fce31d7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-bc5fce31d7",
+                  "name": "VŨ VĂN MINH vs NGUYỄN ĐÌNH HOÀNG NAM",
+                  "streams": [
+                    {
+                      "id": "st-bc5fce31d7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bc5fce31d7",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11460/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "GIẢI VÔ ĐỊCH HBSF - MIN TABLE 2026",
+            "team_a": "VŨ VĂN MINH",
+            "team_b": "NGUYỄN ĐÌNH HOÀNG NAM",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797309996477_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797309996170_Vi%E1%BB%87t%20Nam.png",
+            "time": "12:00:00",
+            "date": "15/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797310800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bc5fce31d7_7e58d2d1_20261215.png?v=7e58d2d1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-20c0baf2f5",
+          "name": "NGUYỄN HOÀNG MINH TÀI vs QUÁCH VĨ NAM | 12:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-20c0baf2f5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-20c0baf2f5",
+                  "name": "NGUYỄN HOÀNG MINH TÀI vs QUÁCH VĨ NAM",
+                  "streams": [
+                    {
+                      "id": "st-20c0baf2f5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-20c0baf2f5",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11461/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "GIẢI VÔ ĐỊCH HBSF - MIN TABLE 2026",
+            "team_a": "NGUYỄN HOÀNG MINH TÀI",
+            "team_b": "QUÁCH VĨ NAM",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797309657456_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797309657203_Vi%E1%BB%87t%20Nam.png",
+            "time": "12:00:00",
+            "date": "15/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797310800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-20c0baf2f5_606e93d4_20261215.png?v=606e93d4",
             "width": 1600,
             "height": 1200
           }
