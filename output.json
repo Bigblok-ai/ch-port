@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,17 +90,90 @@
           }
         },
         {
-          "id": "chtv-ee2235d867",
-          "name": "Wiktor Zieliński vs Alex Kazakis | 00:30 16/12 | Kèn Kèn",
+          "id": "chtv-8d395b651e",
+          "name": "Billy Thorpe vs Aloysius Yapp | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8d395b651e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-8d395b651e",
+                  "name": "Billy Thorpe vs Aloysius Yapp",
+                  "streams": [
+                    {
+                      "id": "st-8d395b651e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8d395b651e",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11467/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Billy Thorpe",
+            "team_b": "Aloysius Yapp",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1765046235190_Billy%20Thorpe.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795913805440_Aloysius%20Yapp.png",
+            "time": "00:30:00",
+            "date": "16/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797355800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8d395b651e_747d8191_20261216.png?v=747d8191",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ee2235d867",
+          "name": "Wiktor Zieliński vs Alex Kazakis | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -149,7 +222,7 @@
             "time": "00:30:00",
             "date": "16/12",
             "blv": "Kèn Kèn",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797355800,
             "cate_type": "billiards"
           },
@@ -158,79 +231,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ee2235d867_a02b1d1f_20261216.png?v=a02b1d1f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a3286991da",
-          "name": "Wu Kun Lin vs Wojciech Szewczyk | 00:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a3286991da",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a3286991da",
-                  "name": "Wu Kun Lin vs Wojciech Szewczyk",
-                  "streams": [
-                    {
-                      "id": "st-a3286991da",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a3286991da",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11469/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Wu Kun Lin",
-            "team_b": "Wojciech Szewczyk",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795227668960_WU%20KUN%20LIN.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795898471823_Wojciech%20Szewczyk.png",
-            "time": "00:30:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797355800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3286991da_c3bcadf3_20261216.png?v=c3bcadf3",
             "width": 1600,
             "height": 1200
           }
@@ -309,8 +309,8 @@
           }
         },
         {
-          "id": "chtv-8d395b651e",
-          "name": "Billy Thorpe vs Aloysius Yapp | 00:30 16/12 | Thập Cẩm",
+          "id": "chtv-a3286991da",
+          "name": "Wu Kun Lin vs Wojciech Szewczyk | 00:30 16/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -324,23 +324,23 @@
           ],
           "sources": [
             {
-              "id": "src-8d395b651e",
+              "id": "src-a3286991da",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-8d395b651e",
-                  "name": "Billy Thorpe vs Aloysius Yapp",
+                  "id": "ct-a3286991da",
+                  "name": "Wu Kun Lin vs Wojciech Szewczyk",
                   "streams": [
                     {
-                      "id": "st-8d395b651e",
+                      "id": "st-a3286991da",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-8d395b651e",
-                          "name": "Thập Cẩm",
+                          "id": "lnk-a3286991da",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11467/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11469/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -361,13 +361,13 @@
           ],
           "org_metadata": {
             "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Billy Thorpe",
-            "team_b": "Aloysius Yapp",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1765046235190_Billy%20Thorpe.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795913805440_Aloysius%20Yapp.png",
+            "team_a": "Wu Kun Lin",
+            "team_b": "Wojciech Szewczyk",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795227668960_WU%20KUN%20LIN.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795898471823_Wojciech%20Szewczyk.png",
             "time": "00:30:00",
             "date": "16/12",
-            "blv": "Thập Cẩm",
+            "blv": "",
             "is_live": false,
             "time_sort": 1797355800,
             "cate_type": "billiards"
@@ -376,7 +376,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8d395b651e_747d8191_20261216.png?v=747d8191",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3286991da_c3bcadf3_20261216.png?v=c3bcadf3",
             "width": 1600,
             "height": 1200
           }
@@ -528,6 +528,79 @@
           }
         },
         {
+          "id": "chtv-2ee7e2b02e",
+          "name": "Chia Hua Chen vs Seoa Seo | 03:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2ee7e2b02e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-2ee7e2b02e",
+                  "name": "Chia Hua Chen vs Seoa Seo",
+                  "streams": [
+                    {
+                      "id": "st-2ee7e2b02e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2ee7e2b02e",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11507/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Chia Hua Chen",
+            "team_b": "Seoa Seo",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797353846089_Screenshot%202026-12-15%20235720.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797353864849_Screenshot%202026-12-15%20235738.png",
+            "time": "03:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797366600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2ee7e2b02e_64bbf80c_20261216.png?v=64bbf80c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-99bb964448",
           "name": "Pia Filler vs Shasha Liu | 03:30 16/12",
           "type": "single",
@@ -674,225 +747,6 @@
           }
         },
         {
-          "id": "chtv-2ee7e2b02e",
-          "name": "Chia Hua Chen vs Seoa Seo | 03:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2ee7e2b02e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-2ee7e2b02e",
-                  "name": "Chia Hua Chen vs Seoa Seo",
-                  "streams": [
-                    {
-                      "id": "st-2ee7e2b02e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2ee7e2b02e",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11507/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Chia Hua Chen",
-            "team_b": "Seoa Seo",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797353846089_Screenshot%202026-12-15%20235720.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797353864849_Screenshot%202026-12-15%20235738.png",
-            "time": "03:30:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797366600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2ee7e2b02e_64bbf80c_20261216.png?v=64bbf80c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-6114ad2dbb",
-          "name": "Tzu-Chien Wei vs Chihiro Kawahara | 06:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6114ad2dbb",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-6114ad2dbb",
-                  "name": "Tzu-Chien Wei vs Chihiro Kawahara",
-                  "streams": [
-                    {
-                      "id": "st-6114ad2dbb",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6114ad2dbb",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11508/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Tzu-Chien Wei",
-            "team_b": "Chihiro Kawahara",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797353924413_Screenshot%202026-12-15%20235839.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797353940998_Screenshot%202026-12-15%20235855.png",
-            "time": "06:00:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797375600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6114ad2dbb_87d1c7ca_20261216.png?v=87d1c7ca",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-18f8a07e09",
-          "name": "Han Yu vs Chieh-Yu Chou | 06:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-18f8a07e09",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-18f8a07e09",
-                  "name": "Han Yu vs Chieh-Yu Chou",
-                  "streams": [
-                    {
-                      "id": "st-18f8a07e09",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-18f8a07e09",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11511/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Han Yu",
-            "team_b": "Chieh-Yu Chou",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797354076518_Screenshot%202026-12-16%20000111.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797354094639_Screenshot%202026-12-16%20000129.png",
-            "time": "06:00:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797375600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-18f8a07e09_5be4fec3_20261216.png?v=5be4fec3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-579f3f2509",
           "name": "Meng-Hsia Hung vs Kristina Tkach | 06:00 16/12",
           "type": "single",
@@ -1034,6 +888,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fe21463a63_f320f9c7_20261216.png?v=f320f9c7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-18f8a07e09",
+          "name": "Han Yu vs Chieh-Yu Chou | 06:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-18f8a07e09",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-18f8a07e09",
+                  "name": "Han Yu vs Chieh-Yu Chou",
+                  "streams": [
+                    {
+                      "id": "st-18f8a07e09",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-18f8a07e09",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11511/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Han Yu",
+            "team_b": "Chieh-Yu Chou",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797354076518_Screenshot%202026-12-16%20000111.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797354094639_Screenshot%202026-12-16%20000129.png",
+            "time": "06:00:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797375600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-18f8a07e09_5be4fec3_20261216.png?v=5be4fec3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-6114ad2dbb",
+          "name": "Tzu-Chien Wei vs Chihiro Kawahara | 06:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6114ad2dbb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-6114ad2dbb",
+                  "name": "Tzu-Chien Wei vs Chihiro Kawahara",
+                  "streams": [
+                    {
+                      "id": "st-6114ad2dbb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6114ad2dbb",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11508/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Tzu-Chien Wei",
+            "team_b": "Chihiro Kawahara",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797353924413_Screenshot%202026-12-15%20235839.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797353940998_Screenshot%202026-12-15%20235855.png",
+            "time": "06:00:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797375600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6114ad2dbb_87d1c7ca_20261216.png?v=87d1c7ca",
             "width": 1600,
             "height": 1200
           }
