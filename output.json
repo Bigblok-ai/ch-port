@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (6 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-37193208da",
-          "name": "Ng Minh Sơn vs Nguyễn Văn Trường | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-37193208da",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-37193208da",
-                  "name": "Ng Minh Sơn vs Nguyễn Văn Trường",
-                  "streams": [
-                    {
-                      "id": "st-37193208da",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-37193208da",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11493/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "Ng Minh Sơn",
-            "team_b": "Nguyễn Văn Trường",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797325941701_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797325944411_Screenshot%202026-11-19%20180418.png",
-            "time": "16:12:00",
-            "date": "15/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1797325920,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-37193208da_24dda9cb_20261215.png?v=24dda9cb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-961a3b40b4",
           "name": "Nguyễn Tiến Lợi vs Nguyễn Quốc Toàn | Thập Cẩm",
