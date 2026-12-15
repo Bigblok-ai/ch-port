@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (6 LIVE)",
+      "name": "🎱 Billiards (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -450,6 +450,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8fa4c911d5_5967b098_20261215.png?v=5967b098",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-a74eb1e67d",
+          "name": "BÙI VĂN LINH vs NGUYỄN CAO LONG | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a74eb1e67d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a74eb1e67d",
+                  "name": "BÙI VĂN LINH vs NGUYỄN CAO LONG",
+                  "streams": [
+                    {
+                      "id": "st-a74eb1e67d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a74eb1e67d",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11483/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "BÙI VĂN LINH",
+            "team_b": "NGUYỄN CAO LONG",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797321404413_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797321404183_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:56:00",
+            "date": "15/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797321360,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a74eb1e67d_cf21f2b0_20261215.png?v=cf21f2b0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-873137bbc7",
+          "name": "LÊ VĂN NGỌ vs LÊ XUÂN ANH | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-873137bbc7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-873137bbc7",
+                  "name": "LÊ VĂN NGỌ vs LÊ XUÂN ANH",
+                  "streams": [
+                    {
+                      "id": "st-873137bbc7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-873137bbc7",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11484/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "LÊ VĂN NGỌ",
+            "team_b": "LÊ XUÂN ANH",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797321576349_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797321576023_Vi%E1%BB%87t%20Nam.png",
+            "time": "15:00:00",
+            "date": "15/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1797321600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-873137bbc7_8fdf7f17_20261215.png?v=8fdf7f17",
             "width": 1600,
             "height": 1200
           }
