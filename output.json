@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -164,16 +164,16 @@
         },
         {
           "id": "chtv-4ad416b263",
-          "name": "Jasmin Ouschan vs Kelly Fisher | 03:30 16/12 | Thập Cẩm",
+          "name": "Jasmin Ouschan vs Kelly Fisher | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -222,7 +222,7 @@
             "time": "03:30:00",
             "date": "16/12",
             "blv": "Thập Cẩm",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797366600,
             "cate_type": "billiards"
           },
@@ -523,6 +523,298 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-579f3f2509_afa97f54_20261216.png?v=afa97f54",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-29c68ae439",
+          "name": "Joshua Filler vs Jayson Shaw | 08:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-29c68ae439",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-29c68ae439",
+                  "name": "Joshua Filler vs Jayson Shaw",
+                  "streams": [
+                    {
+                      "id": "st-29c68ae439",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-29c68ae439",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11512/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Joshua Filler",
+            "team_b": "Jayson Shaw",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1773531973200_Joshua%20Filler.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1764773317282_Jayson%20Shaw.jpg",
+            "time": "08:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797384600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-29c68ae439_e5fc1a37_20261216.png?v=e5fc1a37",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-7d24fd9388",
+          "name": "Mario He vs Wu Kun Lin | 08:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7d24fd9388",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7d24fd9388",
+                  "name": "Mario He vs Wu Kun Lin",
+                  "streams": [
+                    {
+                      "id": "st-7d24fd9388",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7d24fd9388",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11515/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Mario He",
+            "team_b": "Wu Kun Lin",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1775496100998_Mario%20He.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795227668960_WU%20KUN%20LIN.jpg",
+            "time": "08:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797384600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7d24fd9388_0f664d9d_20261216.png?v=0f664d9d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e370043361",
+          "name": "Albin Ouschan vs Naoyuki Oi | 08:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e370043361",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e370043361",
+                  "name": "Albin Ouschan vs Naoyuki Oi",
+                  "streams": [
+                    {
+                      "id": "st-e370043361",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e370043361",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11513/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Albin Ouschan",
+            "team_b": "Naoyuki Oi",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795913807899_Albin%20Ouschan.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795529975949_Screenshot%202026-11-24%20211929.png",
+            "time": "08:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797384600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e370043361_012db27c_20261216.png?v=012db27c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-829b5771bd",
+          "name": "Alex Kazakis vs Aloysius Yapp | 08:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-829b5771bd",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-829b5771bd",
+                  "name": "Alex Kazakis vs Aloysius Yapp",
+                  "streams": [
+                    {
+                      "id": "st-829b5771bd",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-829b5771bd",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11514/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Alex Kazakis",
+            "team_b": "Aloysius Yapp",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1764454625723_Alex%20Kazakis.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795913805440_Aloysius%20Yapp.png",
+            "time": "08:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797384600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-829b5771bd_8b3ae961_20261216.png?v=8b3ae961",
             "width": 1600,
             "height": 1200
           }
