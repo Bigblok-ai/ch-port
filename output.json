@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-4d03d67391",
-          "name": "Tô Hưng Hà Nội vs Trương Viết Hiệp | GIÀNG A PHỌ",
+          "id": "chtv-bc5fce31d7",
+          "name": "VŨ VĂN MINH vs NGUYỄN ĐÌNH HOÀNG NAM | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-4d03d67391",
+              "id": "src-bc5fce31d7",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-4d03d67391",
-                  "name": "Tô Hưng Hà Nội vs Trương Viết Hiệp",
+                  "id": "ct-bc5fce31d7",
+                  "name": "VŨ VĂN MINH vs NGUYỄN ĐÌNH HOÀNG NAM",
                   "streams": [
                     {
-                      "id": "st-4d03d67391",
+                      "id": "st-bc5fce31d7",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-4d03d67391",
-                          "name": "GIÀNG A PHỌ",
+                          "id": "lnk-bc5fce31d7",
+                          "name": "Kèn Kèn",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11453/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11460/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,23 +68,23 @@
             }
           ],
           "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "Tô Hưng Hà Nội",
-            "team_b": "Trương Viết Hiệp",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797307601934_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797307601648_Vi%E1%BB%87t%20Nam.png",
-            "time": "11:00:00",
+            "league": "GIẢI VÔ ĐỊCH HBSF - MIN TABLE 2026",
+            "team_a": "VŨ VĂN MINH",
+            "team_b": "NGUYỄN ĐÌNH HOÀNG NAM",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797309996477_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797309996170_Vi%E1%BB%87t%20Nam.png",
+            "time": "12:00:00",
             "date": "15/12",
-            "blv": "GIÀNG A PHỌ",
+            "blv": "Kèn Kèn",
             "is_live": true,
-            "time_sort": 1797307200,
+            "time_sort": 1797310800,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4d03d67391_96bec414_20261215.png?v=96bec414",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bc5fce31d7_7e58d2d1_20261215.png?v=7e58d2d1",
             "width": 1600,
             "height": 1200
           }
@@ -310,16 +310,16 @@
         },
         {
           "id": "chtv-a8e6a94091",
-          "name": "Trương Nguyễn Nhuận Phát (NINH BÌNH) vs Vũ Thanh Thế (HÀ NỘI) | 13:00 15/12 | Bỉm Sữa",
+          "name": "Trương Nguyễn Nhuận Phát (NINH BÌNH) vs Vũ Thanh Thế (HÀ NỘI) | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -368,7 +368,7 @@
             "time": "13:00:00",
             "date": "15/12",
             "blv": "Bỉm Sữa",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797314400,
             "cate_type": "billiards"
           },
