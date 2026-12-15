@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,6 +163,79 @@
           }
         },
         {
+          "id": "chtv-fe21463a63",
+          "name": "Margarita Fefilova vs Sofia Mast | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fe21463a63",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-fe21463a63",
+                  "name": "Margarita Fefilova vs Sofia Mast",
+                  "streams": [
+                    {
+                      "id": "st-fe21463a63",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fe21463a63",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11510/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Margarita Fefilova",
+            "team_b": "Sofia Mast",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797354032029_Screenshot%202026-12-16%20000025.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797354050961_Screenshot%202026-12-16%20000045.png",
+            "time": "06:00:00",
+            "date": "16/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797375600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fe21463a63_f320f9c7_20261216.png?v=f320f9c7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-579f3f2509",
           "name": "Meng-Hsia Hung vs Kristina Tkach | 06:00 16/12",
           "type": "single",
@@ -231,79 +304,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-579f3f2509_afa97f54_20261216.png?v=afa97f54",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-fe21463a63",
-          "name": "Margarita Fefilova vs Sofia Mast | 06:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fe21463a63",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-fe21463a63",
-                  "name": "Margarita Fefilova vs Sofia Mast",
-                  "streams": [
-                    {
-                      "id": "st-fe21463a63",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fe21463a63",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11510/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Margarita Fefilova",
-            "team_b": "Sofia Mast",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797354032029_Screenshot%202026-12-16%20000025.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797354050961_Screenshot%202026-12-16%20000045.png",
-            "time": "06:00:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797375600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fe21463a63_f320f9c7_20261216.png?v=f320f9c7",
             "width": 1600,
             "height": 1200
           }
@@ -382,79 +382,6 @@
           }
         },
         {
-          "id": "chtv-e370043361",
-          "name": "Albin Ouschan vs Naoyuki Oi | 08:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e370043361",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-e370043361",
-                  "name": "Albin Ouschan vs Naoyuki Oi",
-                  "streams": [
-                    {
-                      "id": "st-e370043361",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e370043361",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11513/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Albin Ouschan",
-            "team_b": "Naoyuki Oi",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795913807899_Albin%20Ouschan.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795529975949_Screenshot%202026-11-24%20211929.png",
-            "time": "08:30:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797384600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e370043361_012db27c_20261216.png?v=012db27c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-7d24fd9388",
           "name": "Mario He vs Wu Kun Lin | 08:30 16/12",
           "type": "single",
@@ -523,6 +450,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7d24fd9388_0f664d9d_20261216.png?v=0f664d9d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e370043361",
+          "name": "Albin Ouschan vs Naoyuki Oi | 08:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e370043361",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e370043361",
+                  "name": "Albin Ouschan vs Naoyuki Oi",
+                  "streams": [
+                    {
+                      "id": "st-e370043361",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e370043361",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11513/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Albin Ouschan",
+            "team_b": "Naoyuki Oi",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795913807899_Albin%20Ouschan.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795529975949_Screenshot%202026-11-24%20211929.png",
+            "time": "08:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797384600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e370043361_012db27c_20261216.png?v=012db27c",
             "width": 1600,
             "height": 1200
           }
