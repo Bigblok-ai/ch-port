@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -310,16 +310,16 @@
         },
         {
           "id": "chtv-d1bc1967ec",
-          "name": "phan văn kiên vs phạm thanh quỳnh | 17:44 15/12 | SÊ KÔÔ",
+          "name": "phan văn kiên vs phạm thanh quỳnh | SÊ KÔÔ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -368,7 +368,7 @@
             "time": "17:44:00",
             "date": "15/12",
             "blv": "SÊ KÔÔ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797331440,
             "cate_type": "billiards"
           },
@@ -382,38 +382,38 @@
           }
         },
         {
-          "id": "chtv-e81853396c",
-          "name": "Albin Ouschan vs Jonas Souto | 22:00 15/12",
+          "id": "chtv-2f5e6e6b2f",
+          "name": "Nguyễn văn toàn vs nguyễn thanh sang | GIÀNG A PHỌ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-e81853396c",
+              "id": "src-2f5e6e6b2f",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-e81853396c",
-                  "name": "Albin Ouschan vs Jonas Souto",
+                  "id": "ct-2f5e6e6b2f",
+                  "name": "Nguyễn văn toàn vs nguyễn thanh sang",
                   "streams": [
                     {
-                      "id": "st-e81853396c",
+                      "id": "st-2f5e6e6b2f",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-e81853396c",
-                          "name": "Stream",
+                          "id": "lnk-2f5e6e6b2f",
+                          "name": "GIÀNG A PHỌ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11464/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11498/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -433,23 +433,23 @@
             }
           ],
           "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Albin Ouschan",
-            "team_b": "Jonas Souto",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795913807899_Albin%20Ouschan.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1764454276693_Jonas%20Souto.jpg",
-            "time": "22:00:00",
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Nguyễn văn toàn",
+            "team_b": "nguyễn thanh sang",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797331717436_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797331719933_Screenshot%202026-11-19%20180418.png",
+            "time": "17:48:00",
             "date": "15/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797346800,
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797331680,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e81853396c_2b95bef1_20261215.png?v=2b95bef1",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2f5e6e6b2f_45603f87_20261215.png?v=45603f87",
             "width": 1600,
             "height": 1200
           }
@@ -669,6 +669,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4011e8c47f_355ef4e7_20261215.png?v=355ef4e7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e81853396c",
+          "name": "Albin Ouschan vs Jonas Souto | 22:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e81853396c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e81853396c",
+                  "name": "Albin Ouschan vs Jonas Souto",
+                  "streams": [
+                    {
+                      "id": "st-e81853396c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e81853396c",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11464/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Albin Ouschan",
+            "team_b": "Jonas Souto",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795913807899_Albin%20Ouschan.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1764454276693_Jonas%20Souto.jpg",
+            "time": "22:00:00",
+            "date": "15/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797346800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e81853396c_2b95bef1_20261215.png?v=2b95bef1",
             "width": 1600,
             "height": 1200
           }
