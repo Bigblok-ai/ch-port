@@ -11,96 +11,23 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-19ceaff98d",
-          "name": "Nguyễn Bá Quang vs Kiều Minh Nam | 08:30 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-19ceaff98d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-19ceaff98d",
-                  "name": "Nguyễn Bá Quang vs Kiều Minh Nam",
-                  "streams": [
-                    {
-                      "id": "st-19ceaff98d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-19ceaff98d",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11445/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "Nguyễn Bá Quang",
-            "team_b": "Kiều Minh Nam",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797256342610_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797256342610_Screenshot%202026-11-19%20180418.png",
-            "time": "08:30:00",
-            "date": "15/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797298200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-19ceaff98d_f1d6376f_20261215.png?v=f1d6376f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-0afa68d846",
-          "name": "Đinh Ngọc Duy vs Trần Văn Hà | 08:30 15/12",
+          "name": "Đinh Ngọc Duy vs Trần Văn Hà | Lee Min Hoo",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -118,7 +45,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-0afa68d846",
-                          "name": "Stream",
+                          "name": "Lee Min Hoo",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11442/index.m3u8",
@@ -144,12 +71,12 @@
             "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
             "team_a": "Đinh Ngọc Duy",
             "team_b": "Trần Văn Hà",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797256342610_Screenshot%202026-11-19%20180418.png",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797298039694_Duy%20%C4%90inh.jpg",
             "logo_b": "https://cdn-choangtv.com/img/logo/1797256342610_Screenshot%202026-11-19%20180418.png",
             "time": "08:30:00",
             "date": "15/12",
-            "blv": "",
-            "is_live": false,
+            "blv": "Lee Min Hoo",
+            "is_live": true,
             "time_sort": 1797298200,
             "cate_type": "billiards"
           },
@@ -157,14 +84,87 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0afa68d846_f1d6376f_20261215.png?v=f1d6376f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0afa68d846_c2164940_20261215.png?v=c2164940",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0406ccbcfe",
+          "name": "Trịnh Văn Bình vs Nguyễn Xuân Thành | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0406ccbcfe",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0406ccbcfe",
+                  "name": "Trịnh Văn Bình vs Nguyễn Xuân Thành",
+                  "streams": [
+                    {
+                      "id": "st-0406ccbcfe",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0406ccbcfe",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11441/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Trịnh Văn Bình",
+            "team_b": "Nguyễn Xuân Thành",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797298021291_B%C3%8CNH%20CHU%E1%BA%A8N.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797298028949_H%C3%80%20TH%C3%80NH.png",
+            "time": "08:30:00",
+            "date": "15/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": true,
+            "time_sort": 1797298200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0406ccbcfe_ac2cb2a5_20261215.png?v=ac2cb2a5",
             "width": 1600,
             "height": 1200
           }
         },
         {
           "id": "chtv-9678e501a8",
-          "name": "Lương Xuân Đáng vs Nguyễn Mạnh Tùng | 08:30 15/12",
+          "name": "Lương Xuân Đáng vs Nguyễn Mạnh Tùng | 08:30 15/12 | Tào A Man",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -191,7 +191,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-9678e501a8",
-                          "name": "Stream",
+                          "name": "Tào A Man",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11443/index.m3u8",
@@ -221,7 +221,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797256342610_Screenshot%202026-11-19%20180418.png",
             "time": "08:30:00",
             "date": "15/12",
-            "blv": "",
+            "blv": "Tào A Man",
             "is_live": false,
             "time_sort": 1797298200,
             "cate_type": "billiards"
@@ -382,8 +382,8 @@
           }
         },
         {
-          "id": "chtv-0406ccbcfe",
-          "name": "Trịnh Văn Bình vs Nguyễn Xuân Thành | 08:30 15/12",
+          "id": "chtv-19ceaff98d",
+          "name": "Nguyễn Bá Quang vs Kiều Minh Nam | 08:30 15/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -397,23 +397,23 @@
           ],
           "sources": [
             {
-              "id": "src-0406ccbcfe",
+              "id": "src-19ceaff98d",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-0406ccbcfe",
-                  "name": "Trịnh Văn Bình vs Nguyễn Xuân Thành",
+                  "id": "ct-19ceaff98d",
+                  "name": "Nguyễn Bá Quang vs Kiều Minh Nam",
                   "streams": [
                     {
-                      "id": "st-0406ccbcfe",
+                      "id": "st-19ceaff98d",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-0406ccbcfe",
+                          "id": "lnk-19ceaff98d",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11441/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11445/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -434,8 +434,8 @@
           ],
           "org_metadata": {
             "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "Trịnh Văn Bình",
-            "team_b": "Nguyễn Xuân Thành",
+            "team_a": "Nguyễn Bá Quang",
+            "team_b": "Kiều Minh Nam",
             "logo_a": "https://cdn-choangtv.com/img/logo/1797256342610_Screenshot%202026-11-19%20180418.png",
             "logo_b": "https://cdn-choangtv.com/img/logo/1797256342610_Screenshot%202026-11-19%20180418.png",
             "time": "08:30:00",
@@ -449,7 +449,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0406ccbcfe_f1d6376f_20261215.png?v=f1d6376f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-19ceaff98d_f1d6376f_20261215.png?v=f1d6376f",
             "width": 1600,
             "height": 1200
           }
