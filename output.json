@@ -17,6 +17,79 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "chtv-185b636a48",
+          "name": "AJ MANAS vs ALEXIS FERRER | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-185b636a48",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-185b636a48",
+                  "name": "AJ MANAS vs ALEXIS FERRER",
+                  "streams": [
+                    {
+                      "id": "st-185b636a48",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-185b636a48",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11575/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "AJ MANAS",
+            "team_b": "ALEXIS FERRER",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797428076497_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797428078485_Screenshot%202026-11-24%20165734.png",
+            "time": "00:00:00",
+            "date": "16/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797354000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-185b636a48_8c86fa72_20261216.png?v=8c86fa72",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-ca3126def7",
           "name": "MARK DAVAO vs KUTING GENSAN | Tào A Man",
           "type": "single",
@@ -85,79 +158,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca3126def7_9412575d_20261216.png?v=9412575d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-3256e5c603",
-          "name": "bryant vs drachir | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3256e5c603",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-3256e5c603",
-                  "name": "bryant vs drachir",
-                  "streams": [
-                    {
-                      "id": "st-3256e5c603",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3256e5c603",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11574/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "bryant",
-            "team_b": "drachir",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797427010827_Philippines.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797427010897_Philippines.png",
-            "time": "20:15:00",
-            "date": "16/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1797426900,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3256e5c603_e482da59_20261216.png?v=e482da59",
             "width": 1600,
             "height": 1200
           }
