@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,79 +163,6 @@
           }
         },
         {
-          "id": "chtv-1f66a9e93d",
-          "name": "bảo khanh vs tạ văn linh | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1f66a9e93d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-1f66a9e93d",
-                  "name": "bảo khanh vs tạ văn linh",
-                  "streams": [
-                    {
-                      "id": "st-1f66a9e93d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1f66a9e93d",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11530/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "bảo khanh",
-            "team_b": "tạ văn linh",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797403841060_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797403840899_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:50:00",
-            "date": "16/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1797403800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1f66a9e93d_30d04702_20261216.png?v=30d04702",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-5a4ef07e65",
           "name": "P. N. GIA MINH vs N. VĂN MẠNH | Bỉm Sữa",
           "type": "single",
@@ -304,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5a4ef07e65_f635c0db_20261216.png?v=f635c0db",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-1f66a9e93d",
+          "name": "bảo khanh vs tạ văn linh | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1f66a9e93d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-1f66a9e93d",
+                  "name": "bảo khanh vs tạ văn linh",
+                  "streams": [
+                    {
+                      "id": "st-1f66a9e93d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1f66a9e93d",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11530/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "bảo khanh",
+            "team_b": "tạ văn linh",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797403841060_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797403840899_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:50:00",
+            "date": "16/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1797403800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1f66a9e93d_30d04702_20261216.png?v=30d04702",
             "width": 1600,
             "height": 1200
           }
@@ -383,16 +383,16 @@
         },
         {
           "id": "chtv-69878b78df",
-          "name": "Nguyễn Đình Chung (HÀ NỘI) vs Tất Duy Kiên (TP HCM) | 14:20 16/12 | Bỉm Sữa",
+          "name": "Nguyễn Đình Chung (HÀ NỘI) vs Tất Duy Kiên (TP HCM) | GIÀNG A PHỌ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -410,7 +410,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-69878b78df",
-                          "name": "Bỉm Sữa",
+                          "name": "GIÀNG A PHỌ",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11533/index.m3u8",
@@ -440,8 +440,8 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797405593214_Vi%E1%BB%87t%20Nam.png",
             "time": "14:20:00",
             "date": "16/12",
-            "blv": "Bỉm Sữa",
-            "is_live": false,
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
             "time_sort": 1797405600,
             "cate_type": "billiards"
           },
