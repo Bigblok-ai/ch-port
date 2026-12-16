@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-18f8a07e09",
-          "name": "Han Yu vs Chieh-Yu Chou | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-18f8a07e09",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-18f8a07e09",
-                  "name": "Han Yu vs Chieh-Yu Chou",
-                  "streams": [
-                    {
-                      "id": "st-18f8a07e09",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-18f8a07e09",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11511/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Han Yu",
-            "team_b": "Chieh-Yu Chou",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797354076518_Screenshot%202026-12-16%20000111.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797354094639_Screenshot%202026-12-16%20000129.png",
-            "time": "06:00:00",
-            "date": "16/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1797375600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-18f8a07e09_5be4fec3_20261216.png?v=5be4fec3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-6114ad2dbb",
           "name": "Tzu-Chien Wei vs Chihiro Kawahara | Kèn Kèn",
@@ -163,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-7d24fd9388",
-          "name": "Mario He vs Wu Kun Lin | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7d24fd9388",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7d24fd9388",
-                  "name": "Mario He vs Wu Kun Lin",
-                  "streams": [
-                    {
-                      "id": "st-7d24fd9388",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7d24fd9388",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11515/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Mario He",
-            "team_b": "Wu Kun Lin",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1775496100998_Mario%20He.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795227668960_WU%20KUN%20LIN.jpg",
-            "time": "08:30:00",
-            "date": "16/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1797384600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7d24fd9388_0f664d9d_20261216.png?v=0f664d9d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-29c68ae439",
           "name": "Joshua Filler vs Jayson Shaw | SÊ KÔÔ",
           "type": "single",
@@ -304,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-29c68ae439_e5fc1a37_20261216.png?v=e5fc1a37",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-7d24fd9388",
+          "name": "Mario He vs Wu Kun Lin | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7d24fd9388",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7d24fd9388",
+                  "name": "Mario He vs Wu Kun Lin",
+                  "streams": [
+                    {
+                      "id": "st-7d24fd9388",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7d24fd9388",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11515/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Mario He",
+            "team_b": "Wu Kun Lin",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1775496100998_Mario%20He.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795227668960_WU%20KUN%20LIN.jpg",
+            "time": "08:30:00",
+            "date": "16/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1797384600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7d24fd9388_0f664d9d_20261216.png?v=0f664d9d",
             "width": 1600,
             "height": 1200
           }
