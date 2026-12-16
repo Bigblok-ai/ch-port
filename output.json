@@ -234,6 +234,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-11277de7b7",
+          "name": "Mai Văn Hãnh (HẢI PHÒNG) vs Đỗ Thế Kiên (HÀ NỘI) | 10:45 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-11277de7b7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-11277de7b7",
+                  "name": "Mai Văn Hãnh (HẢI PHÒNG) vs Đỗ Thế Kiên (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-11277de7b7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-11277de7b7",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11517/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Mai Văn Hãnh (HẢI PHÒNG)",
+            "team_b": "Đỗ Thế Kiên (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797392793750_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797392793715_Vi%E1%BB%87t%20Nam.png",
+            "time": "10:45:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797392700,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-11277de7b7_d9de776a_20261216.png?v=d9de776a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
