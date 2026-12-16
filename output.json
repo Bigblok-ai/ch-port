@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-06329e83cb",
-          "name": "Nông Mạnh Quân (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN) | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-06329e83cb",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-06329e83cb",
-                  "name": "Nông Mạnh Quân (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN)",
-                  "streams": [
-                    {
-                      "id": "st-06329e83cb",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-06329e83cb",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11520/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "Nông Mạnh Quân (HÀ NỘI)",
-            "team_b": "Bùi Huy Hà (THÁI NGUYÊN)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797395179405_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797395179054_Vi%E1%BB%87t%20Nam.png",
-            "time": "11:30:00",
-            "date": "16/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1797395400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-06329e83cb_2f67f7ea_20261216.png?v=2f67f7ea",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-63becd6ca6",
           "name": "Hoàng Thế Hùng (NINH BÌNH) vs Phạm Phương Nam (HÀ NỘI) | Lee Min Hoo",
           "type": "single",
@@ -231,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-63becd6ca6_c751242b_20261216.png?v=c751242b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-06329e83cb",
+          "name": "Nông Mạnh Quân (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN) | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-06329e83cb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-06329e83cb",
+                  "name": "Nông Mạnh Quân (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN)",
+                  "streams": [
+                    {
+                      "id": "st-06329e83cb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-06329e83cb",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11520/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Nông Mạnh Quân (HÀ NỘI)",
+            "team_b": "Bùi Huy Hà (THÁI NGUYÊN)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797395179405_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797395179054_Vi%E1%BB%87t%20Nam.png",
+            "time": "11:30:00",
+            "date": "16/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797395400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-06329e83cb_2f67f7ea_20261216.png?v=2f67f7ea",
             "width": 1600,
             "height": 1200
           }
@@ -310,16 +310,16 @@
         },
         {
           "id": "chtv-07e989cf0b",
-          "name": "N. CHÍ HIẾU vs N. HOÀI ĐỨC | 12:00 16/12 | SÊ KÔÔ",
+          "name": "N. CHÍ HIẾU vs N. HOÀI ĐỨC | SÊ KÔÔ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -368,7 +368,7 @@
             "time": "12:00:00",
             "date": "16/12",
             "blv": "SÊ KÔÔ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797397200,
             "cate_type": "billiards"
           },
@@ -377,6 +377,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-07e989cf0b_92786baf_20261216.png?v=92786baf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-01f21c288d",
+          "name": "Nông Văn Tuấn (BẮC NINH) vs Nguyễn Văn Hải (HÀ NỘI) | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-01f21c288d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-01f21c288d",
+                  "name": "Nông Văn Tuấn (BẮC NINH) vs Nguyễn Văn Hải (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-01f21c288d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-01f21c288d",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11525/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Nông Văn Tuấn (BẮC NINH)",
+            "team_b": "Nguyễn Văn Hải (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797398038169_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797398037983_Vi%E1%BB%87t%20Nam.png",
+            "time": "12:00:00",
+            "date": "16/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1797397200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-01f21c288d_1e923af2_20261216.png?v=1e923af2",
             "width": 1600,
             "height": 1200
           }
