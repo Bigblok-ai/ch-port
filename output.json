@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-ca3126def7",
-          "name": "MARK DAVAO vs KUTING GENSAN | Tào A Man",
+          "id": "chtv-709c3a80a0",
+          "name": "Shane Van Boening vs Wojciech Szewczyk | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-ca3126def7",
+              "id": "src-709c3a80a0",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-ca3126def7",
-                  "name": "MARK DAVAO vs KUTING GENSAN",
+                  "id": "ct-709c3a80a0",
+                  "name": "Shane Van Boening vs Wojciech Szewczyk",
                   "streams": [
                     {
-                      "id": "st-ca3126def7",
+                      "id": "st-709c3a80a0",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-ca3126def7",
-                          "name": "Tào A Man",
+                          "id": "lnk-709c3a80a0",
+                          "name": "Thập Cẩm",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11571/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11547/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,23 +68,23 @@
             }
           ],
           "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "MARK DAVAO",
-            "team_b": "KUTING GENSAN",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797422132096_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797422134152_Screenshot%202026-11-24%20165734.png",
-            "time": "18:55:00",
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Shane Van Boening",
+            "team_b": "Wojciech Szewczyk",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796430566290_Shane%20Van%20Boening.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795898471823_Wojciech%20Szewczyk.png",
+            "time": "22:00:00",
             "date": "16/12",
-            "blv": "Tào A Man",
+            "blv": "Thập Cẩm",
             "is_live": true,
-            "time_sort": 1797422100,
+            "time_sort": 1797433200,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca3126def7_9412575d_20261216.png?v=9412575d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-709c3a80a0_a5dba4ac_20261216.png?v=a5dba4ac",
             "width": 1600,
             "height": 1200
           }
@@ -158,79 +158,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c8578dfe5b_b6417d13_20261216.png?v=b6417d13",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-709c3a80a0",
-          "name": "Shane Van Boening vs Wojciech Szewczyk | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-709c3a80a0",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-709c3a80a0",
-                  "name": "Shane Van Boening vs Wojciech Szewczyk",
-                  "streams": [
-                    {
-                      "id": "st-709c3a80a0",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-709c3a80a0",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11547/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Shane Van Boening",
-            "team_b": "Wojciech Szewczyk",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796430566290_Shane%20Van%20Boening.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795898471823_Wojciech%20Szewczyk.png",
-            "time": "22:00:00",
-            "date": "16/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797433200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-709c3a80a0_a5dba4ac_20261216.png?v=a5dba4ac",
             "width": 1600,
             "height": 1200
           }
@@ -747,6 +674,79 @@
           }
         },
         {
+          "id": "chtv-4f5d579818",
+          "name": "Thắng Kaçi/Capito vs Mario He | 03:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4f5d579818",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4f5d579818",
+                  "name": "Thắng Kaçi/Capito vs Mario He",
+                  "streams": [
+                    {
+                      "id": "st-4f5d579818",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4f5d579818",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11548/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Thắng Kaçi/Capito",
+            "team_b": "Mario He",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1766638102718_HUY%20TR%C3%82U.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1775496100998_Mario%20He.jpg",
+            "time": "03:00:00",
+            "date": "17/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797451200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4f5d579818_db77fa75_20261216.png?v=db77fa75",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-70c45b1231",
           "name": "Liverpool vs Bournemouth | 03:00 17/12",
           "type": "single",
@@ -1034,79 +1034,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-00787bc600_543aa036_20261216.png?v=543aa036",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-4f5d579818",
-          "name": "Thắng Kaçi/Capito vs Mario He | 03:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4f5d579818",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4f5d579818",
-                  "name": "Thắng Kaçi/Capito vs Mario He",
-                  "streams": [
-                    {
-                      "id": "st-4f5d579818",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4f5d579818",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11548/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Thắng Kaçi/Capito",
-            "team_b": "Mario He",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1766638102718_HUY%20TR%C3%82U.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1775496100998_Mario%20He.jpg",
-            "time": "03:00:00",
-            "date": "17/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797451200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4f5d579818_db77fa75_20261216.png?v=db77fa75",
             "width": 1600,
             "height": 1200
           }
