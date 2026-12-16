@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (6 LIVE)",
+      "name": "🎱 Billiards (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -450,6 +450,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-57db466644_f2169b4c_20261216.png?v=f2169b4c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3f005ea717",
+          "name": "Hoàng Việt Anh Phúc (HÀ NỘI) vs Hoàng Tuấn Anh (BẮC NINH) | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3f005ea717",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3f005ea717",
+                  "name": "Hoàng Việt Anh Phúc (HÀ NỘI) vs Hoàng Tuấn Anh (BẮC NINH)",
+                  "streams": [
+                    {
+                      "id": "st-3f005ea717",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f005ea717",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11537/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Hoàng Việt Anh Phúc (HÀ NỘI)",
+            "team_b": "Hoàng Tuấn Anh (BẮC NINH)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797409004952_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797409004648_Vi%E1%BB%87t%20Nam.png",
+            "time": "15:16:00",
+            "date": "16/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1797408960,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3f005ea717_2384fbeb_20261216.png?v=2384fbeb",
             "width": 1600,
             "height": 1200
           }
