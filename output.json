@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (6 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-c7cce621f1",
-          "name": "CHU VIỆT HOÀNG vs TRƯƠNG DUY TÙNG | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c7cce621f1",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c7cce621f1",
-                  "name": "CHU VIỆT HOÀNG vs TRƯƠNG DUY TÙNG",
-                  "streams": [
-                    {
-                      "id": "st-c7cce621f1",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c7cce621f1",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11528/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "CHU VIỆT HOÀNG",
-            "team_b": "TRƯƠNG DUY TÙNG",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797400497987_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797400497609_Vi%E1%BB%87t%20Nam.png",
-            "time": "00:00:00",
-            "date": "16/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1797354000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c7cce621f1_e059fd06_20261216.png?v=e059fd06",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-398c7de65b",
           "name": "Bùi Trường An (BẮC NINH) vs Đỗ Trọng Hoàng (HÀ NỘI) | Xinh Yeu",
@@ -236,79 +163,6 @@
           }
         },
         {
-          "id": "chtv-5a4ef07e65",
-          "name": "P. N. GIA MINH vs N. VĂN MẠNH | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5a4ef07e65",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-5a4ef07e65",
-                  "name": "P. N. GIA MINH vs N. VĂN MẠNH",
-                  "streams": [
-                    {
-                      "id": "st-5a4ef07e65",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5a4ef07e65",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11531/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "P. N. GIA MINH",
-            "team_b": "N. VĂN MẠNH",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797403949421_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797403948714_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:50:00",
-            "date": "16/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1797403800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5a4ef07e65_f635c0db_20261216.png?v=f635c0db",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-1f66a9e93d",
           "name": "bảo khanh vs tạ văn linh | Lee Min Hoo",
           "type": "single",
@@ -382,6 +236,79 @@
           }
         },
         {
+          "id": "chtv-5a4ef07e65",
+          "name": "P. N. GIA MINH vs N. VĂN MẠNH | Bỉm Sữa",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5a4ef07e65",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5a4ef07e65",
+                  "name": "P. N. GIA MINH vs N. VĂN MẠNH",
+                  "streams": [
+                    {
+                      "id": "st-5a4ef07e65",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5a4ef07e65",
+                          "name": "Bỉm Sữa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11531/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "P. N. GIA MINH",
+            "team_b": "N. VĂN MẠNH",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797403949421_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797403948714_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:50:00",
+            "date": "16/12",
+            "blv": "Bỉm Sữa",
+            "is_live": true,
+            "time_sort": 1797403800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5a4ef07e65_f635c0db_20261216.png?v=f635c0db",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-7bf662717a",
           "name": "VŨ TUẤN ANH vs NÔNG VĂN SỬ | Thập Cẩm",
           "type": "single",
@@ -450,6 +377,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7bf662717a_5ae37bdf_20261216.png?v=5ae37bdf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-69878b78df",
+          "name": "Nguyễn Đình Chung (HÀ NỘI) vs Tất Duy Kiên (TP HCM) | 14:20 16/12 | Bỉm Sữa",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-69878b78df",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-69878b78df",
+                  "name": "Nguyễn Đình Chung (HÀ NỘI) vs Tất Duy Kiên (TP HCM)",
+                  "streams": [
+                    {
+                      "id": "st-69878b78df",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-69878b78df",
+                          "name": "Bỉm Sữa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11533/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Nguyễn Đình Chung (HÀ NỘI)",
+            "team_b": "Tất Duy Kiên (TP HCM)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797405593333_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797405593214_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:20:00",
+            "date": "16/12",
+            "blv": "Bỉm Sữa",
+            "is_live": false,
+            "time_sort": 1797405600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-69878b78df_4d9903ad_20261216.png?v=4d9903ad",
             "width": 1600,
             "height": 1200
           }
