@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-7d24fd9388",
-          "name": "Mario He vs Wu Kun Lin | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7d24fd9388",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7d24fd9388",
-                  "name": "Mario He vs Wu Kun Lin",
-                  "streams": [
-                    {
-                      "id": "st-7d24fd9388",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7d24fd9388",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11515/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Mario He",
-            "team_b": "Wu Kun Lin",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1775496100998_Mario%20He.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795227668960_WU%20KUN%20LIN.jpg",
-            "time": "08:30:00",
-            "date": "16/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1797384600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7d24fd9388_0f664d9d_20261216.png?v=0f664d9d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-829b5771bd",
           "name": "Alex Kazakis vs Aloysius Yapp | SÊ KÔÔ",
@@ -377,6 +304,225 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9828bd0c1d_0e7f57d2_20261216.png?v=0e7f57d2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-06329e83cb",
+          "name": "Nông Mạnh Quân (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN) | 11:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-06329e83cb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-06329e83cb",
+                  "name": "Nông Mạnh Quân (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN)",
+                  "streams": [
+                    {
+                      "id": "st-06329e83cb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-06329e83cb",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11520/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Nông Mạnh Quân (HÀ NỘI)",
+            "team_b": "Bùi Huy Hà (THÁI NGUYÊN)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797395179405_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797395179054_Vi%E1%BB%87t%20Nam.png",
+            "time": "11:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797395400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-06329e83cb_2f67f7ea_20261216.png?v=2f67f7ea",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-398c7de65b",
+          "name": "Bùi Trường An (BẮC NINH) vs Đỗ Trọng Hoàng (HÀ NỘI) | 11:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-398c7de65b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-398c7de65b",
+                  "name": "Bùi Trường An (BẮC NINH) vs Đỗ Trọng Hoàng (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-398c7de65b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-398c7de65b",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11521/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Bùi Trường An (BẮC NINH)",
+            "team_b": "Đỗ Trọng Hoàng (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797395200729_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797395200481_Vi%E1%BB%87t%20Nam.png",
+            "time": "11:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797395400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-398c7de65b_2eeb6dd3_20261216.png?v=2eeb6dd3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-63becd6ca6",
+          "name": "Hoàng Thế Hùng (NINH BÌNH) vs Phạm Phương Nam (HÀ NỘI) | 11:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-63becd6ca6",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-63becd6ca6",
+                  "name": "Hoàng Thế Hùng (NINH BÌNH) vs Phạm Phương Nam (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-63becd6ca6",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-63becd6ca6",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11522/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Hoàng Thế Hùng (NINH BÌNH)",
+            "team_b": "Phạm Phương Nam (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797395223856_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797395223572_Vi%E1%BB%87t%20Nam.png",
+            "time": "11:30:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797395400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-63becd6ca6_c751242b_20261216.png?v=c751242b",
             "width": 1600,
             "height": 1200
           }
