@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-613b31b783",
-          "name": "Nguyễn văn sinh vs Nguyễn công hoàng | Xinh Yeu",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-613b31b783",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-613b31b783",
-                  "name": "Nguyễn văn sinh vs Nguyễn công hoàng",
-                  "streams": [
-                    {
-                      "id": "st-613b31b783",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-613b31b783",
-                          "name": "Xinh Yeu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11565/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Nguyễn văn sinh",
-            "team_b": "Nguyễn công hoàng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797416360076_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797416361976_Screenshot%202026-11-19%20180418.png",
-            "time": "17:19:00",
-            "date": "16/12",
-            "blv": "Xinh Yeu",
-            "is_live": true,
-            "time_sort": 1797416340,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-613b31b783_4173df72_20261216.png?v=4173df72",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-bd76dd49ea",
           "name": "ĐÀO MINH QUÝ vs TRẦN ANH VŨ | Thập Cẩm",
           "type": "single",
@@ -231,6 +158,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca3126def7_9412575d_20261216.png?v=9412575d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-da9e9d879f",
+          "name": "TSAI PEI CHUN vs WU NAN | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-da9e9d879f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-da9e9d879f",
+                  "name": "TSAI PEI CHUN vs WU NAN",
+                  "streams": [
+                    {
+                      "id": "st-da9e9d879f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-da9e9d879f",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11572/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "china",
+            "team_a": "TSAI PEI CHUN",
+            "team_b": "WU NAN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797423045520_Screenshot%202026-11-24%20165812.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797423047600_Screenshot%202026-11-24%20165812.png",
+            "time": "19:10:00",
+            "date": "16/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1797423000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-da9e9d879f_4b549487_20261216.png?v=4b549487",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-69c933d7c9",
+          "name": "Wiktor Zieliński vs Billy Thorpe | 22:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-69c933d7c9",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-69c933d7c9",
+                  "name": "Wiktor Zieliński vs Billy Thorpe",
+                  "streams": [
+                    {
+                      "id": "st-69c933d7c9",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-69c933d7c9",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11546/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Wiktor Zieliński",
+            "team_b": "Billy Thorpe",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1764454727209_Wiktor%20Zieli%C5%84ski.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1765046235190_Billy%20Thorpe.jpg",
+            "time": "22:00:00",
+            "date": "16/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797433200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-69c933d7c9_4da689da_20261216.png?v=4da689da",
             "width": 1600,
             "height": 1200
           }
@@ -450,79 +523,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c8578dfe5b_b6417d13_20261216.png?v=b6417d13",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-69c933d7c9",
-          "name": "Wiktor Zieliński vs Billy Thorpe | 22:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-69c933d7c9",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-69c933d7c9",
-                  "name": "Wiktor Zieliński vs Billy Thorpe",
-                  "streams": [
-                    {
-                      "id": "st-69c933d7c9",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-69c933d7c9",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11546/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Wiktor Zieliński",
-            "team_b": "Billy Thorpe",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1764454727209_Wiktor%20Zieli%C5%84ski.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1765046235190_Billy%20Thorpe.jpg",
-            "time": "22:00:00",
-            "date": "16/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797433200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-69c933d7c9_4da689da_20261216.png?v=4da689da",
             "width": 1600,
             "height": 1200
           }
