@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (6 LIVE)",
+      "name": "🎱 Billiards (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-7bf662717a",
-          "name": "VŨ TUẤN ANH vs NÔNG VĂN SỬ | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7bf662717a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7bf662717a",
-                  "name": "VŨ TUẤN ANH vs NÔNG VĂN SỬ",
-                  "streams": [
-                    {
-                      "id": "st-7bf662717a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7bf662717a",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11532/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "VŨ TUẤN ANH",
-            "team_b": "NÔNG VĂN SỬ",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797405146668_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797405146566_Vi%E1%BB%87t%20Nam.png",
-            "time": "14:12:00",
-            "date": "16/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797405120,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7bf662717a_5ae37bdf_20261216.png?v=5ae37bdf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-69878b78df",
           "name": "Nguyễn Đình Chung (HÀ NỘI) vs Tất Duy Kiên (TP HCM) | GIÀNG A PHỌ",
@@ -158,79 +85,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-69878b78df_4d9903ad_20261216.png?v=4d9903ad",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-3736d3fb18",
-          "name": "N. ĐỨC TRUNG vs N. VIỆT HOÀNG | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3736d3fb18",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-3736d3fb18",
-                  "name": "N. ĐỨC TRUNG vs N. VIỆT HOÀNG",
-                  "streams": [
-                    {
-                      "id": "st-3736d3fb18",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3736d3fb18",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11534/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "N. ĐỨC TRUNG",
-            "team_b": "N. VIỆT HOÀNG",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797406695552_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797406695802_Vi%E1%BB%87t%20Nam.png",
-            "time": "14:38:00",
-            "date": "16/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1797406680,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3736d3fb18_ee07d880_20261216.png?v=ee07d880",
             "width": 1600,
             "height": 1200
           }
@@ -456,16 +310,16 @@
         },
         {
           "id": "chtv-01f1ecbb93",
-          "name": "Đinh Ngọc Duy vs Nguyễn Văn Dũng | 15:50 16/12 | SÊ KÔÔ",
+          "name": "Đinh Ngọc Duy vs Nguyễn Văn Dũng | SÊ KÔÔ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -514,7 +368,7 @@
             "time": "15:50:00",
             "date": "16/12",
             "blv": "SÊ KÔÔ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797411000,
             "cate_type": "billiards"
           },
@@ -523,6 +377,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-01f1ecbb93_e5caf3d6_20261216.png?v=e5caf3d6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3962377eee",
+          "name": "bùi tuấn hưng vs dũng thái bình | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3962377eee",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3962377eee",
+                  "name": "bùi tuấn hưng vs dũng thái bình",
+                  "streams": [
+                    {
+                      "id": "st-3962377eee",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3962377eee",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11541/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "bùi tuấn hưng",
+            "team_b": "dũng thái bình",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797411157550_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797411159670_Screenshot%202026-11-19%20180418.png",
+            "time": "15:52:00",
+            "date": "16/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1797411120,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3962377eee_a33be1ff_20261216.png?v=a33be1ff",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-280f4b1d48",
+          "name": "N. TIẾN MINH vs T. V. DŨNG MẠNH | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-280f4b1d48",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-280f4b1d48",
+                  "name": "N. TIẾN MINH vs T. V. DŨNG MẠNH",
+                  "streams": [
+                    {
+                      "id": "st-280f4b1d48",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-280f4b1d48",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11542/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "N. TIẾN MINH",
+            "team_b": "T. V. DŨNG MẠNH",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797411277112_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797411282596_Screenshot%202026-11-19%20180418.png",
+            "time": "15:54:00",
+            "date": "16/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797411240,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-280f4b1d48_d9439ae4_20261216.png?v=d9439ae4",
             "width": 1600,
             "height": 1200
           }
