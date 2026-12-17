@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-533e3a6e63_d64dcf7d_20261217.png?v=d64dcf7d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-4894f4f9d0",
+          "name": "Văn định vs Ngọc hùng | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4894f4f9d0",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4894f4f9d0",
+                  "name": "Văn định vs Ngọc hùng",
+                  "streams": [
+                    {
+                      "id": "st-4894f4f9d0",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4894f4f9d0",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11591/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Văn định",
+            "team_b": "Ngọc hùng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797500773601_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797500776427_Screenshot%202026-11-19%20180418.png",
+            "time": "16:46:00",
+            "date": "17/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1797500760,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4894f4f9d0_f7bb7bb0_20261217.png?v=f7bb7bb0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e32c2ee5e7",
+          "name": "Dũng moi vs Hoàng tễu | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e32c2ee5e7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e32c2ee5e7",
+                  "name": "Dũng moi vs Hoàng tễu",
+                  "streams": [
+                    {
+                      "id": "st-e32c2ee5e7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e32c2ee5e7",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11592/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Dũng moi",
+            "team_b": "Hoàng tễu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797500857674_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797500860088_Screenshot%202026-11-19%20180418.png",
+            "time": "16:47:00",
+            "date": "17/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1797500820,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e32c2ee5e7_31d992c9_20261217.png?v=31d992c9",
             "width": 1600,
             "height": 1200
           }
