@@ -234,6 +234,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-d89974458a",
+          "name": "duy tùng vs văn kiên | 13:45 17/12 | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d89974458a",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d89974458a",
+                  "name": "duy tùng vs văn kiên",
+                  "streams": [
+                    {
+                      "id": "st-d89974458a",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d89974458a",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11583/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "duy tùng",
+            "team_b": "văn kiên",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797489906445_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797489906435_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:45:00",
+            "date": "17/12",
+            "blv": "Tào A Man",
+            "is_live": false,
+            "time_sort": 1797489900,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d89974458a_c77bc25a_20261217.png?v=c77bc25a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
