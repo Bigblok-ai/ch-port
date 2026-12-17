@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -231,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e77afb9140_bb1d1d4c_20261217.png?v=bb1d1d4c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-6365534221",
+          "name": "trường quốc vs phạm tiến dũng | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6365534221",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-6365534221",
+                  "name": "trường quốc vs phạm tiến dũng",
+                  "streams": [
+                    {
+                      "id": "st-6365534221",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6365534221",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11581/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "trường quốc",
+            "team_b": "phạm tiến dũng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797484656324_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797484655995_Vi%E1%BB%87t%20Nam.png",
+            "time": "12:15:00",
+            "date": "17/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797484500,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6365534221_068c645d_20261217.png?v=068c645d",
             "width": 1600,
             "height": 1200
           }
