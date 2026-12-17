@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ab65027f6e_74396468_20261218.png?v=74396468",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-f20a7130ed",
+          "name": "Real Avila vs Real Madrid | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f20a7130ed",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-f20a7130ed",
+                  "name": "Real Avila vs Real Madrid",
+                  "streams": [
+                    {
+                      "id": "st-f20a7130ed",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f20a7130ed",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11600/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Real Avila",
+            "team_b": "Real Madrid",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797510953989_Screenshot%202026-12-17%20193548.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797510971558_Screenshot%202026-12-09%20161530.png",
+            "time": "03:00:00",
+            "date": "18/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797537600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f20a7130ed_ec1a75ee_20261218.png?v=ec1a75ee",
             "width": 1600,
             "height": 1200
           }
@@ -231,79 +304,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-36570b3117_9c6f4ec6_20261218.png?v=9c6f4ec6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-f20a7130ed",
-          "name": "Real Avila vs Real Madrid | 03:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f20a7130ed",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-f20a7130ed",
-                  "name": "Real Avila vs Real Madrid",
-                  "streams": [
-                    {
-                      "id": "st-f20a7130ed",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f20a7130ed",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11600/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Real Avila",
-            "team_b": "Real Madrid",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797510953989_Screenshot%202026-12-17%20193548.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797510971558_Screenshot%202026-12-09%20161530.png",
-            "time": "03:00:00",
-            "date": "18/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797537600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f20a7130ed_ec1a75ee_20261218.png?v=ec1a75ee",
             "width": 1600,
             "height": 1200
           }
