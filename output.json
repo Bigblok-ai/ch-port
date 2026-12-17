@@ -11,44 +11,44 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-778729ac84",
-          "name": "Jonas Souto / Eklent Kaci vs Naoyuki Oi / Jayson Shaw | Thập Cẩm",
+          "id": "chtv-920e10031f",
+          "name": "Kelly Fisher vs Chihiro Kawahara | 06:00 18/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-778729ac84",
+              "id": "src-920e10031f",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-778729ac84",
-                  "name": "Jonas Souto / Eklent Kaci vs Naoyuki Oi / Jayson Shaw",
+                  "id": "ct-920e10031f",
+                  "name": "Kelly Fisher vs Chihiro Kawahara",
                   "streams": [
                     {
-                      "id": "st-778729ac84",
+                      "id": "st-920e10031f",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-778729ac84",
-                          "name": "Thập Cẩm",
+                          "id": "lnk-920e10031f",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11606/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11614/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -69,22 +69,22 @@
           ],
           "org_metadata": {
             "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Jonas Souto / Eklent Kaci",
-            "team_b": "Naoyuki Oi / Jayson Shaw",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797527551665_pbs2026_doubles_M3.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797527552355_pbs2026_doubles_M4.png",
-            "time": "03:30:00",
+            "team_a": "Kelly Fisher",
+            "team_b": "Chihiro Kawahara",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797353743034_Screenshot%202026-12-15%20235537.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797353940998_Screenshot%202026-12-15%20235855.png",
+            "time": "06:00:00",
             "date": "18/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797539400,
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797548400,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-778729ac84_8b16c229_20261218.png?v=8b16c229",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-920e10031f_a4832b3e_20261218.png?v=a4832b3e",
             "width": 1600,
             "height": 1200
           }
@@ -158,79 +158,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-749f90f7bb_f9b6a17f_20261218.png?v=f9b6a17f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-920e10031f",
-          "name": "Kelly Fisher vs Chihiro Kawahara | 06:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-920e10031f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-920e10031f",
-                  "name": "Kelly Fisher vs Chihiro Kawahara",
-                  "streams": [
-                    {
-                      "id": "st-920e10031f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-920e10031f",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11614/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Kelly Fisher",
-            "team_b": "Chihiro Kawahara",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797353743034_Screenshot%202026-12-15%20235537.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797353940998_Screenshot%202026-12-15%20235855.png",
-            "time": "06:00:00",
-            "date": "18/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797548400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-920e10031f_a4832b3e_20261218.png?v=a4832b3e",
             "width": 1600,
             "height": 1200
           }
