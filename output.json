@@ -11,96 +11,23 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-a475f568fc",
-          "name": "Jayson Shaw vs Wu Kun Lin | 22:00 17/12 | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a475f568fc",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a475f568fc",
-                  "name": "Jayson Shaw vs Wu Kun Lin",
-                  "streams": [
-                    {
-                      "id": "st-a475f568fc",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a475f568fc",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11594/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Jayson Shaw",
-            "team_b": "Wu Kun Lin",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797504382185_Screenshot%202026-12-17%20174607.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797504406684_Screenshot%202026-12-17%20174640.png",
-            "time": "22:00:00",
-            "date": "17/12",
-            "blv": "Thập Cẩm",
-            "is_live": false,
-            "time_sort": 1797519600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a475f568fc_5aee4c3b_20261217.png?v=5aee4c3b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-b6c3672bea",
-          "name": "Joshua Filler vs Eklent Kaçi | 22:00 17/12 | BÚN CHÓ",
+          "name": "Joshua Filler vs Eklent Kaçi | BÚN CHÓ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -149,7 +76,7 @@
             "time": "22:00:00",
             "date": "17/12",
             "blv": "BÚN CHÓ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797519600,
             "cate_type": "billiards"
           },
@@ -163,38 +90,38 @@
           }
         },
         {
-          "id": "chtv-37c0838f5e",
-          "name": "Jasmin Ouschan vs Chieh-Yu Chou | 00:30 18/12",
+          "id": "chtv-a475f568fc",
+          "name": "Jayson Shaw vs Wu Kun Lin | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-37c0838f5e",
+              "id": "src-a475f568fc",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-37c0838f5e",
-                  "name": "Jasmin Ouschan vs Chieh-Yu Chou",
+                  "id": "ct-a475f568fc",
+                  "name": "Jayson Shaw vs Wu Kun Lin",
                   "streams": [
                     {
-                      "id": "st-37c0838f5e",
+                      "id": "st-a475f568fc",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-37c0838f5e",
-                          "name": "Stream",
+                          "id": "lnk-a475f568fc",
+                          "name": "Thập Cẩm",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11601/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11594/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -215,22 +142,22 @@
           ],
           "org_metadata": {
             "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Jasmin Ouschan",
-            "team_b": "Chieh-Yu Chou",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797353722882_Screenshot%202026-12-15%20235516.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797354094639_Screenshot%202026-12-16%20000129.png",
-            "time": "00:30:00",
-            "date": "18/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797528600,
+            "team_a": "Jayson Shaw",
+            "team_b": "Wu Kun Lin",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797504382185_Screenshot%202026-12-17%20174607.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797504406684_Screenshot%202026-12-17%20174640.png",
+            "time": "22:00:00",
+            "date": "17/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797519600,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-37c0838f5e_7716076a_20261217.png?v=7716076a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a475f568fc_5aee4c3b_20261217.png?v=5aee4c3b",
             "width": 1600,
             "height": 1200
           }
@@ -309,6 +236,79 @@
           }
         },
         {
+          "id": "chtv-ab65027f6e",
+          "name": "Margarita Fefilova vs Shasha Liu | 00:30 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ab65027f6e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ab65027f6e",
+                  "name": "Margarita Fefilova vs Shasha Liu",
+                  "streams": [
+                    {
+                      "id": "st-ab65027f6e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ab65027f6e",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11604/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
+            "team_a": "Margarita Fefilova",
+            "team_b": "Shasha Liu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797354032029_Screenshot%202026-12-16%20000025.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797353673580_Screenshot%202026-12-15%20235416.png",
+            "time": "00:30:00",
+            "date": "18/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797528600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ab65027f6e_74396468_20261217.png?v=74396468",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-b7930b3371",
           "name": "Meng-Hsia Hung vs Savannah Easton | 00:30 18/12",
           "type": "single",
@@ -382,8 +382,8 @@
           }
         },
         {
-          "id": "chtv-ab65027f6e",
-          "name": "Margarita Fefilova vs Shasha Liu | 00:30 18/12",
+          "id": "chtv-37c0838f5e",
+          "name": "Jasmin Ouschan vs Chieh-Yu Chou | 00:30 18/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -397,23 +397,23 @@
           ],
           "sources": [
             {
-              "id": "src-ab65027f6e",
+              "id": "src-37c0838f5e",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-ab65027f6e",
-                  "name": "Margarita Fefilova vs Shasha Liu",
+                  "id": "ct-37c0838f5e",
+                  "name": "Jasmin Ouschan vs Chieh-Yu Chou",
                   "streams": [
                     {
-                      "id": "st-ab65027f6e",
+                      "id": "st-37c0838f5e",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-ab65027f6e",
+                          "id": "lnk-37c0838f5e",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11604/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11601/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -434,10 +434,10 @@
           ],
           "org_metadata": {
             "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Margarita Fefilova",
-            "team_b": "Shasha Liu",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797354032029_Screenshot%202026-12-16%20000025.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797353673580_Screenshot%202026-12-15%20235416.png",
+            "team_a": "Jasmin Ouschan",
+            "team_b": "Chieh-Yu Chou",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797353722882_Screenshot%202026-12-15%20235516.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797354094639_Screenshot%202026-12-16%20000129.png",
             "time": "00:30:00",
             "date": "18/12",
             "blv": "",
@@ -449,7 +449,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ab65027f6e_74396468_20261217.png?v=74396468",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-37c0838f5e_7716076a_20261217.png?v=7716076a",
             "width": 1600,
             "height": 1200
           }
