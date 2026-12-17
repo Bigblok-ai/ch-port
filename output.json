@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -231,6 +231,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-543eede801_1f78bc6e_20261217.png?v=1f78bc6e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3655a67076",
+          "name": "Nguyễn Tiến Vinh (HÀ NỘI) vs Nguyễn Anh Hoàng (THÁI NGUYÊN) | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3655a67076",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3655a67076",
+                  "name": "Nguyễn Tiến Vinh (HÀ NỘI) vs Nguyễn Anh Hoàng (THÁI NGUYÊN)",
+                  "streams": [
+                    {
+                      "id": "st-3655a67076",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3655a67076",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11586/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Nguyễn Tiến Vinh (HÀ NỘI)",
+            "team_b": "Nguyễn Anh Hoàng (THÁI NGUYÊN)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797492507433_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797492507008_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:28:00",
+            "date": "17/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797492480,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3655a67076_256a93ab_20261217.png?v=256a93ab",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-533e3a6e63",
+          "name": "Vũ Đình Khánh (HÀ NỘI) vs Vũ Đình Khánh (HÀ NỘI) | 14:30 17/12 | Bỉm Sữa",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-533e3a6e63",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-533e3a6e63",
+                  "name": "Vũ Đình Khánh (HÀ NỘI) vs Vũ Đình Khánh (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-533e3a6e63",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-533e3a6e63",
+                          "name": "Bỉm Sữa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11587/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Vũ Đình Khánh (HÀ NỘI)",
+            "team_b": "Vũ Đình Khánh (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797492622381_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797492622697_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:30:00",
+            "date": "17/12",
+            "blv": "Bỉm Sữa",
+            "is_live": false,
+            "time_sort": 1797492600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-533e3a6e63_d64dcf7d_20261217.png?v=d64dcf7d",
             "width": 1600,
             "height": 1200
           }
