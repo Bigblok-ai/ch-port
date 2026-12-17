@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,38 +90,38 @@
           }
         },
         {
-          "id": "chtv-e369fa2957",
-          "name": "TRIỆU VĂN BẢN vs LÊ VIỆT HOÀNG | Thập Cẩm",
+          "id": "chtv-b6c3672bea",
+          "name": "Joshua Filler vs Eklent Kaçi | 22:00 17/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-e369fa2957",
+              "id": "src-b6c3672bea",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-e369fa2957",
-                  "name": "TRIỆU VĂN BẢN vs LÊ VIỆT HOÀNG",
+                  "id": "ct-b6c3672bea",
+                  "name": "Joshua Filler vs Eklent Kaçi",
                   "streams": [
                     {
-                      "id": "st-e369fa2957",
+                      "id": "st-b6c3672bea",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-e369fa2957",
-                          "name": "Thập Cẩm",
+                          "id": "lnk-b6c3672bea",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11598/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11593/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -141,23 +141,23 @@
             }
           ],
           "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "TRIỆU VĂN BẢN",
-            "team_b": "LÊ VIỆT HOÀNG",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797508867589_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797508869597_Screenshot%202026-11-19%20180418.png",
-            "time": "19:01:00",
+            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
+            "team_a": "Joshua Filler",
+            "team_b": "Eklent Kaçi",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797504304828_Screenshot%202026-12-17%20174458.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797504326113_Screenshot%202026-12-17%20174520.png",
+            "time": "22:00:00",
             "date": "17/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797508860,
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797519600,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e369fa2957_eb9b1d86_20261217.png?v=eb9b1d86",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b6c3672bea_d53590ec_20261217.png?v=d53590ec",
             "width": 1600,
             "height": 1200
           }
@@ -231,79 +231,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a475f568fc_5aee4c3b_20261217.png?v=5aee4c3b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-b6c3672bea",
-          "name": "Joshua Filler vs Eklent Kaçi | 22:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b6c3672bea",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-b6c3672bea",
-                  "name": "Joshua Filler vs Eklent Kaçi",
-                  "streams": [
-                    {
-                      "id": "st-b6c3672bea",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b6c3672bea",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11593/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Joshua Filler",
-            "team_b": "Eklent Kaçi",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797504304828_Screenshot%202026-12-17%20174458.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797504326113_Screenshot%202026-12-17%20174520.png",
-            "time": "22:00:00",
-            "date": "17/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797519600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b6c3672bea_d53590ec_20261217.png?v=d53590ec",
             "width": 1600,
             "height": 1200
           }
