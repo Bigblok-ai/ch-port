@@ -526,6 +526,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-2186184eda",
+          "name": "Lecce vs Inter Milan | 02:45 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2186184eda",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-2186184eda",
+                  "name": "Lecce vs Inter Milan",
+                  "streams": [
+                    {
+                      "id": "st-2186184eda",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2186184eda",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11645/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Lecce",
+            "team_b": "Inter Milan",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797595978441_Screenshot%202026-12-18%20191248.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797595997741_Screenshot%202026-12-09%20161701.png",
+            "time": "02:45:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797623100,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2186184eda_403e9de7_20261218.png?v=403e9de7",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
