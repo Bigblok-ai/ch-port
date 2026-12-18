@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-be61ed474a",
-          "name": "Shane Van Boening / Wu Kun Lin vs Mario He / Robbie Capito | BÚN CHÓ",
+          "id": "chtv-e992762955",
+          "name": "Tzu-Chien Wei / Meng-Hsia Hung vs Kristina Tkach / Seoa Seo | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -28,79 +28,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-be61ed474a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-be61ed474a",
-                  "name": "Shane Van Boening / Wu Kun Lin vs Mario He / Robbie Capito",
-                  "streams": [
-                    {
-                      "id": "st-be61ed474a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-be61ed474a",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11637/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Shane Van Boening / Wu Kun Lin",
-            "team_b": "Mario He / Robbie Capito",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797527553668_pbs2026_doubles_M6.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797527551062_pbs2026_doubles_M2.png",
-            "time": "02:30:00",
-            "date": "19/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1797622200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-be61ed474a_149e8fd4_20261219.png?v=149e8fd4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-e992762955",
-          "name": "Tzu-Chien Wei / Meng-Hsia Hung vs Kristina Tkach / Seoa Seo | 05:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -118,7 +45,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-e992762955",
-                          "name": "Stream",
+                          "name": "Kèn Kèn",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11613/index.m3u8",
@@ -148,8 +75,8 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797527545929_pbs2026_doubles_W3.png",
             "time": "05:00:00",
             "date": "19/12",
-            "blv": "",
-            "is_live": false,
+            "blv": "Kèn Kèn",
+            "is_live": true,
             "time_sort": 1797631200,
             "cate_type": "billiards"
           },
@@ -164,16 +91,16 @@
         },
         {
           "id": "chtv-21271350a0",
-          "name": "Pia Filler / Han Yu vs Kristina Zlateva / Shasha Liu | 05:00 19/12 | BÚN CHÓ",
+          "name": "Pia Filler / Han Yu vs Kristina Zlateva / Shasha Liu | BÚN CHÓ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -222,7 +149,7 @@
             "time": "05:00:00",
             "date": "19/12",
             "blv": "BÚN CHÓ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797631200,
             "cate_type": "billiards"
           },
@@ -231,79 +158,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-21271350a0_9fadafeb_20261219.png?v=9fadafeb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-ddf1516f07",
-          "name": "Chia Hua Chen / Chihiro Kawahara vs Margarita Fefilova / Kelly Fisher | 05:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ddf1516f07",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ddf1516f07",
-                  "name": "Chia Hua Chen / Chihiro Kawahara vs Margarita Fefilova / Kelly Fisher",
-                  "streams": [
-                    {
-                      "id": "st-ddf1516f07",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ddf1516f07",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11610/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Chia Hua Chen / Chihiro Kawahara",
-            "team_b": "Margarita Fefilova / Kelly Fisher",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797527545266_pbs2026_doubles_W2.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797527549533_pbs2026_doubles_W8.png",
-            "time": "05:00:00",
-            "date": "19/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797631200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ddf1516f07_0049c928_20261219.png?v=0049c928",
             "width": 1600,
             "height": 1200
           }
@@ -377,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bf64473df8_545ba8d3_20261219.png?v=545ba8d3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ddf1516f07",
+          "name": "Chia Hua Chen / Chihiro Kawahara vs Margarita Fefilova / Kelly Fisher | 05:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ddf1516f07",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ddf1516f07",
+                  "name": "Chia Hua Chen / Chihiro Kawahara vs Margarita Fefilova / Kelly Fisher",
+                  "streams": [
+                    {
+                      "id": "st-ddf1516f07",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ddf1516f07",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11610/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
+            "team_a": "Chia Hua Chen / Chihiro Kawahara",
+            "team_b": "Margarita Fefilova / Kelly Fisher",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797527545266_pbs2026_doubles_W2.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797527549533_pbs2026_doubles_W8.png",
+            "time": "05:00:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797631200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ddf1516f07_0049c928_20261219.png?v=0049c928",
             "width": 1600,
             "height": 1200
           }
