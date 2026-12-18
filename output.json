@@ -234,6 +234,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-6f0c3f4551",
+          "name": "Nguyễn Trường Quốc (TP HCM) vs Nguyễn Bá Mạnh (HÀ NỘI) | 13:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6f0c3f4551",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-6f0c3f4551",
+                  "name": "Nguyễn Trường Quốc (TP HCM) vs Nguyễn Bá Mạnh (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-6f0c3f4551",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6f0c3f4551",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11629/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Nguyễn Trường Quốc (TP HCM)",
+            "team_b": "Nguyễn Bá Mạnh (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797573970992_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797573971072_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:00:00",
+            "date": "18/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797573600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6f0c3f4551_87cda613_20261218.png?v=87cda613",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
