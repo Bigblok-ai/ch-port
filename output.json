@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a5feaa6932_8277ba99_20261218.png?v=8277ba99",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e9d87fce21",
+          "name": "Liu Haitao 劉海濤 vs Fu Che-Wei 傅哲偉 | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e9d87fce21",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e9d87fce21",
+                  "name": "Liu Haitao 劉海濤 vs Fu Che-Wei 傅哲偉",
+                  "streams": [
+                    {
+                      "id": "st-e9d87fce21",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e9d87fce21",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11627/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "tung của",
+            "team_a": "Liu Haitao 劉海濤",
+            "team_b": "Fu Che-Wei 傅哲偉",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797571362834_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797571363008_Trung%20Qu%E1%BB%91c.png",
+            "time": "12:02:00",
+            "date": "18/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1797570120,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e9d87fce21_40b69f8e_20261218.png?v=40b69f8e",
             "width": 1600,
             "height": 1200
           }
