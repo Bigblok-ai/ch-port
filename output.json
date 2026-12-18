@@ -11,44 +11,44 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-d7a236d1d3",
-          "name": "Joshua Filler vs Jayson Shaw | Lee Min Hoo",
+          "id": "chtv-1b3eae65c1",
+          "name": "Đỗ Thế Kiên (HÀ NỘI) vs Nguyễn Bá Mạnh (HÀ NỘI) | 11:30 18/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-d7a236d1d3",
+              "id": "src-1b3eae65c1",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-d7a236d1d3",
-                  "name": "Joshua Filler vs Jayson Shaw",
+                  "id": "ct-1b3eae65c1",
+                  "name": "Đỗ Thế Kiên (HÀ NỘI) vs Nguyễn Bá Mạnh (HÀ NỘI)",
                   "streams": [
                     {
-                      "id": "st-d7a236d1d3",
+                      "id": "st-1b3eae65c1",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-d7a236d1d3",
-                          "name": "Lee Min Hoo",
+                          "id": "lnk-1b3eae65c1",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11605/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11618/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,23 +68,23 @@
             }
           ],
           "org_metadata": {
-            "league": "𝗖𝗛𝗨𝗡𝗚 𝗞𝗘̂́𝗧  𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "Joshua Filler",
-            "team_b": "Jayson Shaw",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797525593179_Screenshot%202026-12-17%20233942.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797525635537_Screenshot%202026-12-17%20234027.png",
-            "time": "08:30:00",
+            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
+            "team_a": "Đỗ Thế Kiên (HÀ NỘI)",
+            "team_b": "Nguyễn Bá Mạnh (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797505683688_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797505683688_Screenshot%202026-11-19%20180418.png",
+            "time": "11:30:00",
             "date": "18/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1797557400,
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797568200,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d7a236d1d3_cfddb52f_20261218.png?v=cfddb52f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1b3eae65c1_0b098d28_20261218.png?v=0b098d28",
             "width": 1600,
             "height": 1200
           }
@@ -304,79 +304,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-14cf9ba24f_0b098d28_20261218.png?v=0b098d28",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-1b3eae65c1",
-          "name": "Đỗ Thế Kiên (HÀ NỘI) vs Nguyễn Bá Mạnh (HÀ NỘI) | 11:30 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1b3eae65c1",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-1b3eae65c1",
-                  "name": "Đỗ Thế Kiên (HÀ NỘI) vs Nguyễn Bá Mạnh (HÀ NỘI)",
-                  "streams": [
-                    {
-                      "id": "st-1b3eae65c1",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1b3eae65c1",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11618/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "Đỗ Thế Kiên (HÀ NỘI)",
-            "team_b": "Nguyễn Bá Mạnh (HÀ NỘI)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797505683688_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797505683688_Screenshot%202026-11-19%20180418.png",
-            "time": "11:30:00",
-            "date": "18/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797568200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1b3eae65c1_0b098d28_20261218.png?v=0b098d28",
             "width": 1600,
             "height": 1200
           }
