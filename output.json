@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,8 +90,8 @@
           }
         },
         {
-          "id": "chtv-9538354e33",
-          "name": "PBS Chou CY / Easton S vs PBS Tkach K / Seo S | GIÀNG A PHỌ",
+          "id": "chtv-6a1f7f7373",
+          "name": "Barcelona vs Sociedad | BÚN CHÓ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -105,23 +105,23 @@
           ],
           "sources": [
             {
-              "id": "src-9538354e33",
+              "id": "src-6a1f7f7373",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-9538354e33",
-                  "name": "PBS Chou CY / Easton S vs PBS Tkach K / Seo S",
+                  "id": "ct-6a1f7f7373",
+                  "name": "Barcelona vs Sociedad",
                   "streams": [
                     {
-                      "id": "st-9538354e33",
+                      "id": "st-6a1f7f7373",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-9538354e33",
-                          "name": "GIÀNG A PHỌ",
+                          "id": "lnk-6a1f7f7373",
+                          "name": "BÚN CHÓ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11694/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11677/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -141,23 +141,23 @@
             }
           ],
           "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "PBS Chou CY / Easton S",
-            "team_b": "PBS Tkach K / Seo S",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797527547438_pbs2026_doubles_W5.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797527545929_pbs2026_doubles_W3.png",
-            "time": "03:30:00",
+            "league": "bóng bánh",
+            "team_a": "Barcelona",
+            "team_b": "Sociedad",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797675397602_Screenshot%202026-12-02%20164056.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797675415838_Screenshot%202026-12-19%20171650.png",
+            "time": "03:00:00",
             "date": "20/12",
-            "blv": "GIÀNG A PHỌ",
+            "blv": "BÚN CHÓ",
             "is_live": true,
-            "time_sort": 1797712200,
+            "time_sort": 1797710400,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9538354e33_9965a07a_20261220.png?v=9965a07a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6a1f7f7373_85655d95_20261220.png?v=85655d95",
             "width": 1600,
             "height": 1200
           }
@@ -231,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5817cb1057_c469e6d0_20261220.png?v=c469e6d0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-9538354e33",
+          "name": "PBS Chou CY / Easton S vs PBS Tkach K / Seo S | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9538354e33",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-9538354e33",
+                  "name": "PBS Chou CY / Easton S vs PBS Tkach K / Seo S",
+                  "streams": [
+                    {
+                      "id": "st-9538354e33",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9538354e33",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11694/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
+            "team_a": "PBS Chou CY / Easton S",
+            "team_b": "PBS Tkach K / Seo S",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797527547438_pbs2026_doubles_W5.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797527545929_pbs2026_doubles_W3.png",
+            "time": "03:30:00",
+            "date": "20/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797712200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9538354e33_9965a07a_20261220.png?v=9965a07a",
             "width": 1600,
             "height": 1200
           }
