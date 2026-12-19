@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-b0a25f968c",
+          "name": "Phong Nam vs Dũng Moi | 08:30 19/12 | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b0a25f968c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b0a25f968c",
+                  "name": "Phong Nam vs Dũng Moi",
+                  "streams": [
+                    {
+                      "id": "st-b0a25f968c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b0a25f968c",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11662/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CLB Billiards & Snooker Quốc gia 2026 -",
+            "team_a": "Phong Nam",
+            "team_b": "Dũng Moi",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797643681205_Phong%20Nam.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797643678180_D%C5%A8NG%20MOI.jpg",
+            "time": "08:30:00",
+            "date": "19/12",
+            "blv": "Lee Min Hoo",
+            "is_live": false,
+            "time_sort": 1797643800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b0a25f968c_3b2eb3eb_20261219.png?v=3b2eb3eb",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
