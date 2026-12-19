@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-62c35bc3d5",
-          "name": "Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-62c35bc3d5",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-62c35bc3d5",
-                  "name": "Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui",
-                  "streams": [
-                    {
-                      "id": "st-62c35bc3d5",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-62c35bc3d5",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11660/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "LION CHAMPIONSHIP 38 (LC38)",
-            "team_a": "Phan Huy Hoàng / Lê Minh Hoàng",
-            "team_b": "Zhu Baolei / Longquan Lui",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797637657101_lc38-9a.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797637657689_lc38-9b.jpg",
-            "time": "21:00:00",
-            "date": "19/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1797688800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-62c35bc3d5_b05c7839_20261219.png?v=b05c7839",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-a9d6ac59b2",
           "name": "JAYBEE SUCAL vs ERWIN GRACIA | Kèn Kèn",
