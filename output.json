@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-8031308235",
-          "name": "MAI KHÁNH HUY vs NGUYỄN CAO LONG | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8031308235",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-8031308235",
-                  "name": "MAI KHÁNH HUY vs NGUYỄN CAO LONG",
-                  "streams": [
-                    {
-                      "id": "st-8031308235",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8031308235",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11666/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VÔ ĐỊCH CÁC CLB BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "MAI KHÁNH HUY",
-            "team_b": "NGUYỄN CAO LONG",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797658129978_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797658132800_Screenshot%202026-11-19%20180418.png",
-            "time": "12:28:00",
-            "date": "19/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1797658080,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8031308235_33c4ef58_20261219.png?v=33c4ef58",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-e3454dae6a",
           "name": "Kuo Po-Cheng vs Zhu Xihe | Lee Min Hoo",
@@ -163,17 +90,90 @@
           }
         },
         {
-          "id": "chtv-8168108db5",
-          "name": "Đinh Chấn Kiệt (HÀ NỘI) vs Bùi Trường An (BẮC NINH) | 14:00 19/12 | GIÀNG A PHỌ",
+          "id": "chtv-592229558b",
+          "name": "ko pin han vs xu hao bo | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-592229558b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-592229558b",
+                  "name": "ko pin han vs xu hao bo",
+                  "streams": [
+                    {
+                      "id": "st-592229558b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-592229558b",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11669/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "china",
+            "team_a": "ko pin han",
+            "team_b": "xu hao bo",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797662575253_Screenshot%202026-11-24%20165812.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797662577289_Screenshot%202026-11-24%20165812.png",
+            "time": "13:43:00",
+            "date": "19/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797662580,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-592229558b_6264664d_20261219.png?v=6264664d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-8168108db5",
+          "name": "Đinh Chấn Kiệt (HÀ NỘI) vs Bùi Trường An (BẮC NINH) | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -222,7 +222,7 @@
             "time": "14:00:00",
             "date": "19/12",
             "blv": "GIÀNG A PHỌ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797663600,
             "cate_type": "billiards"
           },
@@ -523,6 +523,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ec82b69cb5_8e7cabf8_20261219.png?v=8e7cabf8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-7ea329c7b8",
+          "name": "William Richard Louis Gurgui vs Sherzod Qayumov | 19:45 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7ea329c7b8",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7ea329c7b8",
+                  "name": "William Richard Louis Gurgui vs Sherzod Qayumov",
+                  "streams": [
+                    {
+                      "id": "st-7ea329c7b8",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7ea329c7b8",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11655/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "William Richard Louis Gurgui",
+            "team_b": "Sherzod Qayumov",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637642859_lc38-4a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637643445_lc38-4b.jpg",
+            "time": "19:45:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797684300,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7ea329c7b8_f459b899_20261219.png?v=f459b899",
             "width": 1600,
             "height": 1200
           }
