@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-c01298b3b4",
-          "name": "PBS Hung MH / Capito R vs PBS Fefilova M / Oi N | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c01298b3b4",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c01298b3b4",
-                  "name": "PBS Hung MH / Capito R vs PBS Fefilova M / Oi N",
-                  "streams": [
-                    {
-                      "id": "st-c01298b3b4",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c01298b3b4",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11691/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ĐÔI NAM NỮ ALL STARS",
-            "team_a": "PBS Hung MH / Capito R",
-            "team_b": "PBS Fefilova M / Oi N",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797697344752_pbs-hung-mh-capito-r.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797697346295_pbs-fefilova-m-oi-n.png",
-            "time": "00:30:00",
-            "date": "20/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797701400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c01298b3b4_bd874f61_20261220.png?v=bd874f61",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-9d40949b02",
           "name": "PBS Filler P / Kaci E vs PBS Chen CH / Ouschan A | BÚN CHÓ",
           "type": "single",
@@ -236,90 +163,17 @@
           }
         },
         {
-          "id": "chtv-6a1f7f7373",
-          "name": "Barcelona vs Sociedad | 03:00 20/12 | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6a1f7f7373",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-6a1f7f7373",
-                  "name": "Barcelona vs Sociedad",
-                  "streams": [
-                    {
-                      "id": "st-6a1f7f7373",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6a1f7f7373",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11677/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Barcelona",
-            "team_b": "Sociedad",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797675397602_Screenshot%202026-12-02%20164056.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797675415838_Screenshot%202026-12-19%20171650.png",
-            "time": "03:00:00",
-            "date": "20/12",
-            "blv": "BÚN CHÓ",
-            "is_live": false,
-            "time_sort": 1797710400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6a1f7f7373_85655d95_20261220.png?v=85655d95",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-5817cb1057",
-          "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S | 03:30 20/12 | Thập Cẩm",
+          "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -368,7 +222,7 @@
             "time": "03:30:00",
             "date": "20/12",
             "blv": "Thập Cẩm",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797712200,
             "cate_type": "billiards"
           },
