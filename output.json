@@ -163,6 +163,79 @@
           }
         },
         {
+          "id": "chtv-57494ea4a4",
+          "name": "KO PIN YI vs KO PING HAN | 18:30 19/12 | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-57494ea4a4",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-57494ea4a4",
+                  "name": "KO PIN YI vs KO PING HAN",
+                  "streams": [
+                    {
+                      "id": "st-57494ea4a4",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-57494ea4a4",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11681/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "來力盃2026普爾9球巡迴賽 黑龍江站",
+            "team_a": "KO PIN YI",
+            "team_b": "KO PING HAN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797676830186_Screenshot%202026-12-19%20174022.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797676874476_Screenshot%202026-12-19%20174107.png",
+            "time": "18:30:00",
+            "date": "19/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": false,
+            "time_sort": 1797679800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-57494ea4a4_de8df333_20261219.png?v=de8df333",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-5eead325c6",
           "name": "Trần Nhật Long vs Võ Trần Anh Tuấn | 19:00 19/12",
           "type": "single",
@@ -309,79 +382,6 @@
           }
         },
         {
-          "id": "chtv-bd7ad6ed0e",
-          "name": "Phùng Mạnh Thắng vs Phan Ngọc Hiếu | 19:30 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bd7ad6ed0e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-bd7ad6ed0e",
-                  "name": "Phùng Mạnh Thắng vs Phan Ngọc Hiếu",
-                  "streams": [
-                    {
-                      "id": "st-bd7ad6ed0e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bd7ad6ed0e",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11654/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "LION CHAMPIONSHIP 38 (LC38)",
-            "team_a": "Phùng Mạnh Thắng",
-            "team_b": "Phan Ngọc Hiếu",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797637639986_lc38-3a.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797637640562_lc38-3b.jpg",
-            "time": "19:30:00",
-            "date": "19/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797683400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bd7ad6ed0e_e14addab_20261219.png?v=e14addab",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-ec82b69cb5",
           "name": "Brentford vs Newcastle | 19:30 19/12",
           "type": "single",
@@ -450,6 +450,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ec82b69cb5_8e7cabf8_20261219.png?v=8e7cabf8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-bd7ad6ed0e",
+          "name": "Phùng Mạnh Thắng vs Phan Ngọc Hiếu | 19:30 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bd7ad6ed0e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-bd7ad6ed0e",
+                  "name": "Phùng Mạnh Thắng vs Phan Ngọc Hiếu",
+                  "streams": [
+                    {
+                      "id": "st-bd7ad6ed0e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bd7ad6ed0e",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11654/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "Phùng Mạnh Thắng",
+            "team_b": "Phan Ngọc Hiếu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637639986_lc38-3a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637640562_lc38-3b.jpg",
+            "time": "19:30:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797683400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bd7ad6ed0e_e14addab_20261219.png?v=e14addab",
             "width": 1600,
             "height": 1200
           }
