@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,6 +163,79 @@
           }
         },
         {
+          "id": "chtv-a6b216a36d",
+          "name": "PBS Yu H / Filler J vs PBS Liu S / Zielinski W | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a6b216a36d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a6b216a36d",
+                  "name": "PBS Yu H / Filler J vs PBS Liu S / Zielinski W",
+                  "streams": [
+                    {
+                      "id": "st-a6b216a36d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a6b216a36d",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11689/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ĐÔI NAM NỮ ALL STARS",
+            "team_a": "PBS Yu H / Filler J",
+            "team_b": "PBS Liu S / Zielinski W",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797697323788_pbs-yu-h-filler-j.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797697325446_pbs-liu-s-zielinski-w.png",
+            "time": "00:30:00",
+            "date": "20/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1797701400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a6b216a36d_926c9492_20261220.png?v=926c9492",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-51dc89554b",
           "name": "PBS Chou CY / Kazakis A vs PBS Tkach K / Shaw J | GIÀNG A PHỌ",
           "type": "single",
@@ -231,79 +304,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-51dc89554b_7060365d_20261220.png?v=7060365d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a6b216a36d",
-          "name": "PBS Yu H / Filler J vs PBS Liu S / Zielinski W | 00:30 20/12 | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a6b216a36d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a6b216a36d",
-                  "name": "PBS Yu H / Filler J vs PBS Liu S / Zielinski W",
-                  "streams": [
-                    {
-                      "id": "st-a6b216a36d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a6b216a36d",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11689/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ĐÔI NAM NỮ ALL STARS",
-            "team_a": "PBS Yu H / Filler J",
-            "team_b": "PBS Liu S / Zielinski W",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797697323788_pbs-yu-h-filler-j.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797697325446_pbs-liu-s-zielinski-w.png",
-            "time": "00:30:00",
-            "date": "20/12",
-            "blv": "Kèn Kèn",
-            "is_live": false,
-            "time_sort": 1797701400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a6b216a36d_926c9492_20261220.png?v=926c9492",
             "width": 1600,
             "height": 1200
           }
