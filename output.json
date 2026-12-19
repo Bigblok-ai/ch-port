@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-592229558b",
-          "name": "ko pin han vs xu hao bo | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-592229558b",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-592229558b",
-                  "name": "ko pin han vs xu hao bo",
-                  "streams": [
-                    {
-                      "id": "st-592229558b",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-592229558b",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11669/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "china",
-            "team_a": "ko pin han",
-            "team_b": "xu hao bo",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797662575253_Screenshot%202026-11-24%20165812.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797662577289_Screenshot%202026-11-24%20165812.png",
-            "time": "13:43:00",
-            "date": "19/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1797662580,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-592229558b_6264664d_20261219.png?v=6264664d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-8168108db5",
           "name": "Đinh Chấn Kiệt (HÀ NỘI) vs Bùi Trường An (BẮC NINH) | GIÀNG A PHỌ",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8168108db5_87756f61_20261219.png?v=87756f61",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-7390230ce4",
+          "name": "hồ sở phát vs dương quốc hoàng | 15:34 19/12 | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7390230ce4",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7390230ce4",
+                  "name": "hồ sở phát vs dương quốc hoàng",
+                  "streams": [
+                    {
+                      "id": "st-7390230ce4",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7390230ce4",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11670/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "GIẢI VÔ ĐỊCH HBSF",
+            "team_a": "hồ sở phát",
+            "team_b": "dương quốc hoàng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797669268771_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797669266336_Screenshot%202026-12-19%20153420.png",
+            "time": "15:34:00",
+            "date": "19/12",
+            "blv": "Đại Kê",
+            "is_live": false,
+            "time_sort": 1797669240,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7390230ce4_8a3bb4f2_20261219.png?v=8a3bb4f2",
             "width": 1600,
             "height": 1200
           }
