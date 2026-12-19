@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (10 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,6 +163,79 @@
           }
         },
         {
+          "id": "chtv-7ea329c7b8",
+          "name": "William Richard Louis Gurgui vs Sherzod Qayumov | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7ea329c7b8",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7ea329c7b8",
+                  "name": "William Richard Louis Gurgui vs Sherzod Qayumov",
+                  "streams": [
+                    {
+                      "id": "st-7ea329c7b8",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7ea329c7b8",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11655/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "William Richard Louis Gurgui",
+            "team_b": "Sherzod Qayumov",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637642859_lc38-4a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637643445_lc38-4b.jpg",
+            "time": "19:45:00",
+            "date": "19/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797684300,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7ea329c7b8_f459b899_20261219.png?v=f459b899",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-4690e8d9d5",
           "name": "AJ  Manas vs Jerico  Bañares | GIÀNG A PHỌ",
           "type": "single",
@@ -236,17 +309,236 @@
           }
         },
         {
-          "id": "chtv-35ea9c816b",
-          "name": "Nguyễn Ngọc Thức / Nguyễn Xuân Phương vs Houn Mada / Pheakdey Dalin | 20:45 19/12 | Đại Kê",
+          "id": "chtv-ed93b10106",
+          "name": "Trần Nguyên Lộc vs Lei Li | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ed93b10106",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ed93b10106",
+                  "name": "Trần Nguyên Lộc vs Lei Li",
+                  "streams": [
+                    {
+                      "id": "st-ed93b10106",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ed93b10106",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11656/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "Trần Nguyên Lộc",
+            "team_b": "Lei Li",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637645717_lc38-5a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637646252_lc38-5b.jpg",
+            "time": "20:00:00",
+            "date": "19/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797685200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ed93b10106_8b8c3791_20261219.png?v=8b8c3791",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c1c5f75125",
+          "name": "Lê Quang Linh vs Nguyễn Mạnh Hải | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c1c5f75125",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c1c5f75125",
+                  "name": "Lê Quang Linh vs Nguyễn Mạnh Hải",
+                  "streams": [
+                    {
+                      "id": "st-c1c5f75125",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c1c5f75125",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11657/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "Lê Quang Linh",
+            "team_b": "Nguyễn Mạnh Hải",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637648551_lc38-6a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637649099_lc38-6b.jpg",
+            "time": "20:15:00",
+            "date": "19/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797686100,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c1c5f75125_f8c02b60_20261219.png?v=f8c02b60",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-dfaeeddb43",
+          "name": "Phạm Hoàng Hạo vs Phin Sochanty | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-dfaeeddb43",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-dfaeeddb43",
+                  "name": "Phạm Hoàng Hạo vs Phin Sochanty",
+                  "streams": [
+                    {
+                      "id": "st-dfaeeddb43",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-dfaeeddb43",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11658/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "Phạm Hoàng Hạo",
+            "team_b": "Phin Sochanty",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637651381_lc38-7a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637651932_lc38-7b.jpg",
+            "time": "20:30:00",
+            "date": "19/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797687000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dfaeeddb43_328db3c6_20261219.png?v=328db3c6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-35ea9c816b",
+          "name": "Nguyễn Ngọc Thức / Nguyễn Xuân Phương vs Houn Mada / Pheakdey Dalin | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -295,7 +587,7 @@
             "time": "20:45:00",
             "date": "19/12",
             "blv": "Đại Kê",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797687900,
             "cate_type": "billiards"
           },
@@ -310,16 +602,16 @@
         },
         {
           "id": "chtv-62c35bc3d5",
-          "name": "Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui | 21:00 19/12 | Đại Kê",
+          "name": "Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -368,7 +660,7 @@
             "time": "21:00:00",
             "date": "19/12",
             "blv": "Đại Kê",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797688800,
             "cate_type": "billiards"
           },
@@ -383,16 +675,16 @@
         },
         {
           "id": "chtv-10a2e91690",
-          "name": "Hồ Tuấn An vs Tuolie Bahetijiang | 21:15 19/12 | Đại Kê",
+          "name": "Hồ Tuấn An vs Tuolie Bahetijiang | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -441,7 +733,7 @@
             "time": "21:15:00",
             "date": "19/12",
             "blv": "Đại Kê",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797689700,
             "cate_type": "billiards"
           },
