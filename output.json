@@ -88,6 +88,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-079e6b4ad6",
+          "name": "K.M. STANISLAW vs DƯƠNG QUỐC HOÀNG | 12:00 19/12 | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-079e6b4ad6",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-079e6b4ad6",
+                  "name": "K.M. STANISLAW vs DƯƠNG QUỐC HOÀNG",
+                  "streams": [
+                    {
+                      "id": "st-079e6b4ad6",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-079e6b4ad6",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11665/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "GIẢI VÔ ĐỊCH HBSF",
+            "team_a": "K.M. STANISLAW",
+            "team_b": "DƯƠNG QUỐC HOÀNG",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797656425738_Screenshot%202026-12-14%20091233.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797656415579_Ho%C3%A0ng%20Sao.png",
+            "time": "12:00:00",
+            "date": "19/12",
+            "blv": "Tào A Man",
+            "is_live": false,
+            "time_sort": 1797656400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-079e6b4ad6_85e06ac5_20261219.png?v=85e06ac5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
