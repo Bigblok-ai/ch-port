@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -309,6 +309,79 @@
           }
         },
         {
+          "id": "chtv-b95d8566cb",
+          "name": "quân con vs đại từ | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b95d8566cb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b95d8566cb",
+                  "name": "quân con vs đại từ",
+                  "streams": [
+                    {
+                      "id": "st-b95d8566cb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b95d8566cb",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11674/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "quân con",
+            "team_b": "đại từ",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797673131308_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797673131290_Vi%E1%BB%87t%20Nam.png",
+            "time": "16:40:00",
+            "date": "19/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797673200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b95d8566cb_1e31f762_20261219.png?v=1e31f762",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-5eead325c6",
           "name": "Trần Nhật Long vs Võ Trần Anh Tuấn | 19:00 19/12",
           "type": "single",
@@ -455,79 +528,6 @@
           }
         },
         {
-          "id": "chtv-bd7ad6ed0e",
-          "name": "Phùng Mạnh Thắng vs Phan Ngọc Hiếu | 19:30 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bd7ad6ed0e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-bd7ad6ed0e",
-                  "name": "Phùng Mạnh Thắng vs Phan Ngọc Hiếu",
-                  "streams": [
-                    {
-                      "id": "st-bd7ad6ed0e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bd7ad6ed0e",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11654/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "LION CHAMPIONSHIP 38 (LC38)",
-            "team_a": "Phùng Mạnh Thắng",
-            "team_b": "Phan Ngọc Hiếu",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797637639986_lc38-3a.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797637640562_lc38-3b.jpg",
-            "time": "19:30:00",
-            "date": "19/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797683400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bd7ad6ed0e_e14addab_20261219.png?v=e14addab",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-ec82b69cb5",
           "name": "Brentford vs Newcastle | 19:30 19/12",
           "type": "single",
@@ -596,6 +596,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ec82b69cb5_8e7cabf8_20261219.png?v=8e7cabf8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-bd7ad6ed0e",
+          "name": "Phùng Mạnh Thắng vs Phan Ngọc Hiếu | 19:30 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bd7ad6ed0e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-bd7ad6ed0e",
+                  "name": "Phùng Mạnh Thắng vs Phan Ngọc Hiếu",
+                  "streams": [
+                    {
+                      "id": "st-bd7ad6ed0e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bd7ad6ed0e",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11654/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "Phùng Mạnh Thắng",
+            "team_b": "Phan Ngọc Hiếu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637639986_lc38-3a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637640562_lc38-3b.jpg",
+            "time": "19:30:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797683400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bd7ad6ed0e_e14addab_20261219.png?v=e14addab",
             "width": 1600,
             "height": 1200
           }
@@ -1112,79 +1185,6 @@
           }
         },
         {
-          "id": "chtv-963f12b362",
-          "name": "Leeds United vs Fulham | 22:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-963f12b362",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-963f12b362",
-                  "name": "Leeds United vs Fulham",
-                  "streams": [
-                    {
-                      "id": "st-963f12b362",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-963f12b362",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11648/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Leeds United",
-            "team_b": "Fulham",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797596164349_Screenshot%202026-12-02%20163356.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797596181094_Screenshot%202026-12-06%20154412.png",
-            "time": "22:00:00",
-            "date": "19/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797692400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-963f12b362_905150a1_20261219.png?v=905150a1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-bfd29143a0",
           "name": "Man City vs Hull City | 22:00 19/12",
           "type": "single",
@@ -1253,6 +1253,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bfd29143a0_d59fc696_20261219.png?v=d59fc696",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-963f12b362",
+          "name": "Leeds United vs Fulham | 22:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-963f12b362",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-963f12b362",
+                  "name": "Leeds United vs Fulham",
+                  "streams": [
+                    {
+                      "id": "st-963f12b362",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-963f12b362",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11648/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Leeds United",
+            "team_b": "Fulham",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797596164349_Screenshot%202026-12-02%20163356.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797596181094_Screenshot%202026-12-06%20154412.png",
+            "time": "22:00:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797692400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-963f12b362_905150a1_20261219.png?v=905150a1",
             "width": 1600,
             "height": 1200
           }
