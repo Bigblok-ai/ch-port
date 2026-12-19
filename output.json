@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-7390230ce4",
-          "name": "hồ sở phát vs dương quốc hoàng | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7390230ce4",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7390230ce4",
-                  "name": "hồ sở phát vs dương quốc hoàng",
-                  "streams": [
-                    {
-                      "id": "st-7390230ce4",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7390230ce4",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11670/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "GIẢI VÔ ĐỊCH HBSF",
-            "team_a": "hồ sở phát",
-            "team_b": "dương quốc hoàng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797669268771_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797669266336_Screenshot%202026-12-19%20153420.png",
-            "time": "15:34:00",
-            "date": "19/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1797669240,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7390230ce4_8a3bb4f2_20261219.png?v=8a3bb4f2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-ebcfaf94dc",
           "name": "Xu Tianyao vs Wang Sinuo | Kèn Kèn",
@@ -377,6 +304,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b95d8566cb_1e31f762_20261219.png?v=1e31f762",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e65d0fe827",
+          "name": "laurosang vs pisok | 17:00 19/12 | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e65d0fe827",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e65d0fe827",
+                  "name": "laurosang vs pisok",
+                  "streams": [
+                    {
+                      "id": "st-e65d0fe827",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e65d0fe827",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11675/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "hẹ hẹ",
+            "team_a": "laurosang",
+            "team_b": "pisok",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797674299215_Screenshot%202026-12-14%20091233.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797674298997_Screenshot%202026-12-14%20091233.png",
+            "time": "17:00:00",
+            "date": "19/12",
+            "blv": "Đại Kê",
+            "is_live": false,
+            "time_sort": 1797674400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e65d0fe827_a1f4e0fb_20261219.png?v=a1f4e0fb",
             "width": 1600,
             "height": 1200
           }
@@ -1185,79 +1185,6 @@
           }
         },
         {
-          "id": "chtv-bfd29143a0",
-          "name": "Man City vs Hull City | 22:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bfd29143a0",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-bfd29143a0",
-                  "name": "Man City vs Hull City",
-                  "streams": [
-                    {
-                      "id": "st-bfd29143a0",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bfd29143a0",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11649/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Man City",
-            "team_b": "Hull City",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797596211298_Screenshot%202026-12-02%20163326.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797596244579_Screenshot%202026-12-18%20191713.png",
-            "time": "22:00:00",
-            "date": "19/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797692400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bfd29143a0_d59fc696_20261219.png?v=d59fc696",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-963f12b362",
           "name": "Leeds United vs Fulham | 22:00 19/12",
           "type": "single",
@@ -1326,6 +1253,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-963f12b362_905150a1_20261219.png?v=905150a1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-bfd29143a0",
+          "name": "Man City vs Hull City | 22:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bfd29143a0",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-bfd29143a0",
+                  "name": "Man City vs Hull City",
+                  "streams": [
+                    {
+                      "id": "st-bfd29143a0",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bfd29143a0",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11649/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Man City",
+            "team_b": "Hull City",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797596211298_Screenshot%202026-12-02%20163326.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797596244579_Screenshot%202026-12-18%20191713.png",
+            "time": "22:00:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797692400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bfd29143a0_d59fc696_20261219.png?v=d59fc696",
             "width": 1600,
             "height": 1200
           }
