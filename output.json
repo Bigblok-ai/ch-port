@@ -307,6 +307,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-570093baad",
+          "name": "Kyaw Wai Yan vs Atchey Chanreach | 19:15 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-570093baad",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-570093baad",
+                  "name": "Kyaw Wai Yan vs Atchey Chanreach",
+                  "streams": [
+                    {
+                      "id": "st-570093baad",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-570093baad",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11653/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "Kyaw Wai Yan",
+            "team_b": "Atchey Chanreach",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637637088_lc38-2a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637637687_lc38-2b.jpg",
+            "time": "19:15:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797682500,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-570093baad_f42e3087_20261219.png?v=f42e3087",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
