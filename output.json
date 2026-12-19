@@ -891,6 +891,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-62c35bc3d5",
+          "name": "Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui | 21:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-62c35bc3d5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-62c35bc3d5",
+                  "name": "Phan Huy Hoàng / Lê Minh Hoàng vs Zhu Baolei / Longquan Lui",
+                  "streams": [
+                    {
+                      "id": "st-62c35bc3d5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-62c35bc3d5",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11660/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "Phan Huy Hoàng / Lê Minh Hoàng",
+            "team_b": "Zhu Baolei / Longquan Lui",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637657101_lc38-9a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637657689_lc38-9b.jpg",
+            "time": "21:00:00",
+            "date": "19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797688800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-62c35bc3d5_b05c7839_20261219.png?v=b05c7839",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
