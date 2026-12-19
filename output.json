@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -236,6 +236,152 @@
           }
         },
         {
+          "id": "chtv-51dc89554b",
+          "name": "PBS Chou CY / Kazakis A vs PBS Tkach K / Shaw J | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-51dc89554b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-51dc89554b",
+                  "name": "PBS Chou CY / Kazakis A vs PBS Tkach K / Shaw J",
+                  "streams": [
+                    {
+                      "id": "st-51dc89554b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-51dc89554b",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11690/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ĐÔI NAM NỮ ALL STARS",
+            "team_a": "PBS Chou CY / Kazakis A",
+            "team_b": "PBS Tkach K / Shaw J",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797697573372_pbs-chou-cy-kazakis-a.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797697574748_pbs-tkach-k-shaw-j.png",
+            "time": "00:30:00",
+            "date": "20/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797701400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-51dc89554b_7060365d_20261220.png?v=7060365d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-a6b216a36d",
+          "name": "PBS Yu H / Filler J vs PBS Liu S / Zielinski W | 00:30 20/12 | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a6b216a36d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a6b216a36d",
+                  "name": "PBS Yu H / Filler J vs PBS Liu S / Zielinski W",
+                  "streams": [
+                    {
+                      "id": "st-a6b216a36d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a6b216a36d",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11689/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ĐÔI NAM NỮ ALL STARS",
+            "team_a": "PBS Yu H / Filler J",
+            "team_b": "PBS Liu S / Zielinski W",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797697323788_pbs-yu-h-filler-j.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797697325446_pbs-liu-s-zielinski-w.png",
+            "time": "00:30:00",
+            "date": "20/12",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1797701400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a6b216a36d_926c9492_20261220.png?v=926c9492",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-9d40949b02",
           "name": "PBS Filler P / Kaci E vs PBS Chen CH / Ouschan A | 00:30 20/12 | BÚN CHÓ",
           "type": "single",
@@ -304,6 +450,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9d40949b02_f9fd400a_20261220.png?v=f9fd400a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c01298b3b4",
+          "name": "PBS Hung MH / Capito R vs PBS Fefilova M / Oi N | 00:30 20/12 | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c01298b3b4",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c01298b3b4",
+                  "name": "PBS Hung MH / Capito R vs PBS Fefilova M / Oi N",
+                  "streams": [
+                    {
+                      "id": "st-c01298b3b4",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c01298b3b4",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11691/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ĐÔI NAM NỮ ALL STARS",
+            "team_a": "PBS Hung MH / Capito R",
+            "team_b": "PBS Fefilova M / Oi N",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797697344752_pbs-hung-mh-capito-r.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797697346295_pbs-fefilova-m-oi-n.png",
+            "time": "00:30:00",
+            "date": "20/12",
+            "blv": "Thập Cẩm",
+            "is_live": false,
+            "time_sort": 1797701400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c01298b3b4_bd874f61_20261220.png?v=bd874f61",
             "width": 1600,
             "height": 1200
           }
@@ -455,225 +674,6 @@
           }
         },
         {
-          "id": "chtv-c01298b3b4",
-          "name": "PBS Hung MH / Capito R vs PBS Fefilova M / Oi N | 00:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c01298b3b4",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c01298b3b4",
-                  "name": "PBS Hung MH / Capito R vs PBS Fefilova M / Oi N",
-                  "streams": [
-                    {
-                      "id": "st-c01298b3b4",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c01298b3b4",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11691/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ĐÔI NAM NỮ ALL STARS",
-            "team_a": "PBS Hung MH / Capito R",
-            "team_b": "PBS Fefilova M / Oi N",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797697344752_pbs-hung-mh-capito-r.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797697346295_pbs-fefilova-m-oi-n.png",
-            "time": "00:30:00",
-            "date": "20/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797701400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c01298b3b4_bd874f61_20261220.png?v=bd874f61",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-51dc89554b",
-          "name": "PBS Chou CY / Kazakis A vs PBS Tkach K / Shaw J | 00:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-51dc89554b",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-51dc89554b",
-                  "name": "PBS Chou CY / Kazakis A vs PBS Tkach K / Shaw J",
-                  "streams": [
-                    {
-                      "id": "st-51dc89554b",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-51dc89554b",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11690/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ĐÔI NAM NỮ ALL STARS",
-            "team_a": "PBS Chou CY / Kazakis A",
-            "team_b": "PBS Tkach K / Shaw J",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797697573372_pbs-chou-cy-kazakis-a.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797697574748_pbs-tkach-k-shaw-j.png",
-            "time": "00:30:00",
-            "date": "20/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797701400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-51dc89554b_7060365d_20261220.png?v=7060365d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a6b216a36d",
-          "name": "PBS Yu H / Filler J vs PBS Liu S / Zielinski W | 00:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a6b216a36d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a6b216a36d",
-                  "name": "PBS Yu H / Filler J vs PBS Liu S / Zielinski W",
-                  "streams": [
-                    {
-                      "id": "st-a6b216a36d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a6b216a36d",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11689/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ĐÔI NAM NỮ ALL STARS",
-            "team_a": "PBS Yu H / Filler J",
-            "team_b": "PBS Liu S / Zielinski W",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797697323788_pbs-yu-h-filler-j.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797697325446_pbs-liu-s-zielinski-w.png",
-            "time": "00:30:00",
-            "date": "20/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797701400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a6b216a36d_926c9492_20261220.png?v=926c9492",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-6a1f7f7373",
           "name": "Barcelona vs Sociedad | 03:00 20/12",
           "type": "single",
@@ -747,79 +747,6 @@
           }
         },
         {
-          "id": "chtv-5817cb1057",
-          "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S | 03:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5817cb1057",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-5817cb1057",
-                  "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S",
-                  "streams": [
-                    {
-                      "id": "st-5817cb1057",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5817cb1057",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11693/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "PBS Chen CH / Kawahara C",
-            "team_b": "PBS Zlateva K / Liu S",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797527545266_pbs2026_doubles_W2.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797527548820_pbs2026_doubles_W7.png",
-            "time": "03:30:00",
-            "date": "20/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797712200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5817cb1057_c469e6d0_20261220.png?v=c469e6d0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-9538354e33",
           "name": "PBS Chou CY / Easton S vs PBS Tkach K / Seo S | 03:30 20/12",
           "type": "single",
@@ -888,6 +815,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9538354e33_9965a07a_20261220.png?v=9965a07a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-5817cb1057",
+          "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S | 03:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5817cb1057",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5817cb1057",
+                  "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S",
+                  "streams": [
+                    {
+                      "id": "st-5817cb1057",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5817cb1057",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11693/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
+            "team_a": "PBS Chen CH / Kawahara C",
+            "team_b": "PBS Zlateva K / Liu S",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797527545266_pbs2026_doubles_W2.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797527548820_pbs2026_doubles_W7.png",
+            "time": "03:30:00",
+            "date": "20/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797712200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5817cb1057_c469e6d0_20261220.png?v=c469e6d0",
             "width": 1600,
             "height": 1200
           }
