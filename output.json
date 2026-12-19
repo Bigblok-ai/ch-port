@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-6a1f7f7373",
-          "name": "Barcelona vs Sociedad | BÚN CHÓ",
+          "id": "chtv-5817cb1057",
+          "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S | Thập Cẩm",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-6a1f7f7373",
+              "id": "src-5817cb1057",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-6a1f7f7373",
-                  "name": "Barcelona vs Sociedad",
+                  "id": "ct-5817cb1057",
+                  "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S",
                   "streams": [
                     {
-                      "id": "st-6a1f7f7373",
+                      "id": "st-5817cb1057",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-6a1f7f7373",
-                          "name": "BÚN CHÓ",
+                          "id": "lnk-5817cb1057",
+                          "name": "Thập Cẩm",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11677/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11693/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,23 +68,23 @@
             }
           ],
           "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Barcelona",
-            "team_b": "Sociedad",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797675397602_Screenshot%202026-12-02%20164056.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797675415838_Screenshot%202026-12-19%20171650.png",
-            "time": "03:00:00",
+            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
+            "team_a": "PBS Chen CH / Kawahara C",
+            "team_b": "PBS Zlateva K / Liu S",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797527545266_pbs2026_doubles_W2.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797527548820_pbs2026_doubles_W7.png",
+            "time": "03:30:00",
             "date": "20/12",
-            "blv": "BÚN CHÓ",
+            "blv": "Thập Cẩm",
             "is_live": true,
-            "time_sort": 1797710400,
+            "time_sort": 1797712200,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6a1f7f7373_85655d95_20261220.png?v=85655d95",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5817cb1057_c469e6d0_20261220.png?v=c469e6d0",
             "width": 1600,
             "height": 1200
           }
@@ -158,79 +158,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9538354e33_9965a07a_20261220.png?v=9965a07a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-5817cb1057",
-          "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5817cb1057",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-5817cb1057",
-                  "name": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S",
-                  "streams": [
-                    {
-                      "id": "st-5817cb1057",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5817cb1057",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11693/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "PBS Chen CH / Kawahara C",
-            "team_b": "PBS Zlateva K / Liu S",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797527545266_pbs2026_doubles_W2.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797527548820_pbs2026_doubles_W7.png",
-            "time": "03:30:00",
-            "date": "20/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1797712200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5817cb1057_c469e6d0_20261220.png?v=c469e6d0",
             "width": 1600,
             "height": 1200
           }
