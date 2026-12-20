@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -231,6 +231,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-264f6c9419_9426cec8_20261220.png?v=9426cec8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ba6da87dab",
+          "name": "BÙI TUẤN HƯNG vs PHẠM TIẾN DŨNG | Bỉm Sữa",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ba6da87dab",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ba6da87dab",
+                  "name": "BÙI TUẤN HƯNG vs PHẠM TIẾN DŨNG",
+                  "streams": [
+                    {
+                      "id": "st-ba6da87dab",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ba6da87dab",
+                          "name": "Bỉm Sữa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11710/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "POOL 10 BI | VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "BÙI TUẤN HƯNG",
+            "team_b": "PHẠM TIẾN DŨNG",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797755213138_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797755217064_Screenshot%202026-11-19%20180418.png",
+            "time": "15:27:00",
+            "date": "20/12",
+            "blv": "Bỉm Sữa",
+            "is_live": true,
+            "time_sort": 1797755220,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ba6da87dab_20da2eb2_20261220.png?v=20da2eb2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-85d6d66993",
+          "name": "ANTON RAGA vs JAMES ARANAS | 17:00 20/12 | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-85d6d66993",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-85d6d66993",
+                  "name": "ANTON RAGA vs JAMES ARANAS",
+                  "streams": [
+                    {
+                      "id": "st-85d6d66993",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-85d6d66993",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11711/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "ANTON RAGA",
+            "team_b": "JAMES ARANAS",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797755305591_Screenshot%202026-12-20%20152816.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797755333032_Screenshot%202026-12-20%20152844.png",
+            "time": "17:00:00",
+            "date": "20/12",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1797760800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-85d6d66993_4e350a97_20261220.png?v=4e350a97",
             "width": 1600,
             "height": 1200
           }
