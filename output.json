@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-566bc86782_4ee05fd7_20261220.png?v=4ee05fd7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-6b8effab7c",
+          "name": "long tễu vs ngọc phú | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6b8effab7c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-6b8effab7c",
+                  "name": "long tễu vs ngọc phú",
+                  "streams": [
+                    {
+                      "id": "st-6b8effab7c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6b8effab7c",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11703/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "9 Ball U17 TRẺ - Tứ kết 🏆 CÚP QUỐC GIA VIỆT NAM 2026 🏆",
+            "team_a": "long tễu",
+            "team_b": "ngọc phú",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797740514564_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797740514601_Vi%E1%BB%87t%20Nam.png",
+            "time": "11:20:00",
+            "date": "20/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1797740400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6b8effab7c_d6a097ae_20261220.png?v=d6a097ae",
             "width": 1600,
             "height": 1200
           }
