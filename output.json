@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-4ff32247ae",
-          "name": "Duy mạnh vs kiên sếu | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4ff32247ae",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4ff32247ae",
-                  "name": "Duy mạnh vs kiên sếu",
-                  "streams": [
-                    {
-                      "id": "st-4ff32247ae",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4ff32247ae",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11708/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "BILLIARDS & SNOOKER CÚP QUỐC GIA VIỆT NAM 2026",
-            "team_a": "Duy mạnh",
-            "team_b": "kiên sếu",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797753097833_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797753102444_Screenshot%202026-11-19%20180418.png",
-            "time": "14:51:00",
-            "date": "20/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1797753060,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4ff32247ae_712ff163_20261220.png?v=712ff163",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-ba6da87dab",
           "name": "BÙI TUẤN HƯNG vs PHẠM TIẾN DŨNG | Bỉm Sữa",
@@ -455,79 +382,6 @@
           }
         },
         {
-          "id": "chtv-85d6d66993",
-          "name": "ANTON RAGA vs JAMES ARANAS | 21:00 20/12 | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-85d6d66993",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-85d6d66993",
-                  "name": "ANTON RAGA vs JAMES ARANAS",
-                  "streams": [
-                    {
-                      "id": "st-85d6d66993",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-85d6d66993",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11711/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "ANTON RAGA",
-            "team_b": "JAMES ARANAS",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797755305591_Screenshot%202026-12-20%20152816.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797755333032_Screenshot%202026-12-20%20152844.png",
-            "time": "21:00:00",
-            "date": "20/12",
-            "blv": "Kèn Kèn",
-            "is_live": false,
-            "time_sort": 1797775200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-85d6d66993_4e350a97_20261220.png?v=4e350a97",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-8e3ae9455c",
           "name": "Nottingham Forest vs Everton | 21:00 20/12",
           "type": "single",
@@ -601,8 +455,8 @@
           }
         },
         {
-          "id": "chtv-ab50860de7",
-          "name": "PBS Yu H / Filler J vs PBS Tkach K / Shaw J | 22:30 20/12",
+          "id": "chtv-85d6d66993",
+          "name": "ANTON RAGA vs JAMES ARANAS | 21:00 20/12 | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -616,23 +470,96 @@
           ],
           "sources": [
             {
-              "id": "src-ab50860de7",
+              "id": "src-85d6d66993",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-ab50860de7",
-                  "name": "PBS Yu H / Filler J vs PBS Tkach K / Shaw J",
+                  "id": "ct-85d6d66993",
+                  "name": "ANTON RAGA vs JAMES ARANAS",
                   "streams": [
                     {
-                      "id": "st-ab50860de7",
+                      "id": "st-85d6d66993",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-ab50860de7",
+                          "id": "lnk-85d6d66993",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11711/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "ANTON RAGA",
+            "team_b": "JAMES ARANAS",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797755305591_Screenshot%202026-12-20%20152816.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797755333032_Screenshot%202026-12-20%20152844.png",
+            "time": "21:00:00",
+            "date": "20/12",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1797775200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-85d6d66993_4e350a97_20261220.png?v=4e350a97",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-d75645b7f3",
+          "name": "PBS Hung MH / Capito R vs PBS Chen CH / Ouschan A | 22:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d75645b7f3",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d75645b7f3",
+                  "name": "PBS Hung MH / Capito R vs PBS Chen CH / Ouschan A",
+                  "streams": [
+                    {
+                      "id": "st-d75645b7f3",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d75645b7f3",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11698/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11699/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -653,10 +580,10 @@
           ],
           "org_metadata": {
             "league": "𝗠𝗶𝘅𝗲𝗱 𝗗𝗼𝘂𝗯𝗹𝗲𝘀 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "PBS Yu H / Filler J",
-            "team_b": "PBS Tkach K / Shaw J",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797697323788_pbs-yu-h-filler-j.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797697574748_pbs-tkach-k-shaw-j.png",
+            "team_a": "PBS Hung MH / Capito R",
+            "team_b": "PBS Chen CH / Ouschan A",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797697344752_pbs-hung-mh-capito-r.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797697349931_pbs-chen-ch-ouschan-a.png",
             "time": "22:30:00",
             "date": "20/12",
             "blv": "",
@@ -668,7 +595,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ab50860de7_c173ad9e_20261220.png?v=c173ad9e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d75645b7f3_958a8b08_20261220.png?v=958a8b08",
             "width": 1600,
             "height": 1200
           }
@@ -820,8 +747,8 @@
           }
         },
         {
-          "id": "chtv-d75645b7f3",
-          "name": "PBS Hung MH / Capito R vs PBS Chen CH / Ouschan A | 22:30 20/12",
+          "id": "chtv-ab50860de7",
+          "name": "PBS Yu H / Filler J vs PBS Tkach K / Shaw J | 22:30 20/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -835,23 +762,23 @@
           ],
           "sources": [
             {
-              "id": "src-d75645b7f3",
+              "id": "src-ab50860de7",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-d75645b7f3",
-                  "name": "PBS Hung MH / Capito R vs PBS Chen CH / Ouschan A",
+                  "id": "ct-ab50860de7",
+                  "name": "PBS Yu H / Filler J vs PBS Tkach K / Shaw J",
                   "streams": [
                     {
-                      "id": "st-d75645b7f3",
+                      "id": "st-ab50860de7",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-d75645b7f3",
+                          "id": "lnk-ab50860de7",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11699/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11698/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -872,10 +799,10 @@
           ],
           "org_metadata": {
             "league": "𝗠𝗶𝘅𝗲𝗱 𝗗𝗼𝘂𝗯𝗹𝗲𝘀 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-            "team_a": "PBS Hung MH / Capito R",
-            "team_b": "PBS Chen CH / Ouschan A",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797697344752_pbs-hung-mh-capito-r.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797697349931_pbs-chen-ch-ouschan-a.png",
+            "team_a": "PBS Yu H / Filler J",
+            "team_b": "PBS Tkach K / Shaw J",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797697323788_pbs-yu-h-filler-j.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797697574748_pbs-tkach-k-shaw-j.png",
             "time": "22:30:00",
             "date": "20/12",
             "blv": "",
@@ -887,7 +814,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d75645b7f3_958a8b08_20261220.png?v=958a8b08",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ab50860de7_c173ad9e_20261220.png?v=c173ad9e",
             "width": 1600,
             "height": 1200
           }
