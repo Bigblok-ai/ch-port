@@ -11,230 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-75d9e08f5c",
-          "name": "Trần Quang Anh vs Nguyễn Thanh Tùng | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-75d9e08f5c",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-75d9e08f5c",
-                  "name": "Trần Quang Anh vs Nguyễn Thanh Tùng",
-                  "streams": [
-                    {
-                      "id": "st-75d9e08f5c",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-75d9e08f5c",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11740/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "POOL 10 BI | VÔ ĐỊCH CÁC CLB QUỐC GIA",
-            "team_a": "Trần Quang Anh",
-            "team_b": "Nguyễn Thanh Tùng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797838737288_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797838739492_Screenshot%202026-11-19%20180418.png",
-            "time": "14:39:00",
-            "date": "21/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1797838740,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-75d9e08f5c_1a0a9a55_20261221.png?v=1a0a9a55",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-b4e99e74c6",
-          "name": "Khải tony vs Trung lạng sơn | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b4e99e74c6",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-b4e99e74c6",
-                  "name": "Khải tony vs Trung lạng sơn",
-                  "streams": [
-                    {
-                      "id": "st-b4e99e74c6",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b4e99e74c6",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11744/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Khải tony",
-            "team_b": "Trung lạng sơn",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797840974068_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797840975805_Screenshot%202026-11-19%20180418.png",
-            "time": "15:15:00",
-            "date": "21/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1797840900,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b4e99e74c6_7775c666_20261221.png?v=7775c666",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-df1c163c4e",
-          "name": "Nguyễn Thanh Nam (HÀ NỘI) vs Nguyễn Anh Tuấn (ĐÀ NẴNG) | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-df1c163c4e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-df1c163c4e",
-                  "name": "Nguyễn Thanh Nam (HÀ NỘI) vs Nguyễn Anh Tuấn (ĐÀ NẴNG)",
-                  "streams": [
-                    {
-                      "id": "st-df1c163c4e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-df1c163c4e",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11745/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Nguyễn Thanh Nam (HÀ NỘI)",
-            "team_b": "Nguyễn Anh Tuấn (ĐÀ NẴNG)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797842565735_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797842569502_Screenshot%202026-11-19%20180418.png",
-            "time": "15:42:00",
-            "date": "21/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1797842520,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-df1c163c4e_27ef6b71_20261221.png?v=27ef6b71",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-61366c7140",
           "name": "Zhang Muyan vs Wang Wan-Ling | Xinh Yeu",
@@ -304,6 +85,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-61366c7140_efab5bfd_20261221.png?v=efab5bfd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3645022826",
+          "name": "NGUYỄN TIẾN ĐẠT vs NGUYỄN NGỌC CƯỜNG | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3645022826",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3645022826",
+                  "name": "NGUYỄN TIẾN ĐẠT vs NGUYỄN NGỌC CƯỜNG",
+                  "streams": [
+                    {
+                      "id": "st-3645022826",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3645022826",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11747/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "NGUYỄN TIẾN ĐẠT",
+            "team_b": "NGUYỄN NGỌC CƯỜNG",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797847036602_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797847038767_Screenshot%202026-11-19%20180418.png",
+            "time": "16:57:00",
+            "date": "21/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797847020,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3645022826_7f53f393_20261221.png?v=7f53f393",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-7aa921558b",
+          "name": "| KYLE AMOROTO vs DODONG BAROBO | 17:00 21/12 | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7aa921558b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7aa921558b",
+                  "name": "| KYLE AMOROTO vs DODONG BAROBO",
+                  "streams": [
+                    {
+                      "id": "st-7aa921558b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7aa921558b",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11748/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi  bịp",
+            "team_a": "| KYLE AMOROTO",
+            "team_b": "DODONG BAROBO",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797847183625_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797847185958_Screenshot%202026-11-24%20165734.png",
+            "time": "17:00:00",
+            "date": "21/12",
+            "blv": "BÚN CHÓ",
+            "is_live": false,
+            "time_sort": 1797847200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7aa921558b_8a714555_20261221.png?v=8a714555",
             "width": 1600,
             "height": 1200
           }
