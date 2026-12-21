@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-dff059f327",
-          "name": "JAMES EARL DOMINGUEZ vs JOMAR MALAIT 10 BALLS PAREHAS | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-dff059f327",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-dff059f327",
-                  "name": "JAMES EARL DOMINGUEZ vs JOMAR MALAIT 10 BALLS PAREHAS",
-                  "streams": [
-                    {
-                      "id": "st-dff059f327",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-dff059f327",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11754/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "JAMES EARL DOMINGUEZ",
-            "team_b": "JOMAR MALAIT 10 BALLS PAREHAS",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797856801868_Philippines.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797856802208_Philippines.png",
-            "time": "19:40:00",
-            "date": "21/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1797856800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dff059f327_f855b971_20261221.png?v=f855b971",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-0113213a4e",
           "name": "Chelsea vs Aston Villa | 03:00 22/12",
