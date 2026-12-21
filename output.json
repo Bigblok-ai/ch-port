@@ -17,6 +17,79 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "chtv-42b921060e",
+          "name": "DENMARK vs MIGUEL DAVAO | 18:40 21/12 | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-42b921060e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-42b921060e",
+                  "name": "DENMARK vs MIGUEL DAVAO",
+                  "streams": [
+                    {
+                      "id": "st-42b921060e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-42b921060e",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11752/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "DENMARK",
+            "team_b": "MIGUEL DAVAO",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797853230454_Screenshot%202026-12-19%20165935.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797853230290_Screenshot%202026-12-19%20165935.png",
+            "time": "18:40:00",
+            "date": "21/12",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1797853200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-42b921060e_341db5b8_20261221.png?v=341db5b8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-4b65b4af78",
           "name": "Ko Pin-Yi vs Dai Yong | 19:00 21/12 | BÚN CHÓ",
           "type": "single",
