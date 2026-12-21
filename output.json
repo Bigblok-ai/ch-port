@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-322a313355_052638be_20261221.png?v=052638be",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-2a1dcacfc4",
+          "name": "Tất Duy Kiên (TP HCM) vs Lê Văn Ngọ (HÀ NỘI) | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2a1dcacfc4",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-2a1dcacfc4",
+                  "name": "Tất Duy Kiên (TP HCM) vs Lê Văn Ngọ (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-2a1dcacfc4",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2a1dcacfc4",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11732/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "POOL 10 BI | VÔ ĐỊCH CÁC CLB QUỐC GIA",
+            "team_a": "Tất Duy Kiên (TP HCM)",
+            "team_b": "Lê Văn Ngọ (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797824291484_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797824291420_Vi%E1%BB%87t%20Nam.png",
+            "time": "10:30:00",
+            "date": "21/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1797823800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2a1dcacfc4_c0339264_20261221.png?v=c0339264",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-565d868efd",
+          "name": "Đinh Ngọc Duy (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN) | 10:40 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-565d868efd",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-565d868efd",
+                  "name": "Đinh Ngọc Duy (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN)",
+                  "streams": [
+                    {
+                      "id": "st-565d868efd",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-565d868efd",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11733/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "POOL 10 BI | VÔ ĐỊCH CÁC CLB QUỐC GIA",
+            "team_a": "Đinh Ngọc Duy (HÀ NỘI)",
+            "team_b": "Bùi Huy Hà (THÁI NGUYÊN)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797824409504_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797824409141_Vi%E1%BB%87t%20Nam.png",
+            "time": "10:40:00",
+            "date": "21/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797824400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-565d868efd_4a948cca_20261221.png?v=4a948cca",
             "width": 1600,
             "height": 1200
           }
