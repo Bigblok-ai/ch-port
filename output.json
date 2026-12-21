@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -91,16 +91,16 @@
         },
         {
           "id": "chtv-c876e4ff1a",
-          "name": "Ngô Xuân Ngọc (HÀ NỘI) vs Vũ Quang Huy (HÀ NỘI) | 12:00 21/12 | Đại Kê",
+          "name": "Hoàng Văn Báo (HÀ NỘI) vs Phùng Quốc Huy (TP HCM) | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -110,7 +110,7 @@
               "contents": [
                 {
                   "id": "ct-c876e4ff1a",
-                  "name": "Ngô Xuân Ngọc (HÀ NỘI) vs Vũ Quang Huy (HÀ NỘI)",
+                  "name": "Hoàng Văn Báo (HÀ NỘI) vs Phùng Quốc Huy (TP HCM)",
                   "streams": [
                     {
                       "id": "st-c876e4ff1a",
@@ -142,14 +142,14 @@
           ],
           "org_metadata": {
             "league": "POOL 10 BI | VÔ ĐỊCH CÁC CLB QUỐC GIA",
-            "team_a": "Ngô Xuân Ngọc (HÀ NỘI)",
-            "team_b": "Vũ Quang Huy (HÀ NỘI)",
+            "team_a": "Hoàng Văn Báo (HÀ NỘI)",
+            "team_b": "Phùng Quốc Huy (TP HCM)",
             "logo_a": "https://cdn-choangtv.com/img/logo/1797830409860_Vi%E1%BB%87t%20Nam.png",
             "logo_b": "https://cdn-choangtv.com/img/logo/1797830409526_Vi%E1%BB%87t%20Nam.png",
             "time": "12:00:00",
             "date": "21/12",
             "blv": "Đại Kê",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797829200,
             "cate_type": "billiards"
           },
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c876e4ff1a_e3bfbb32_20261221.png?v=e3bfbb32",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-bd177ef0cc",
+          "name": "Nguyễn Hoàng Phong (ĐÀ NẴNG) vs Nguyễn Đăng Tuyên (HÀ NỘI) | 12:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bd177ef0cc",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-bd177ef0cc",
+                  "name": "Nguyễn Hoàng Phong (ĐÀ NẴNG) vs Nguyễn Đăng Tuyên (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-bd177ef0cc",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bd177ef0cc",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11735/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "POOL 10 BI | VÔ ĐỊCH CÁC CLB QUỐC GIA",
+            "team_a": "Nguyễn Hoàng Phong (ĐÀ NẴNG)",
+            "team_b": "Nguyễn Đăng Tuyên (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797830585108_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797830585019_Vi%E1%BB%87t%20Nam.png",
+            "time": "12:00:00",
+            "date": "21/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797829200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bd177ef0cc_83911704_20261221.png?v=83911704",
             "width": 1600,
             "height": 1200
           }
