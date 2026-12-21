@@ -234,6 +234,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-0113213a4e",
+          "name": "Chelsea vs Aston Villa | 03:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0113213a4e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0113213a4e",
+                  "name": "Chelsea vs Aston Villa",
+                  "streams": [
+                    {
+                      "id": "st-0113213a4e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0113213a4e",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11749/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Chelsea",
+            "team_b": "Aston Villa",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797848799029_Screenshot%202026-12-02%20162950.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797848807437_Screenshot%202026-12-02%20163446.png",
+            "time": "03:00:00",
+            "date": "22/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797883200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0113213a4e_5be82990_20261221.png?v=5be82990",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
