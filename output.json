@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-4b65b4af78",
+          "name": "Ko Pin-Yi vs Dai Yong | 19:00 21/12 | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4b65b4af78",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4b65b4af78",
+                  "name": "Ko Pin-Yi vs Dai Yong",
+                  "streams": [
+                    {
+                      "id": "st-4b65b4af78",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4b65b4af78",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11751/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "2026 CBSA 9球巡迴賽（牡丹江站）．Pool 9-Ball Tour．Mudanjiang",
+            "team_a": "Ko Pin-Yi",
+            "team_b": "Dai Yong",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797849940756_Screenshot%202026-12-21%20174518.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797849956540_Screenshot%202026-12-21%20174550.png",
+            "time": "19:00:00",
+            "date": "21/12",
+            "blv": "BÚN CHÓ",
+            "is_live": false,
+            "time_sort": 1797854400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4b65b4af78_bddf416f_20261221.png?v=bddf416f",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
