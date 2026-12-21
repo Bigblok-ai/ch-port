@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-a78c0d7bb4",
+          "name": "ĐINH THỊ THANH NGA (HÀ NỘI) vs TÔN NGUYỄN HUẾ TRÂN (HÀ NỘI) | 13:50 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a78c0d7bb4",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a78c0d7bb4",
+                  "name": "ĐINH THỊ THANH NGA (HÀ NỘI) vs TÔN NGUYỄN HUẾ TRÂN (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-a78c0d7bb4",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a78c0d7bb4",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11738/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CHUNG KẾT",
+            "team_a": "ĐINH THỊ THANH NGA (HÀ NỘI)",
+            "team_b": "TÔN NGUYỄN HUẾ TRÂN (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797835822284_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797835821820_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:50:00",
+            "date": "21/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797835800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a78c0d7bb4_4f08268b_20261221.png?v=4f08268b",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
