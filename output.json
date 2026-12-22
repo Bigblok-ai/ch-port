@@ -307,6 +307,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-475af23c2e",
+          "name": "Bùi Trường An vs Nguyễn Minh Sơn | 15:55 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-475af23c2e",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-475af23c2e",
+                  "name": "Bùi Trường An vs Nguyễn Minh Sơn",
+                  "streams": [
+                    {
+                      "id": "st-475af23c2e",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-475af23c2e",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11790/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "Bùi Trường An",
+            "team_b": "Nguyễn Minh Sơn",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797929753475_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797929755445_Screenshot%202026-11-19%20180418.png",
+            "time": "15:55:00",
+            "date": "22/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797929700,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-475af23c2e_bc0ea917_20261222.png?v=bc0ea917",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
