@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -304,6 +304,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-216133e4cf_caf048e1_20261222.png?v=caf048e1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-58f80aa65b",
+          "name": "Edwin Gamas vs boggie | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-58f80aa65b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-58f80aa65b",
+                  "name": "Edwin Gamas vs boggie",
+                  "streams": [
+                    {
+                      "id": "st-58f80aa65b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-58f80aa65b",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11810/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "Edwin Gamas",
+            "team_b": "boggie",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797951703760_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797951706010_Screenshot%202026-11-24%20165734.png",
+            "time": "22:01:00",
+            "date": "22/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1797951660,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-58f80aa65b_05466d22_20261222.png?v=05466d22",
             "width": 1600,
             "height": 1200
           }
