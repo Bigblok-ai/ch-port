@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,8 +90,8 @@
           }
         },
         {
-          "id": "chtv-91666ec84d",
-          "name": "Lương Duy Dương (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN) | SÊ KÔÔ",
+          "id": "chtv-0fd9adeb5a",
+          "name": "Hà Anh Duy (BẮC NINH) vs Phạm Văn Định (TP HCM) | Lee Min Hoo",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -105,23 +105,23 @@
           ],
           "sources": [
             {
-              "id": "src-91666ec84d",
+              "id": "src-0fd9adeb5a",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-91666ec84d",
-                  "name": "Lương Duy Dương (HÀ NỘI) vs Bùi Huy Hà (THÁI NGUYÊN)",
+                  "id": "ct-0fd9adeb5a",
+                  "name": "Hà Anh Duy (BẮC NINH) vs Phạm Văn Định (TP HCM)",
                   "streams": [
                     {
-                      "id": "st-91666ec84d",
+                      "id": "st-0fd9adeb5a",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-91666ec84d",
-                          "name": "SÊ KÔÔ",
+                          "id": "lnk-0fd9adeb5a",
+                          "name": "Lee Min Hoo",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11766/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11771/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -142,22 +142,95 @@
           ],
           "org_metadata": {
             "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Lương Duy Dương (HÀ NỘI)",
-            "team_b": "Bùi Huy Hà (THÁI NGUYÊN)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797842915021_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797842917526_Screenshot%202026-11-19%20180418.png",
-            "time": "08:30:00",
+            "team_a": "Hà Anh Duy (BẮC NINH)",
+            "team_b": "Phạm Văn Định (TP HCM)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797908239982_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797908239808_Vi%E1%BB%87t%20Nam.png",
+            "time": "10:00:00",
             "date": "22/12",
-            "blv": "SÊ KÔÔ",
+            "blv": "Lee Min Hoo",
             "is_live": true,
-            "time_sort": 1797903000,
+            "time_sort": 1797908400,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-91666ec84d_9a6d9496_20261222.png?v=9a6d9496",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0fd9adeb5a_fe62be8e_20261222.png?v=fe62be8e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c349cdae0c",
+          "name": "Cao Văn Hào (TP HCM) vs Nguyễn Anh Tuấn (ĐÀ NẴNG) | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c349cdae0c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c349cdae0c",
+                  "name": "Cao Văn Hào (TP HCM) vs Nguyễn Anh Tuấn (ĐÀ NẴNG)",
+                  "streams": [
+                    {
+                      "id": "st-c349cdae0c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c349cdae0c",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11772/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "Cao Văn Hào (TP HCM)",
+            "team_b": "Nguyễn Anh Tuấn (ĐÀ NẴNG)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797908873477_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797908873618_Vi%E1%BB%87t%20Nam.png",
+            "time": "10:00:00",
+            "date": "22/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": true,
+            "time_sort": 1797908400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c349cdae0c_e027d28b_20261222.png?v=e027d28b",
             "width": 1600,
             "height": 1200
           }
@@ -231,152 +304,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-15043c7bc8_59fc1d9d_20261222.png?v=59fc1d9d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-c349cdae0c",
-          "name": "Cao Văn Hào (TP HCM) vs Nguyễn Anh Tuấn (ĐÀ NẴNG) | 10:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c349cdae0c",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c349cdae0c",
-                  "name": "Cao Văn Hào (TP HCM) vs Nguyễn Anh Tuấn (ĐÀ NẴNG)",
-                  "streams": [
-                    {
-                      "id": "st-c349cdae0c",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c349cdae0c",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11772/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Cao Văn Hào (TP HCM)",
-            "team_b": "Nguyễn Anh Tuấn (ĐÀ NẴNG)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797908873477_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797908873618_Vi%E1%BB%87t%20Nam.png",
-            "time": "10:00:00",
-            "date": "22/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797908400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c349cdae0c_e027d28b_20261222.png?v=e027d28b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-0fd9adeb5a",
-          "name": "Hà Anh Duy (BẮC NINH) vs Phạm Văn Định (TP HCM) | 10:00 22/12 | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0fd9adeb5a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0fd9adeb5a",
-                  "name": "Hà Anh Duy (BẮC NINH) vs Phạm Văn Định (TP HCM)",
-                  "streams": [
-                    {
-                      "id": "st-0fd9adeb5a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0fd9adeb5a",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11771/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Hà Anh Duy (BẮC NINH)",
-            "team_b": "Phạm Văn Định (TP HCM)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797908239982_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797908239808_Vi%E1%BB%87t%20Nam.png",
-            "time": "10:00:00",
-            "date": "22/12",
-            "blv": "Lee Min Hoo",
-            "is_live": false,
-            "time_sort": 1797908400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0fd9adeb5a_fe62be8e_20261222.png?v=fe62be8e",
             "width": 1600,
             "height": 1200
           }
