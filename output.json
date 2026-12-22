@@ -380,6 +380,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-2fdff6b0b5",
+          "name": "Liu Cheng-Chieh 劉政杰 vs Ko Pin-Yi 柯秉逸 | 12:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2fdff6b0b5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-2fdff6b0b5",
+                  "name": "Liu Cheng-Chieh 劉政杰 vs Ko Pin-Yi 柯秉逸",
+                  "streams": [
+                    {
+                      "id": "st-2fdff6b0b5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2fdff6b0b5",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11775/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "china",
+            "team_a": "Liu Cheng-Chieh 劉政杰",
+            "team_b": "Ko Pin-Yi 柯秉逸",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797912179015_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797912178749_%C4%90%C3%A0i%20Loan.png",
+            "time": "12:00:00",
+            "date": "22/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797915600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2fdff6b0b5_2d068c11_20261222.png?v=2d068c11",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
