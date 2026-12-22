@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-9a43eff23d",
-          "name": "Linh TQ vs Hoàng PT | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9a43eff23d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-9a43eff23d",
-                  "name": "Linh TQ vs Hoàng PT",
-                  "streams": [
-                    {
-                      "id": "st-9a43eff23d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9a43eff23d",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11796/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Linh TQ",
-            "team_b": "Hoàng PT",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797935043583_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797935043367_Screenshot%202026-11-19%20180418.png",
-            "time": "17:23:00",
-            "date": "22/12",
-            "blv": "Kèn Kèn",
-            "is_live": true,
-            "time_sort": 1797934980,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9a43eff23d_47091673_20261222.png?v=47091673",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-441040b333",
           "name": "Cao Văn Hào (TP HCM) vs Lường Đức Thiện (HÀ NỘI) | Xinh Yeu",
@@ -304,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-149959c676_cf51d8af_20261222.png?v=cf51d8af",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0f835e0531",
+          "name": "Khuất Hoàng Minh (HÀ NỘI) vs Chu Việt Hoàng (BẮC NINH) | 19:30 22/12 | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0f835e0531",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0f835e0531",
+                  "name": "Khuất Hoàng Minh (HÀ NỘI) vs Chu Việt Hoàng (BẮC NINH)",
+                  "streams": [
+                    {
+                      "id": "st-0f835e0531",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0f835e0531",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11802/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "Khuất Hoàng Minh (HÀ NỘI)",
+            "team_b": "Chu Việt Hoàng (BẮC NINH)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797941705518_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797941707777_Screenshot%202026-11-19%20180418.png",
+            "time": "19:30:00",
+            "date": "22/12",
+            "blv": "Thập Cẩm",
+            "is_live": false,
+            "time_sort": 1797942600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f835e0531_c67311b8_20261222.png?v=c67311b8",
             "width": 1600,
             "height": 1200
           }
