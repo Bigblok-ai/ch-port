@@ -307,6 +307,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-9c30fd33e6",
+          "name": "Zhang Muyan 張沐妍 vs Wang Xiaotong 王曉彤 | 12:00 22/12 | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9c30fd33e6",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-9c30fd33e6",
+                  "name": "Zhang Muyan 張沐妍 vs Wang Xiaotong 王曉彤",
+                  "streams": [
+                    {
+                      "id": "st-9c30fd33e6",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9c30fd33e6",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11774/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "chung kết",
+            "team_a": "Zhang Muyan 張沐妍",
+            "team_b": "Wang Xiaotong 王曉彤",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797911907672_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797911907577_Trung%20Qu%E1%BB%91c.png",
+            "time": "12:00:00",
+            "date": "22/12",
+            "blv": "Lee Min Hoo",
+            "is_live": false,
+            "time_sort": 1797915600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9c30fd33e6_e277e17d_20261222.png?v=e277e17d",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
