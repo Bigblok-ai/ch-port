@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (6 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-8a5db99eb5",
-          "name": "ko pin chung vs Dai Yong | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8a5db99eb5",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-8a5db99eb5",
-                  "name": "ko pin chung vs Dai Yong",
-                  "streams": [
-                    {
-                      "id": "st-8a5db99eb5",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8a5db99eb5",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11783/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "chinaa",
-            "team_a": "ko pin chung",
-            "team_b": "Dai Yong",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797922011566_%C4%90%C3%A0i%20Loan.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797922011286_Trung%20Qu%E1%BB%91c.png",
-            "time": "15:00:00",
-            "date": "22/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1797926400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8a5db99eb5_00f7f97a_20261222.png?v=00f7f97a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-d934c18c93",
           "name": "Nguyễn Bảo Châu vs Trương Duy Tùng | Bỉm Sữa",
@@ -309,79 +236,6 @@
           }
         },
         {
-          "id": "chtv-20730b2173",
-          "name": "Chu Tiến Mạnh (HÀ NỘI) vs Khuất Hoàng Minh (HÀ NỘI) | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-20730b2173",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-20730b2173",
-                  "name": "Chu Tiến Mạnh (HÀ NỘI) vs Khuất Hoàng Minh (HÀ NỘI)",
-                  "streams": [
-                    {
-                      "id": "st-20730b2173",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-20730b2173",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11795/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Chu Tiến Mạnh (HÀ NỘI)",
-            "team_b": "Khuất Hoàng Minh (HÀ NỘI)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797934527619_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797934527959_Screenshot%202026-11-19%20180418.png",
-            "time": "17:15:00",
-            "date": "22/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1797934500,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-20730b2173_532c5418_20261222.png?v=532c5418",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-9a43eff23d",
           "name": "Linh TQ vs Hoàng PT | Kèn Kèn",
           "type": "single",
@@ -456,16 +310,16 @@
         },
         {
           "id": "chtv-9afd02bb06",
-          "name": "Nguyễn Hữu Bình (HÀ NỘI) vs Bùi Trường An (BẮC NINH) | 17:43 22/12 | Đại Kê",
+          "name": "Nguyễn Hữu Bình (HÀ NỘI) vs Bùi Trường An (BẮC NINH) | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -514,7 +368,7 @@
             "time": "17:43:00",
             "date": "22/12",
             "blv": "Đại Kê",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797936180,
             "cate_type": "billiards"
           },
