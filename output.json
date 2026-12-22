@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -377,6 +377,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-77e74eb8ae_71d61a28_20261222.png?v=71d61a28",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c18d0c6a25",
+          "name": "việt anh vs hoàng PT | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c18d0c6a25",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c18d0c6a25",
+                  "name": "việt anh vs hoàng PT",
+                  "streams": [
+                    {
+                      "id": "st-c18d0c6a25",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c18d0c6a25",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11792/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "việt anh",
+            "team_b": "hoàng PT",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797930626352_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797930628246_Screenshot%202026-11-19%20180418.png",
+            "time": "16:10:00",
+            "date": "22/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797930600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c18d0c6a25_5a57d06e_20261222.png?v=5a57d06e",
             "width": 1600,
             "height": 1200
           }
