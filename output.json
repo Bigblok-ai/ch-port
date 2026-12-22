@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -236,38 +236,38 @@
           }
         },
         {
-          "id": "chtv-9c30fd33e6",
-          "name": "Zhang Muyan 張沐妍 vs Wang Xiaotong 王曉彤 | 12:00 22/12 | Lee Min Hoo",
+          "id": "chtv-3198af5faa",
+          "name": "Nguyễn Ngọc Hùng (NGHỆ AN) vs Nguyễn Trường Quốc (TP HCM) | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-9c30fd33e6",
+              "id": "src-3198af5faa",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-9c30fd33e6",
-                  "name": "Zhang Muyan 張沐妍 vs Wang Xiaotong 王曉彤",
+                  "id": "ct-3198af5faa",
+                  "name": "Nguyễn Ngọc Hùng (NGHỆ AN) vs Nguyễn Trường Quốc (TP HCM)",
                   "streams": [
                     {
-                      "id": "st-9c30fd33e6",
+                      "id": "st-3198af5faa",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-9c30fd33e6",
-                          "name": "Lee Min Hoo",
+                          "id": "lnk-3198af5faa",
+                          "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11774/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11778/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -287,23 +287,169 @@
             }
           ],
           "org_metadata": {
-            "league": "chung kết",
-            "team_a": "Zhang Muyan 張沐妍",
-            "team_b": "Wang Xiaotong 王曉彤",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797911907672_Trung%20Qu%E1%BB%91c.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797911907577_Trung%20Qu%E1%BB%91c.png",
-            "time": "12:00:00",
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "Nguyễn Ngọc Hùng (NGHỆ AN)",
+            "team_b": "Nguyễn Trường Quốc (TP HCM)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797913445563_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797913445866_Vi%E1%BB%87t%20Nam.png",
+            "time": "11:00:00",
             "date": "22/12",
-            "blv": "Lee Min Hoo",
-            "is_live": false,
-            "time_sort": 1797915600,
+            "blv": "Bỉm Sữa",
+            "is_live": true,
+            "time_sort": 1797912000,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9c30fd33e6_e277e17d_20261222.png?v=e277e17d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3198af5faa_87367f3f_20261222.png?v=87367f3f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-7d0ab6a0c3",
+          "name": "ĐẠT PHI vs HOÀNG JK | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7d0ab6a0c3",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-7d0ab6a0c3",
+                  "name": "ĐẠT PHI vs HOÀNG JK",
+                  "streams": [
+                    {
+                      "id": "st-7d0ab6a0c3",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7d0ab6a0c3",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11776/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "ĐẠT PHI",
+            "team_b": "HOÀNG JK",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797913273351_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797913273454_Vi%E1%BB%87t%20Nam.png",
+            "time": "11:00:00",
+            "date": "22/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1797912000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7d0ab6a0c3_707e6aa5_20261222.png?v=707e6aa5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3de5882d23",
+          "name": "Lường Đức Thiện (HÀ NỘI) vs Đinh Chấn Kiệt (HÀ NỘI) | 11:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3de5882d23",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3de5882d23",
+                  "name": "Lường Đức Thiện (HÀ NỘI) vs Đinh Chấn Kiệt (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-3de5882d23",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3de5882d23",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11777/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "Lường Đức Thiện (HÀ NỘI)",
+            "team_b": "Đinh Chấn Kiệt (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797913364966_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797913365349_Vi%E1%BB%87t%20Nam.png",
+            "time": "11:00:00",
+            "date": "22/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797912000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3de5882d23_cda98e27_20261222.png?v=cda98e27",
             "width": 1600,
             "height": 1200
           }
@@ -377,6 +523,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2fdff6b0b5_2d068c11_20261222.png?v=2d068c11",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-9c30fd33e6",
+          "name": "Zhang Muyan 張沐妍 vs Wang Xiaotong 王曉彤 | 12:00 22/12 | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9c30fd33e6",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-9c30fd33e6",
+                  "name": "Zhang Muyan 張沐妍 vs Wang Xiaotong 王曉彤",
+                  "streams": [
+                    {
+                      "id": "st-9c30fd33e6",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9c30fd33e6",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11774/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "chung kết",
+            "team_a": "Zhang Muyan 張沐妍",
+            "team_b": "Wang Xiaotong 王曉彤",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797911907672_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797911907577_Trung%20Qu%E1%BB%91c.png",
+            "time": "12:00:00",
+            "date": "22/12",
+            "blv": "Lee Min Hoo",
+            "is_live": false,
+            "time_sort": 1797915600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9c30fd33e6_e277e17d_20261222.png?v=e277e17d",
             "width": 1600,
             "height": 1200
           }
