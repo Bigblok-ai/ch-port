@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-1b1bed6da4",
-          "name": "Bùi Trường An (BẮC NINH) vs Trịnh Văn Bình (HÀ NỘI) | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1b1bed6da4",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-1b1bed6da4",
-                  "name": "Bùi Trường An (BẮC NINH) vs Trịnh Văn Bình (HÀ NỘI)",
-                  "streams": [
-                    {
-                      "id": "st-1b1bed6da4",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1b1bed6da4",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11759/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Bùi Trường An (BẮC NINH)",
-            "team_b": "Trịnh Văn Bình (HÀ NỘI)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797902970620_AN%20NHI%E1%BB%86T.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797902978917_B%C3%8CNH%20CHU%E1%BA%A8N.jpg",
-            "time": "08:30:00",
-            "date": "22/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1797903000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1b1bed6da4_278bd611_20261222.png?v=278bd611",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-1d50cca23b",
           "name": "Lê Văn Ngọ (HÀ NỘI) vs Nguyễn Văn Sinh (HÀ NỘI) | VÁNG",
           "type": "single",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1d50cca23b_8d910b79_20261222.png?v=8d910b79",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-1b1bed6da4",
+          "name": "Bùi Trường An (BẮC NINH) vs Trịnh Văn Bình (HÀ NỘI) | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1b1bed6da4",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-1b1bed6da4",
+                  "name": "Bùi Trường An (BẮC NINH) vs Trịnh Văn Bình (HÀ NỘI)",
+                  "streams": [
+                    {
+                      "id": "st-1b1bed6da4",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1b1bed6da4",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11759/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "Bùi Trường An (BẮC NINH)",
+            "team_b": "Trịnh Văn Bình (HÀ NỘI)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797902970620_AN%20NHI%E1%BB%86T.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797902978917_B%C3%8CNH%20CHU%E1%BA%A8N.jpg",
+            "time": "08:30:00",
+            "date": "22/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1797903000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1b1bed6da4_278bd611_20261222.png?v=278bd611",
             "width": 1600,
             "height": 1200
           }
