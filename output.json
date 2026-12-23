@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-3b28c52779",
-          "name": "Nguyễn Hoàng Phong vs Thiện Bắc Kạn | Xinh Yeu",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3b28c52779",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-3b28c52779",
-                  "name": "Nguyễn Hoàng Phong vs Thiện Bắc Kạn",
-                  "streams": [
-                    {
-                      "id": "st-3b28c52779",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3b28c52779",
-                          "name": "Xinh Yeu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11813/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Nguyễn Hoàng Phong",
-            "team_b": "Thiện Bắc Kạn",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797980059318_nguyen-hoang-phong.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797980060409_thien-bac-kan.jpg",
-            "time": "09:00:00",
-            "date": "23/12",
-            "blv": "Xinh Yeu",
-            "is_live": true,
-            "time_sort": 1797991200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3b28c52779_fe68cdd0_20261223.png?v=fe68cdd0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-9b61397a1f",
           "name": "Luis vs Joe | GIÀNG A PHỌ",
           "type": "single",
@@ -310,16 +237,16 @@
         },
         {
           "id": "chtv-45e289585d",
-          "name": "Hoàng Phú Thọ vs An Nhiệt | 11:00 23/12 | Lee Min Hoo",
+          "name": "Hoàng Phú Thọ vs An Nhiệt | Lee Min Hoo",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -368,7 +295,7 @@
             "time": "11:00:00",
             "date": "23/12",
             "blv": "Lee Min Hoo",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797998400,
             "cate_type": "billiards"
           },
