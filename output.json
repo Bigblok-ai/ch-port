@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9b61397a1f_0d5145fe_20261223.png?v=0d5145fe",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-775610edd7",
+          "name": "Tracy Sauler vs Derek Hoelzle | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-775610edd7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-775610edd7",
+                  "name": "Tracy Sauler vs Derek Hoelzle",
+                  "streams": [
+                    {
+                      "id": "st-775610edd7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-775610edd7",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11818/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "Tracy Sauler",
+            "team_b": "Derek Hoelzle",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797993630470_Screenshot%202026-12-19%20165935.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797993630669_Screenshot%202026-12-19%20165935.png",
+            "time": "09:40:00",
+            "date": "23/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1797993600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-775610edd7_f14134c8_20261223.png?v=f14134c8",
             "width": 1600,
             "height": 1200
           }
