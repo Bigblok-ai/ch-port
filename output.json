@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-89d39bd9d1",
-          "name": "Thiện Bắc Kạn vs An Nhiệt | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-89d39bd9d1",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-89d39bd9d1",
-                  "name": "Thiện Bắc Kạn vs An Nhiệt",
-                  "streams": [
-                    {
-                      "id": "st-89d39bd9d1",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-89d39bd9d1",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11824/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
-            "team_a": "Thiện Bắc Kạn",
-            "team_b": "An Nhiệt",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797980060409_thien-bac-kan.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797980076908_an-nhiet.jpg",
-            "time": "14:00:00",
-            "date": "23/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1798009200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-89d39bd9d1_3f1eff1b_20261223.png?v=3f1eff1b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-222ad8b042",
           "name": "C vs COL | Đại Kê",
