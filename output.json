@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dd6c92b5bb_364f12c2_20261223.png?v=364f12c2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-a1a6b99364",
+          "name": "LEEGY vs ALVIN | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a1a6b99364",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a1a6b99364",
+                  "name": "LEEGY vs ALVIN",
+                  "streams": [
+                    {
+                      "id": "st-a1a6b99364",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a1a6b99364",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11816/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "LEEGY",
+            "team_b": "ALVIN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797989735456_Screenshot%202026-12-19%20165935.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797989735128_Screenshot%202026-12-19%20165935.png",
+            "time": "08:40:00",
+            "date": "23/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1797990000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a1a6b99364_fb846804_20261223.png?v=fb846804",
             "width": 1600,
             "height": 1200
           }
