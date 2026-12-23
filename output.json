@@ -11,14 +11,87 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
+          "id": "chtv-dd6c92b5bb",
+          "name": "PLAYER ONE vs PLAYER TWO | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-dd6c92b5bb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-dd6c92b5bb",
+                  "name": "PLAYER ONE vs PLAYER TWO",
+                  "streams": [
+                    {
+                      "id": "st-dd6c92b5bb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-dd6c92b5bb",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11815/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "PLAYER ONE",
+            "team_b": "PLAYER TWO",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797989653741_Screenshot%202026-12-19%20165935.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797989653673_Screenshot%202026-12-19%20165935.png",
+            "time": "08:00:00",
+            "date": "23/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1797987600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dd6c92b5bb_364f12c2_20261223.png?v=364f12c2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-3b28c52779",
-          "name": "Nguyễn Hoàng Phong vs Thiện Bắc Kạn | 09:00 23/12",
+          "name": "Nguyễn Hoàng Phong vs Thiện Bắc Kạn | 09:00 23/12 | Xinh Yeu",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -45,7 +118,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-3b28c52779",
-                          "name": "Stream",
+                          "name": "Xinh Yeu",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11813/index.m3u8",
@@ -75,7 +148,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797980060409_thien-bac-kan.jpg",
             "time": "09:00:00",
             "date": "23/12",
-            "blv": "",
+            "blv": "Xinh Yeu",
             "is_live": false,
             "time_sort": 1797991200,
             "cate_type": "billiards"
@@ -91,7 +164,7 @@
         },
         {
           "id": "chtv-45e289585d",
-          "name": "Hoàng Phú Thọ vs An Nhiệt | 11:00 23/12",
+          "name": "Hoàng Phú Thọ vs An Nhiệt | 11:00 23/12 | Lee Min Hoo",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -118,7 +191,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-45e289585d",
-                          "name": "Stream",
+                          "name": "Lee Min Hoo",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11814/index.m3u8",
@@ -148,7 +221,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797980076908_an-nhiet.jpg",
             "time": "11:00:00",
             "date": "23/12",
-            "blv": "",
+            "blv": "Lee Min Hoo",
             "is_live": false,
             "time_sort": 1797998400,
             "cate_type": "billiards"
