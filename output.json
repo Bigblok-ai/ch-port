@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-ae0e71971d",
-          "name": "Chí Vỹ SGN vs Duy Phú C+ | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ae0e71971d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ae0e71971d",
-                  "name": "Chí Vỹ SGN vs Duy Phú C+",
-                  "streams": [
-                    {
-                      "id": "st-ae0e71971d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ae0e71971d",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11830/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "Chí Vỹ SGN",
-            "team_b": "Duy Phú C+",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798018293736_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798018294118_Screenshot%202026-11-19%20180418.png",
-            "time": "16:31:00",
-            "date": "23/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1798018260,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ae0e71971d_ef07a1ff_20261223.png?v=ef07a1ff",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-38ccfa39f4",
           "name": "Shayne Acebar vs Kenken Boss P. | Tào A Man",
           "type": "single",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-38ccfa39f4_ffeab6aa_20261223.png?v=ffeab6aa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-5f19323bac",
+          "name": "Reyes vs Ariel | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5f19323bac",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5f19323bac",
+                  "name": "Reyes vs Ariel",
+                  "streams": [
+                    {
+                      "id": "st-5f19323bac",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5f19323bac",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11836/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "Reyes",
+            "team_b": "Ariel",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798027124583_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798027127292_Screenshot%202026-11-24%20165734.png",
+            "time": "18:58:00",
+            "date": "23/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": true,
+            "time_sort": 1798027080,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5f19323bac_9c3fb268_20261223.png?v=9c3fb268",
             "width": 1600,
             "height": 1200
           }
