@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -231,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e6df5f6c9f_e0cd8298_20261224.png?v=e0cd8298",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-2ad0cc6cb8",
+          "name": "hà thành vs ngọc xăm | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2ad0cc6cb8",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-2ad0cc6cb8",
+                  "name": "hà thành vs ngọc xăm",
+                  "streams": [
+                    {
+                      "id": "st-2ad0cc6cb8",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2ad0cc6cb8",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11866/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "danh hài đất việt",
+            "team_a": "hà thành",
+            "team_b": "ngọc xăm",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798114316864_Screenshot%202026-12-24%20191148.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798114329644_Screenshot%202026-12-24%20191201.png",
+            "time": "19:12:00",
+            "date": "24/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1798114320,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2ad0cc6cb8_886ff142_20261224.png?v=886ff142",
             "width": 1600,
             "height": 1200
           }
