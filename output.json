@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-ebab3bb8b5",
-          "name": "kenny vs spanky | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ebab3bb8b5",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ebab3bb8b5",
-                  "name": "kenny vs spanky",
-                  "streams": [
-                    {
-                      "id": "st-ebab3bb8b5",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ebab3bb8b5",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11849/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "mẽo",
-            "team_a": "kenny",
-            "team_b": "spanky",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798091389868_Screenshot%202026-12-19%20165935.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798091389916_Screenshot%202026-12-19%20165935.png",
-            "time": "12:30:00",
-            "date": "24/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1798090200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ebab3bb8b5_4b447616_20261224.png?v=4b447616",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-52663c2320",
           "name": "MICHAEL. WANG vs K | Lee Min Hoo",
