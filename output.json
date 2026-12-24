@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8f22dbe041_df4537bb_20261224.png?v=df4537bb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0d2035bf6a",
+          "name": "MORENO & CO vs HIT MEN | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0d2035bf6a",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0d2035bf6a",
+                  "name": "MORENO & CO vs HIT MEN",
+                  "streams": [
+                    {
+                      "id": "st-0d2035bf6a",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0d2035bf6a",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11848/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "giải mẽo",
+            "team_a": "MORENO & CO",
+            "team_b": "HIT MEN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798085917334_Screenshot%202026-12-19%20165935.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798085917357_Screenshot%202026-12-19%20165935.png",
+            "time": "11:00:00",
+            "date": "24/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1798084800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0d2035bf6a_00372691_20261224.png?v=00372691",
             "width": 1600,
             "height": 1200
           }
