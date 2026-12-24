@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-67a814357f",
-          "name": "dave crandall vs josh francis | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-67a814357f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-67a814357f",
-                  "name": "dave crandall vs josh francis",
-                  "streams": [
-                    {
-                      "id": "st-67a814357f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-67a814357f",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11845/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "dave crandall",
-            "team_b": "josh francis",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798071983178_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798071985182_Screenshot%202026-11-24%20165734.png",
-            "time": "07:26:00",
-            "date": "24/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1798071960,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-67a814357f_2bf77718_20261224.png?v=2bf77718",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-7f855c6058",
           "name": "thắng vs minh | SÊ KÔÔ",
