@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-0fee62840f",
-          "name": "keo vs bắc đông anh | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0fee62840f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-0fee62840f",
-                  "name": "keo vs bắc đông anh",
-                  "streams": [
-                    {
-                      "id": "st-0fee62840f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0fee62840f",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11853/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "keo",
-            "team_b": "bắc đông anh",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798096079820_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798096079528_Vi%E1%BB%87t%20Nam.png",
-            "time": "14:00:00",
-            "date": "24/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1798095600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0fee62840f_29a905ac_20261224.png?v=29a905ac",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-17bdd60167",
           "name": "cơ thủ bên trái vs cơ thủ bên phải | Đại Kê",
