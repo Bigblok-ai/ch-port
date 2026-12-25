@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-20460be83f",
-          "name": "long vs bìu | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-20460be83f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-20460be83f",
-                  "name": "long vs bìu",
-                  "streams": [
-                    {
-                      "id": "st-20460be83f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-20460be83f",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11881/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "long",
-            "team_b": "bìu",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798180354480_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798180354168_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:30:00",
-            "date": "25/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1798180200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-20460be83f_1b0150f5_20261225.png?v=1b0150f5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-b70a064788",
           "name": "Kiên con vs Văn quý | Xinh Yeu",
@@ -236,79 +163,6 @@
           }
         },
         {
-          "id": "chtv-6c51eba4e1",
-          "name": "quân con vs đối | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6c51eba4e1",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-6c51eba4e1",
-                  "name": "quân con vs đối",
-                  "streams": [
-                    {
-                      "id": "st-6c51eba4e1",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6c51eba4e1",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11885/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "quân con",
-            "team_b": "đối",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798180228807_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798180228409_Vi%E1%BB%87t%20Nam.png",
-            "time": "14:30:00",
-            "date": "25/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1798183800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6c51eba4e1_a2411bfd_20261225.png?v=a2411bfd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-b6ed3dca5a",
           "name": "minh luân vs hoàng | GIÀNG A PHỌ",
           "type": "single",
@@ -377,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b6ed3dca5a_438afb16_20261225.png?v=438afb16",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-375e9aa1ca",
+          "name": "long vs bìu | 15:00 25/12 | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-375e9aa1ca",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-375e9aa1ca",
+                  "name": "long vs bìu",
+                  "streams": [
+                    {
+                      "id": "st-375e9aa1ca",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-375e9aa1ca",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11887/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "long",
+            "team_b": "bìu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798185594911_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798185594665_Screenshot%202026-11-19%20180418.png",
+            "time": "15:00:00",
+            "date": "25/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": false,
+            "time_sort": 1798185600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-375e9aa1ca_c3572c6c_20261225.png?v=c3572c6c",
             "width": 1600,
             "height": 1200
           }
