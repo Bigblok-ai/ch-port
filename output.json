@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-cab8e65a94",
+          "name": "tuyên con vs đối | 22:13 25/12 | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cab8e65a94",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-cab8e65a94",
+                  "name": "tuyên con vs đối",
+                  "streams": [
+                    {
+                      "id": "st-cab8e65a94",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cab8e65a94",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11898/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "tuyên con",
+            "team_b": "đối",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798211627016_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798211627187_Screenshot%202026-11-19%20180418.png",
+            "time": "22:13:00",
+            "date": "25/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": false,
+            "time_sort": 1798211580,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-cab8e65a94_2274aebc_20261225.png?v=2274aebc",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
