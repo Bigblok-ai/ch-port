@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-fcde7992a7",
+          "name": "Huy c300 vs Boutique | 19:54 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fcde7992a7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-fcde7992a7",
+                  "name": "Huy c300 vs Boutique",
+                  "streams": [
+                    {
+                      "id": "st-fcde7992a7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fcde7992a7",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11893/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "Huy c300",
+            "team_b": "Boutique",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798189494718_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798189495093_Screenshot%202026-11-19%20180418.png",
+            "time": "19:54:00",
+            "date": "25/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798203240,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fcde7992a7_ea8166fa_20261225.png?v=ea8166fa",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
