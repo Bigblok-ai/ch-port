@@ -11,44 +11,44 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-045273c19d",
-          "name": "Nam Đài loan vs đối | Thập Cẩm",
+          "id": "chtv-1af6d751b7",
+          "name": "YUJISAMA vs PANPANPANPANPAN | 10:00 25/12 | Lee Min Hoo",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-045273c19d",
+              "id": "src-1af6d751b7",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-045273c19d",
-                  "name": "Nam Đài loan vs đối",
+                  "id": "ct-1af6d751b7",
+                  "name": "YUJISAMA vs PANPANPANPANPAN",
                   "streams": [
                     {
-                      "id": "st-045273c19d",
+                      "id": "st-1af6d751b7",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-045273c19d",
-                          "name": "Thập Cẩm",
+                          "id": "lnk-1af6d751b7",
+                          "name": "Lee Min Hoo",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11877/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11878/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,23 +68,23 @@
             }
           ],
           "org_metadata": {
-            "league": "top top",
-            "team_a": "Nam Đài loan",
-            "team_b": "đối",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798125003953_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798125004419_Screenshot%202026-11-19%20180418.png",
-            "time": "23:58:00",
-            "date": "24/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1798131480,
+            "league": "china",
+            "team_a": "YUJISAMA",
+            "team_b": "PANPANPANPANPAN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798167837202_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798167836888_Trung%20Qu%E1%BB%91c.png",
+            "time": "10:00:00",
+            "date": "25/12",
+            "blv": "Lee Min Hoo",
+            "is_live": false,
+            "time_sort": 1798167600,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-045273c19d_4376a1d5_20261225.png?v=4376a1d5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1af6d751b7_5ff6ab7f_20261225.png?v=5ff6ab7f",
             "width": 1600,
             "height": 1200
           }
