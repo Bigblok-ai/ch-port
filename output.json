@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f8e346f4f_ea72c865_20261225.png?v=ea72c865",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-6bcded0c32",
+          "name": "hoàng vs Qài babi | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6bcded0c32",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-6bcded0c32",
+                  "name": "hoàng vs Qài babi",
+                  "streams": [
+                    {
+                      "id": "st-6bcded0c32",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6bcded0c32",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11892/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "hoàng",
+            "team_b": "Qài babi",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798199221637_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798199222905_Screenshot%202026-11-19%20180418.png",
+            "time": "18:46:00",
+            "date": "25/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1798199160,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6bcded0c32_6ca80a20_20261225.png?v=6ca80a20",
             "width": 1600,
             "height": 1200
           }
