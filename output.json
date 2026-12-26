@@ -307,6 +307,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-d8c679f576",
+          "name": "Quách Phong Hữu vs Phạm Thanh Phong | 19:45 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d8c679f576",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-d8c679f576",
+                  "name": "Quách Phong Hữu vs Phạm Thanh Phong",
+                  "streams": [
+                    {
+                      "id": "st-d8c679f576",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d8c679f576",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11904/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗚𝗠𝗔𝟭𝟳 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Quách Phong Hữu",
+            "team_b": "Phạm Thanh Phong",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798250531526_gma17-quach-phong-huu.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798250532496_gma17-pham-thanh-phong.jpg",
+            "time": "19:45:00",
+            "date": "26/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798289100,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d8c679f576_9c5c4f9f_20261226.png?v=9c5c4f9f",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
