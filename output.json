@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,6 +163,79 @@
           }
         },
         {
+          "id": "chtv-013b00c43c",
+          "name": "mạnh xoăn vs đối | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-013b00c43c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-013b00c43c",
+                  "name": "mạnh xoăn vs đối",
+                  "streams": [
+                    {
+                      "id": "st-013b00c43c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-013b00c43c",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11937/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "mạnh xoăn",
+            "team_b": "đối",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798298560123_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798298559761_Screenshot%202026-11-19%20180418.png",
+            "time": "22:22:00",
+            "date": "26/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1798298520,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-013b00c43c_0de54519_20261226.png?v=0de54519",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-5d66375c55",
           "name": "Ipswich Town vs Brentford | 22:00 26/12",
           "type": "single",
@@ -231,79 +304,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5d66375c55_7f156e70_20261226.png?v=7f156e70",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-04318a1ad7",
-          "name": "Tottenham vs Bournemouth | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-04318a1ad7",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-04318a1ad7",
-                  "name": "Tottenham vs Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-04318a1ad7",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-04318a1ad7",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11921/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Tottenham",
-            "team_b": "Bournemouth",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273573071_Screenshot%202026-12-03%20200347.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273590704_Screenshot%202026-12-26%20152616.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798297200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-04318a1ad7_27a53df2_20261226.png?v=27a53df2",
             "width": 1600,
             "height": 1200
           }
@@ -450,6 +450,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-445ecc73b7_c2ef65e3_20261226.png?v=c2ef65e3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-04318a1ad7",
+          "name": "Tottenham vs Bournemouth | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-04318a1ad7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-04318a1ad7",
+                  "name": "Tottenham vs Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-04318a1ad7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-04318a1ad7",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11921/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Tottenham",
+            "team_b": "Bournemouth",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273573071_Screenshot%202026-12-03%20200347.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273590704_Screenshot%202026-12-26%20152616.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798297200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-04318a1ad7_27a53df2_20261226.png?v=27a53df2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-5de73164d2",
+          "name": "ferrdis vs đối | 22:22 26/12 | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5de73164d2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5de73164d2",
+                  "name": "ferrdis vs đối",
+                  "streams": [
+                    {
+                      "id": "st-5de73164d2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5de73164d2",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11938/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "ferrdis",
+            "team_b": "đối",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798298619518_Screenshot%202026-11-27%20215836.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798298622792_Screenshot%202026-11-27%20215850.png",
+            "time": "22:22:00",
+            "date": "26/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": false,
+            "time_sort": 1798298520,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5de73164d2_d6c9cda9_20261226.png?v=d6c9cda9",
             "width": 1600,
             "height": 1200
           }
