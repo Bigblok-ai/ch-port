@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -236,8 +236,81 @@
           }
         },
         {
-          "id": "chtv-5d66375c55",
-          "name": "Ipswich Town vs Brentford | 22:00 26/12",
+          "id": "chtv-fa9e535b14",
+          "name": "EDGIE GERONIMO vs BS EMAT (7,9,10) | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fa9e535b14",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-fa9e535b14",
+                  "name": "EDGIE GERONIMO vs BS EMAT (7,9,10)",
+                  "streams": [
+                    {
+                      "id": "st-fa9e535b14",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fa9e535b14",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11935/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "EDGIE GERONIMO",
+            "team_b": "BS EMAT (7,9,10)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798297017965_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798297014966_Screenshot%202026-11-24%20165734.png",
+            "time": "21:56:00",
+            "date": "26/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1798296960,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fa9e535b14_3fb4119a_20261226.png?v=3fb4119a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-04318a1ad7",
+          "name": "Tottenham vs Bournemouth | 22:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -251,23 +324,23 @@
           ],
           "sources": [
             {
-              "id": "src-5d66375c55",
+              "id": "src-04318a1ad7",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-5d66375c55",
-                  "name": "Ipswich Town vs Brentford",
+                  "id": "ct-04318a1ad7",
+                  "name": "Tottenham vs Bournemouth",
                   "streams": [
                     {
-                      "id": "st-5d66375c55",
+                      "id": "st-04318a1ad7",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-5d66375c55",
+                          "id": "lnk-04318a1ad7",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11920/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11921/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -288,10 +361,10 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Ipswich Town",
-            "team_b": "Brentford",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273523781_Screenshot%202026-12-26%20152515.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273533471_Screenshot%202026-12-02%20163600.png",
+            "team_a": "Tottenham",
+            "team_b": "Bournemouth",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273573071_Screenshot%202026-12-03%20200347.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273590704_Screenshot%202026-12-26%20152616.png",
             "time": "22:00:00",
             "date": "26/12",
             "blv": "",
@@ -303,7 +376,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5d66375c55_7f156e70_20261226.png?v=7f156e70",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-04318a1ad7_27a53df2_20261226.png?v=27a53df2",
             "width": 1600,
             "height": 1200
           }
@@ -455,8 +528,8 @@
           }
         },
         {
-          "id": "chtv-04318a1ad7",
-          "name": "Tottenham vs Bournemouth | 22:00 26/12",
+          "id": "chtv-5d66375c55",
+          "name": "Ipswich Town vs Brentford | 22:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -470,23 +543,23 @@
           ],
           "sources": [
             {
-              "id": "src-04318a1ad7",
+              "id": "src-5d66375c55",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-04318a1ad7",
-                  "name": "Tottenham vs Bournemouth",
+                  "id": "ct-5d66375c55",
+                  "name": "Ipswich Town vs Brentford",
                   "streams": [
                     {
-                      "id": "st-04318a1ad7",
+                      "id": "st-5d66375c55",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-04318a1ad7",
+                          "id": "lnk-5d66375c55",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11921/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11920/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -507,10 +580,10 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Tottenham",
-            "team_b": "Bournemouth",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273573071_Screenshot%202026-12-03%20200347.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273590704_Screenshot%202026-12-26%20152616.png",
+            "team_a": "Ipswich Town",
+            "team_b": "Brentford",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273523781_Screenshot%202026-12-26%20152515.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273533471_Screenshot%202026-12-02%20163600.png",
             "time": "22:00:00",
             "date": "26/12",
             "blv": "",
@@ -522,7 +595,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-04318a1ad7_27a53df2_20261226.png?v=27a53df2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5d66375c55_7f156e70_20261226.png?v=7f156e70",
             "width": 1600,
             "height": 1200
           }
