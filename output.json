@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-7386e1864d",
-          "name": "JONNY.FOX vs JONNY.FOX vs ERIK.HERMAN | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7386e1864d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-7386e1864d",
-                  "name": "JONNY.FOX vs JONNY.FOX vs ERIK.HERMAN",
-                  "streams": [
-                    {
-                      "id": "st-7386e1864d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7386e1864d",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11913/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "giải mẽo",
-            "team_a": "JONNY.FOX",
-            "team_b": "JONNY.FOX vs ERIK.HERMAN",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798270737214_M%E1%BB%B9.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798270732624_M%E1%BB%B9.png",
-            "time": "14:38:00",
-            "date": "26/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1798270680,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7386e1864d_e35e4d88_20261226.png?v=e35e4d88",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-052511adfe",
           "name": "Hao hoa hồng vs Trường con | GIÀNG A PHỌ",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-052511adfe_048f7d8b_20261226.png?v=048f7d8b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-14e57f2875",
+          "name": "sếu vs dũng lợn mán | 16:59 26/12 | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-14e57f2875",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-14e57f2875",
+                  "name": "sếu vs dũng lợn mán",
+                  "streams": [
+                    {
+                      "id": "st-14e57f2875",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-14e57f2875",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11928/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "sếu",
+            "team_b": "dũng lợn mán",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798279181505_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798279180892_Screenshot%202026-11-19%20180418.png",
+            "time": "16:59:00",
+            "date": "26/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": false,
+            "time_sort": 1798279140,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-14e57f2875_88625b86_20261226.png?v=88625b86",
             "width": 1600,
             "height": 1200
           }
