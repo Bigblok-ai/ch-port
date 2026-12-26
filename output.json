@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-83bd275a7f",
-          "name": "ALBERT JANUARTA vs WINOTO | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-83bd275a7f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-83bd275a7f",
-                  "name": "ALBERT JANUARTA vs WINOTO",
-                  "streams": [
-                    {
-                      "id": "st-83bd275a7f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-83bd275a7f",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11934/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "ALBERT JANUARTA",
-            "team_b": "WINOTO",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798295343984_Indonesia.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798295343991_Indonesia.png",
-            "time": "21:30:00",
-            "date": "26/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1798295400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-83bd275a7f_d36231f6_20261226.png?v=d36231f6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-fa9e535b14",
           "name": "EDGIE GERONIMO vs BS EMAT (7,9,10) | Tào A Man",
@@ -236,152 +163,6 @@
           }
         },
         {
-          "id": "chtv-445ecc73b7",
-          "name": "Fulham vs Brighton | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-445ecc73b7",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-445ecc73b7",
-                  "name": "Fulham vs Brighton",
-                  "streams": [
-                    {
-                      "id": "st-445ecc73b7",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-445ecc73b7",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11918/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Fulham",
-            "team_b": "Brighton",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273399917_Screenshot%202026-12-06%20154412.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273461881_Screenshot%202026-12-26%20152406.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798297200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-445ecc73b7_c2ef65e3_20261226.png?v=c2ef65e3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-9ff4a2475c",
-          "name": "Everton vs Sunderland | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9ff4a2475c",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-9ff4a2475c",
-                  "name": "Everton vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-9ff4a2475c",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9ff4a2475c",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11917/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Everton",
-            "team_b": "Sunderland",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273328892_Screenshot%202026-12-02%20163510.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273337746_Screenshot%202026-12-02%20163209.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798297200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9ff4a2475c_1eb414a3_20261226.png?v=1eb414a3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-5d66375c55",
           "name": "Ipswich Town vs Brentford | 22:00 26/12",
           "type": "single",
@@ -523,6 +304,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-04318a1ad7_27a53df2_20261226.png?v=27a53df2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-9ff4a2475c",
+          "name": "Everton vs Sunderland | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9ff4a2475c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-9ff4a2475c",
+                  "name": "Everton vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-9ff4a2475c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9ff4a2475c",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11917/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Everton",
+            "team_b": "Sunderland",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273328892_Screenshot%202026-12-02%20163510.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273337746_Screenshot%202026-12-02%20163209.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798297200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9ff4a2475c_1eb414a3_20261226.png?v=1eb414a3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-445ecc73b7",
+          "name": "Fulham vs Brighton | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-445ecc73b7",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-445ecc73b7",
+                  "name": "Fulham vs Brighton",
+                  "streams": [
+                    {
+                      "id": "st-445ecc73b7",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-445ecc73b7",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11918/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Fulham",
+            "team_b": "Brighton",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273399917_Screenshot%202026-12-06%20154412.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273461881_Screenshot%202026-12-26%20152406.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798297200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-445ecc73b7_c2ef65e3_20261226.png?v=c2ef65e3",
             "width": 1600,
             "height": 1200
           }
