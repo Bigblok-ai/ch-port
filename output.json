@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -158,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-09eaed498c_380f3fba_20261226.png?v=380f3fba",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-863541884f",
+          "name": "TONG LU vs YANG RU | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-863541884f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-863541884f",
+                  "name": "TONG LU vs YANG RU",
+                  "streams": [
+                    {
+                      "id": "st-863541884f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-863541884f",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11930/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "china",
+            "team_a": "TONG LU",
+            "team_b": "YANG RU",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798284399000_Screenshot%202026-11-24%20165812.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798284399981_Screenshot%202026-11-24%20165812.png",
+            "time": "18:26:00",
+            "date": "26/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1798284360,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-863541884f_3e5677d2_20261226.png?v=3e5677d2",
             "width": 1600,
             "height": 1200
           }
@@ -674,79 +747,6 @@
           }
         },
         {
-          "id": "chtv-9ff4a2475c",
-          "name": "Everton vs Sunderland | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9ff4a2475c",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-9ff4a2475c",
-                  "name": "Everton vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-9ff4a2475c",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9ff4a2475c",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11917/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Everton",
-            "team_b": "Sunderland",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273328892_Screenshot%202026-12-02%20163510.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273337746_Screenshot%202026-12-02%20163209.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798297200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9ff4a2475c_1eb414a3_20261226.png?v=1eb414a3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-445ecc73b7",
           "name": "Fulham vs Brighton | 22:00 26/12",
           "type": "single",
@@ -815,6 +815,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-445ecc73b7_c2ef65e3_20261226.png?v=c2ef65e3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-9ff4a2475c",
+          "name": "Everton vs Sunderland | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9ff4a2475c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-9ff4a2475c",
+                  "name": "Everton vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-9ff4a2475c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9ff4a2475c",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11917/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Everton",
+            "team_b": "Sunderland",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273328892_Screenshot%202026-12-02%20163510.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273337746_Screenshot%202026-12-02%20163209.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798297200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9ff4a2475c_1eb414a3_20261226.png?v=1eb414a3",
             "width": 1600,
             "height": 1200
           }
@@ -961,6 +1034,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-04318a1ad7_27a53df2_20261226.png?v=27a53df2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-5a1772f555",
+          "name": "Hull City vs Liverpool | 00:30 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5a1772f555",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5a1772f555",
+                  "name": "Hull City vs Liverpool",
+                  "streams": [
+                    {
+                      "id": "st-5a1772f555",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5a1772f555",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11922/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Hull City",
+            "team_b": "Liverpool",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273673692_Screenshot%202026-12-26%20152733.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273685924_Screenshot%202026-12-02%20163133.png",
+            "time": "00:30:00",
+            "date": "27/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798306200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5a1772f555_344d6d50_20261226.png?v=344d6d50",
             "width": 1600,
             "height": 1200
           }
