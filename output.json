@@ -11,11 +11,84 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (7 LIVE)",
+      "name": "🎱 Billiards (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-4a61a4e131",
+          "name": "sếu vs dũng lợn mán | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4a61a4e131",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4a61a4e131",
+                  "name": "sếu vs dũng lợn mán",
+                  "streams": [
+                    {
+                      "id": "st-4a61a4e131",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4a61a4e131",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11931/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "sếu",
+            "team_b": "dũng lợn mán",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798279181505_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798279180892_Screenshot%202026-11-19%20180418.png",
+            "time": "16:59:00",
+            "date": "26/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798279140,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4a61a4e131_88625b86_20261226.png?v=88625b86",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-863541884f",
           "name": "TONG LU vs YANG RU | GIÀNG A PHỌ",
@@ -601,8 +674,8 @@
           }
         },
         {
-          "id": "chtv-5d66375c55",
-          "name": "Ipswich Town vs Brentford | 22:00 26/12",
+          "id": "chtv-9ff4a2475c",
+          "name": "Everton vs Sunderland | 22:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -616,23 +689,23 @@
           ],
           "sources": [
             {
-              "id": "src-5d66375c55",
+              "id": "src-9ff4a2475c",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-5d66375c55",
-                  "name": "Ipswich Town vs Brentford",
+                  "id": "ct-9ff4a2475c",
+                  "name": "Everton vs Sunderland",
                   "streams": [
                     {
-                      "id": "st-5d66375c55",
+                      "id": "st-9ff4a2475c",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-5d66375c55",
+                          "id": "lnk-9ff4a2475c",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11920/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11917/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -653,10 +726,10 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Ipswich Town",
-            "team_b": "Brentford",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273523781_Screenshot%202026-12-26%20152515.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273533471_Screenshot%202026-12-02%20163600.png",
+            "team_a": "Everton",
+            "team_b": "Sunderland",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273328892_Screenshot%202026-12-02%20163510.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273337746_Screenshot%202026-12-02%20163209.png",
             "time": "22:00:00",
             "date": "26/12",
             "blv": "",
@@ -668,7 +741,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5d66375c55_7f156e70_20261226.png?v=7f156e70",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9ff4a2475c_1eb414a3_20261226.png?v=1eb414a3",
             "width": 1600,
             "height": 1200
           }
@@ -747,6 +820,79 @@
           }
         },
         {
+          "id": "chtv-5d66375c55",
+          "name": "Ipswich Town vs Brentford | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5d66375c55",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-5d66375c55",
+                  "name": "Ipswich Town vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-5d66375c55",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5d66375c55",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11920/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Ipswich Town",
+            "team_b": "Brentford",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273523781_Screenshot%202026-12-26%20152515.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273533471_Screenshot%202026-12-02%20163600.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798297200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5d66375c55_7f156e70_20261226.png?v=7f156e70",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-445ecc73b7",
           "name": "Fulham vs Brighton | 22:00 26/12",
           "type": "single",
@@ -815,79 +961,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-445ecc73b7_c2ef65e3_20261226.png?v=c2ef65e3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-9ff4a2475c",
-          "name": "Everton vs Sunderland | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9ff4a2475c",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-9ff4a2475c",
-                  "name": "Everton vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-9ff4a2475c",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9ff4a2475c",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11917/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Everton",
-            "team_b": "Sunderland",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273328892_Screenshot%202026-12-02%20163510.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273337746_Screenshot%202026-12-02%20163209.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798297200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9ff4a2475c_1eb414a3_20261226.png?v=1eb414a3",
             "width": 1600,
             "height": 1200
           }
