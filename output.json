@@ -453,6 +453,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-10a0fe922c",
+          "name": "Trần Quang Hiển vs Lim Zhe Hong | 20:30 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-10a0fe922c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-10a0fe922c",
+                  "name": "Trần Quang Hiển vs Lim Zhe Hong",
+                  "streams": [
+                    {
+                      "id": "st-10a0fe922c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-10a0fe922c",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11907/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗚𝗠𝗔𝟭𝟳 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Trần Quang Hiển",
+            "team_b": "Lim Zhe Hong",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798250537461_gma17-tran-quang-hien.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798250538426_gma17-lim-zhe-hong.jpg",
+            "time": "20:30:00",
+            "date": "26/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798291800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-10a0fe922c_49bd3407_20261226.png?v=49bd3407",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
