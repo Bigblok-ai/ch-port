@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-5a1772f555",
-          "name": "Hull City vs Liverpool | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5a1772f555",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-5a1772f555",
-                  "name": "Hull City vs Liverpool",
-                  "streams": [
-                    {
-                      "id": "st-5a1772f555",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5a1772f555",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11922/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Hull City",
-            "team_b": "Liverpool",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273673692_Screenshot%202026-12-26%20152733.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273685924_Screenshot%202026-12-02%20163133.png",
-            "time": "00:30:00",
-            "date": "27/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1798306200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5a1772f555_344d6d50_20261227.png?v=344d6d50",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-684bc1aeca",
           "name": "Newcastle vs Man City | 03:00 27/12",
