@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -309,6 +309,79 @@
           }
         },
         {
+          "id": "chtv-c2b6d39bad",
+          "name": "Minh quang vs đối | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c2b6d39bad",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c2b6d39bad",
+                  "name": "Minh quang vs đối",
+                  "streams": [
+                    {
+                      "id": "st-c2b6d39bad",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c2b6d39bad",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11933/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "Minh quang",
+            "team_b": "đối",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798292241757_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798292242243_Screenshot%202026-11-19%20180418.png",
+            "time": "20:37:00",
+            "date": "26/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798292220,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c2b6d39bad_541a7cab_20261226.png?v=541a7cab",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-72b12bdb2b",
           "name": "Huỳnh Quang Thiện vs Phạm Ngọc Cảnh | Đại Kê",
           "type": "single",
@@ -382,8 +455,8 @@
           }
         },
         {
-          "id": "chtv-445ecc73b7",
-          "name": "Fulham vs Brighton | 22:00 26/12",
+          "id": "chtv-5d66375c55",
+          "name": "Ipswich Town vs Brentford | 22:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -397,23 +470,23 @@
           ],
           "sources": [
             {
-              "id": "src-445ecc73b7",
+              "id": "src-5d66375c55",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-445ecc73b7",
-                  "name": "Fulham vs Brighton",
+                  "id": "ct-5d66375c55",
+                  "name": "Ipswich Town vs Brentford",
                   "streams": [
                     {
-                      "id": "st-445ecc73b7",
+                      "id": "st-5d66375c55",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-445ecc73b7",
+                          "id": "lnk-5d66375c55",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11918/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11920/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -434,10 +507,10 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Fulham",
-            "team_b": "Brighton",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273399917_Screenshot%202026-12-06%20154412.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273461881_Screenshot%202026-12-26%20152406.png",
+            "team_a": "Ipswich Town",
+            "team_b": "Brentford",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273523781_Screenshot%202026-12-26%20152515.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273533471_Screenshot%202026-12-02%20163600.png",
             "time": "22:00:00",
             "date": "26/12",
             "blv": "",
@@ -449,7 +522,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-445ecc73b7_c2ef65e3_20261226.png?v=c2ef65e3",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5d66375c55_7f156e70_20261226.png?v=7f156e70",
             "width": 1600,
             "height": 1200
           }
@@ -528,8 +601,8 @@
           }
         },
         {
-          "id": "chtv-5d66375c55",
-          "name": "Ipswich Town vs Brentford | 22:00 26/12",
+          "id": "chtv-445ecc73b7",
+          "name": "Fulham vs Brighton | 22:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -543,23 +616,23 @@
           ],
           "sources": [
             {
-              "id": "src-5d66375c55",
+              "id": "src-445ecc73b7",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-5d66375c55",
-                  "name": "Ipswich Town vs Brentford",
+                  "id": "ct-445ecc73b7",
+                  "name": "Fulham vs Brighton",
                   "streams": [
                     {
-                      "id": "st-5d66375c55",
+                      "id": "st-445ecc73b7",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-5d66375c55",
+                          "id": "lnk-445ecc73b7",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11920/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11918/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -580,10 +653,10 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Ipswich Town",
-            "team_b": "Brentford",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798273523781_Screenshot%202026-12-26%20152515.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798273533471_Screenshot%202026-12-02%20163600.png",
+            "team_a": "Fulham",
+            "team_b": "Brighton",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273399917_Screenshot%202026-12-06%20154412.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273461881_Screenshot%202026-12-26%20152406.png",
             "time": "22:00:00",
             "date": "26/12",
             "blv": "",
@@ -595,7 +668,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5d66375c55_7f156e70_20261226.png?v=7f156e70",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-445ecc73b7_c2ef65e3_20261226.png?v=c2ef65e3",
             "width": 1600,
             "height": 1200
           }
