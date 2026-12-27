@@ -11,23 +11,23 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
           "id": "chtv-3f0d839e24",
-          "name": "xuân nam vs đức tẻn | 19:28 27/12 | GIÀNG A PHỌ",
+          "name": "xuân nam vs đức tẻn | GIÀNG A PHỌ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -76,7 +76,7 @@
             "time": "19:28:00",
             "date": "27/12",
             "blv": "GIÀNG A PHỌ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1798374480,
             "cate_type": "billiards"
           },
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3f0d839e24_bcd7ba6d_20261227.png?v=bcd7ba6d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-02f6c8c0de",
+          "name": "WANING SURIGAO vs JHAKE LAO (9-10 up) | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-02f6c8c0de",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-02f6c8c0de",
+                  "name": "WANING SURIGAO vs JHAKE LAO (9-10 up)",
+                  "streams": [
+                    {
+                      "id": "st-02f6c8c0de",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-02f6c8c0de",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11961/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "WANING SURIGAO",
+            "team_b": "JHAKE LAO (9-10 up)",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798374767192_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798374769136_Screenshot%202026-11-24%20165734.png",
+            "time": "19:32:00",
+            "date": "27/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798374720,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-02f6c8c0de_1e559299_20261227.png?v=1e559299",
             "width": 1600,
             "height": 1200
           }
