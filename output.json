@@ -380,6 +380,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-b7b52e3782",
+          "name": "Man United vs Nottingham Forest | 23:30 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b7b52e3782",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b7b52e3782",
+                  "name": "Man United vs Nottingham Forest",
+                  "streams": [
+                    {
+                      "id": "st-b7b52e3782",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b7b52e3782",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11925/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Man United",
+            "team_b": "Nottingham Forest",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798273862780_Screenshot%202026-12-02%20163824.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798273876608_Screenshot%202026-12-26%20153108.png",
+            "time": "23:30:00",
+            "date": "27/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798389000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b7b52e3782_defb1fab_20261227.png?v=defb1fab",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
