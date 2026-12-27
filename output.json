@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,8 +163,81 @@
           }
         },
         {
+          "id": "chtv-26114f57ee",
+          "name": "huy pháo vs sơn kute | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-26114f57ee",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-26114f57ee",
+                  "name": "huy pháo vs sơn kute",
+                  "streams": [
+                    {
+                      "id": "st-26114f57ee",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-26114f57ee",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11955/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "huy pháo",
+            "team_b": "sơn kute",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798352745548_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798352745819_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:25:00",
+            "date": "27/12",
+            "blv": "Tào A Man",
+            "is_live": true,
+            "time_sort": 1798352700,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-26114f57ee_bfa56aa5_20261227.png?v=bfa56aa5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-bb6366ff43",
-          "name": "Trung Năm – Quốc Anh vs Huang Wei Lun – Zhuang Zhi Yu | 14:30 27/12",
+          "name": "Trung Năm – Quốc Anh vs Huang Wei Lun – Zhuang Zhi Yu | 14:30 27/12 | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -191,7 +264,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-bb6366ff43",
-                          "name": "Stream",
+                          "name": "Đại Kê",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11947/index.m3u8",
@@ -221,7 +294,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1798346991427_Screenshot%202026-12-27%20114945.png",
             "time": "14:30:00",
             "date": "27/12",
-            "blv": "",
+            "blv": "Đại Kê",
             "is_live": false,
             "time_sort": 1798356600,
             "cate_type": "billiards"
@@ -237,7 +310,7 @@
         },
         {
           "id": "chtv-f91fb01bde",
-          "name": "Rô Rô vs Huang Wei Lun | 15:40 27/12",
+          "name": "Rô Rô vs Huang Wei Lun | 15:40 27/12 | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -264,7 +337,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-f91fb01bde",
-                          "name": "Stream",
+                          "name": "Đại Kê",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11948/index.m3u8",
@@ -294,7 +367,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1798346831221_Screenshot%202026-12-27%20114705.png",
             "time": "15:40:00",
             "date": "27/12",
-            "blv": "",
+            "blv": "Đại Kê",
             "is_live": false,
             "time_sort": 1798360800,
             "cate_type": "billiards"
@@ -310,7 +383,7 @@
         },
         {
           "id": "chtv-cfd32598e9",
-          "name": "Tuấn Minh – Duy Nhỏ vs Lin Tzung Yi – Hsu Chih Jui | 16:50 27/12",
+          "name": "Tuấn Minh – Duy Nhỏ vs Lin Tzung Yi – Hsu Chih Jui | 16:50 27/12 | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -337,7 +410,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-cfd32598e9",
-                          "name": "Stream",
+                          "name": "Đại Kê",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11949/index.m3u8",
@@ -367,7 +440,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1798346872777_Screenshot%202026-12-27%20114750.png",
             "time": "16:50:00",
             "date": "27/12",
-            "blv": "",
+            "blv": "Đại Kê",
             "is_live": false,
             "time_sort": 1798365000,
             "cate_type": "billiards"
@@ -383,7 +456,7 @@
         },
         {
           "id": "chtv-077fcf26e1",
-          "name": "Văn Đức vs Wu Cheng Yang | 18:00 27/12",
+          "name": "Văn Đức vs Wu Cheng Yang | 18:00 27/12 | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -410,7 +483,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-077fcf26e1",
-                          "name": "Stream",
+                          "name": "Đại Kê",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11950/index.m3u8",
@@ -440,7 +513,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1798346917506_Screenshot%202026-12-27%20114835.png",
             "time": "18:00:00",
             "date": "27/12",
-            "blv": "",
+            "blv": "Đại Kê",
             "is_live": false,
             "time_sort": 1798369200,
             "cate_type": "billiards"
@@ -456,7 +529,7 @@
         },
         {
           "id": "chtv-05c0d0ae27",
-          "name": "Kiên Magic – Rô Rô vs Ko Pin Yi – Chen Po Chun | 19:10 27/12",
+          "name": "Kiên Magic – Rô Rô vs Ko Pin Yi – Chen Po Chun | 19:10 27/12 | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -483,7 +556,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-05c0d0ae27",
-                          "name": "Stream",
+                          "name": "Đại Kê",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live11951/index.m3u8",
@@ -513,7 +586,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1798346954507_Screenshot%202026-12-27%20114909.png",
             "time": "19:10:00",
             "date": "27/12",
-            "blv": "",
+            "blv": "Đại Kê",
             "is_live": false,
             "time_sort": 1798373400,
             "cate_type": "billiards"
