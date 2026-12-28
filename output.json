@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -237,16 +237,16 @@
         },
         {
           "id": "chtv-9e426ec1ca",
-          "name": "Tuấn Minh – Rô Rô vs Hsu Chih Jui – Chen Po Chun | 15:40 28/12 | GIÀNG A PHỌ",
+          "name": "Tuấn Minh – Rô Rô vs Hsu Chih Jui – Chen Po Chun | GIÀNG A PHỌ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -295,7 +295,7 @@
             "time": "15:40:00",
             "date": "28/12",
             "blv": "GIÀNG A PHỌ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1798447200,
             "cate_type": "billiards"
           },
@@ -304,6 +304,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9e426ec1ca_3970530b_20261228.png?v=3970530b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-8f106f49c5",
+          "name": "áo đen vs áo trắng | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8f106f49c5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-8f106f49c5",
+                  "name": "áo đen vs áo trắng",
+                  "streams": [
+                    {
+                      "id": "st-8f106f49c5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8f106f49c5",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11999/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "áo đen",
+            "team_b": "áo trắng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798447099379_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798447099080_Vi%E1%BB%87t%20Nam.png",
+            "time": "15:40:00",
+            "date": "28/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798447200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8f106f49c5_a5b1bbe5_20261228.png?v=a5b1bbe5",
             "width": 1600,
             "height": 1200
           }
