@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-09b864fae2_b0684c98_20261228.png?v=b0684c98",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-50d673ec7a",
+          "name": "Panday vs Brent | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-50d673ec7a",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-50d673ec7a",
+                  "name": "Panday vs Brent",
+                  "streams": [
+                    {
+                      "id": "st-50d673ec7a",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-50d673ec7a",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12010/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "Panday",
+            "team_b": "Brent",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798474726484_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798474728449_Screenshot%202026-11-24%20165734.png",
+            "time": "23:14:00",
+            "date": "28/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798474440,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-50d673ec7a_05a62ec5_20261228.png?v=05a62ec5",
             "width": 1600,
             "height": 1200
           }
