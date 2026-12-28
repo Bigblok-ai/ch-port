@@ -11,11 +11,84 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-c147f184c9",
+          "name": "Việt Nam vs Chinese Taipei | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c147f184c9",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c147f184c9",
+                  "name": "Việt Nam vs Chinese Taipei",
+                  "streams": [
+                    {
+                      "id": "st-c147f184c9",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c147f184c9",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11984/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "GIAO HỮU QUỐC TẾ LIBA 2026",
+            "team_a": "Việt Nam",
+            "team_b": "Chinese Taipei",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798432516375_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798432516038_%C4%90%C3%A0i%20Loan.png",
+            "time": "13:00:00",
+            "date": "28/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1798437600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c147f184c9_b63f5091_20261228.png?v=b63f5091",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-314f3ae605",
           "name": "ĐÌNH HỮU vs ĐỐI | Lee Min Hoo",
@@ -90,8 +163,8 @@
           }
         },
         {
-          "id": "chtv-c147f184c9",
-          "name": "Việt Nam vs Chinese Taipei | BÚN CHÓ",
+          "id": "chtv-142626eac6",
+          "name": "Chí Tường / Tani C+ - EG vs Tài Phan / KT Nhung - EF | Tào A Man",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -105,23 +178,23 @@
           ],
           "sources": [
             {
-              "id": "src-c147f184c9",
+              "id": "src-142626eac6",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-c147f184c9",
-                  "name": "Việt Nam vs Chinese Taipei",
+                  "id": "ct-142626eac6",
+                  "name": "Chí Tường / Tani C+ - EG vs Tài Phan / KT Nhung - EF",
                   "streams": [
                     {
-                      "id": "st-c147f184c9",
+                      "id": "st-142626eac6",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-c147f184c9",
-                          "name": "BÚN CHÓ",
+                          "id": "lnk-142626eac6",
+                          "name": "Tào A Man",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11984/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11992/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -141,23 +214,23 @@
             }
           ],
           "org_metadata": {
-            "league": "GIAO HỮU QUỐC TẾ LIBA 2026",
-            "team_a": "Việt Nam",
-            "team_b": "Chinese Taipei",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798432516375_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798432516038_%C4%90%C3%A0i%20Loan.png",
-            "time": "13:00:00",
+            "league": "top",
+            "team_a": "Chí Tường / Tani C+ - EG",
+            "team_b": "Tài Phan / KT Nhung - EF",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798438884217_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798438884019_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:20:00",
             "date": "28/12",
-            "blv": "BÚN CHÓ",
+            "blv": "Tào A Man",
             "is_live": true,
-            "time_sort": 1798437600,
+            "time_sort": 1798438800,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c147f184c9_b63f5091_20261228.png?v=b63f5091",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-142626eac6_3efb3604_20261228.png?v=3efb3604",
             "width": 1600,
             "height": 1200
           }
