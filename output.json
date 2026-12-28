@@ -161,6 +161,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-cad84f8d48",
+          "name": "ZER TAMAMOLA vs JOHANN CHUA | 21:00 28/12 | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cad84f8d48",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-cad84f8d48",
+                  "name": "ZER TAMAMOLA vs JOHANN CHUA",
+                  "streams": [
+                    {
+                      "id": "st-cad84f8d48",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cad84f8d48",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12008/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "ZER TAMAMOLA",
+            "team_b": "JOHANN CHUA",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798464647054_Screenshot%202026-12-28%20203040.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798464657490_Screenshot%202026-12-28%20203051.png",
+            "time": "21:00:00",
+            "date": "28/12",
+            "blv": "Tào A Man",
+            "is_live": false,
+            "time_sort": 1798466400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-cad84f8d48_dd25850e_20261228.png?v=dd25850e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
