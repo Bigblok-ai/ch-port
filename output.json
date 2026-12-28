@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -236,6 +236,79 @@
           }
         },
         {
+          "id": "chtv-f86ba57329",
+          "name": "Shayne Acebar vs Grimsley Lucagbo | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f86ba57329",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-f86ba57329",
+                  "name": "Shayne Acebar vs Grimsley Lucagbo",
+                  "streams": [
+                    {
+                      "id": "st-f86ba57329",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f86ba57329",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12004/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "Shayne Acebar",
+            "team_b": "Grimsley Lucagbo",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798454104079_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798454106066_Screenshot%202026-11-24%20165734.png",
+            "time": "17:34:00",
+            "date": "28/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798454040,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f86ba57329_75e13a2a_20261228.png?v=75e13a2a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-76139e727e",
           "name": "MI Le vs WU Kun-Lin | 17:15 28/12 | Bỉm Sữa",
           "type": "single",
@@ -304,79 +377,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-76139e727e_abe48a3c_20261228.png?v=abe48a3c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-f86ba57329",
-          "name": "Shayne Acebar vs Grimsley Lucagbo | 17:34 28/12 | Xinh Yeu",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f86ba57329",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-f86ba57329",
-                  "name": "Shayne Acebar vs Grimsley Lucagbo",
-                  "streams": [
-                    {
-                      "id": "st-f86ba57329",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f86ba57329",
-                          "name": "Xinh Yeu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12004/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "Shayne Acebar",
-            "team_b": "Grimsley Lucagbo",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798454104079_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798454106066_Screenshot%202026-11-24%20165734.png",
-            "time": "17:34:00",
-            "date": "28/12",
-            "blv": "Xinh Yeu",
-            "is_live": false,
-            "time_sort": 1798454040,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f86ba57329_75e13a2a_20261228.png?v=75e13a2a",
             "width": 1600,
             "height": 1200
           }
