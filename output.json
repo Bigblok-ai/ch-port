@@ -234,6 +234,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-15e0aa6ec2",
+          "name": "XIA Baiyang vs HAN Yu | 17:30 29/12 | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-15e0aa6ec2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-15e0aa6ec2",
+                  "name": "XIA Baiyang vs HAN Yu",
+                  "streams": [
+                    {
+                      "id": "st-15e0aa6ec2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-15e0aa6ec2",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12038/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "china",
+            "team_a": "XIA Baiyang",
+            "team_b": "HAN Yu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798540270023_Screenshot%202026-11-24%20165812.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798540272568_Screenshot%202026-11-24%20165812.png",
+            "time": "17:30:00",
+            "date": "29/12",
+            "blv": "Đại Kê",
+            "is_live": false,
+            "time_sort": 1798540200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-15e0aa6ec2_05154a1d_20261229.png?v=05154a1d",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
