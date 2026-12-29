@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,79 +163,6 @@
           }
         },
         {
-          "id": "chtv-ca8c9144e2",
-          "name": "áo đen vs áo hồng | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ca8c9144e2",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ca8c9144e2",
-                  "name": "áo đen vs áo hồng",
-                  "streams": [
-                    {
-                      "id": "st-ca8c9144e2",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ca8c9144e2",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12045/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "áo đen",
-            "team_b": "áo hồng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798543107009_Screenshot%202026-11-27%20215836.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798543109249_Screenshot%202026-11-27%20215850.png",
-            "time": "21:18:00",
-            "date": "29/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1798553880,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca8c9144e2_6f7b2582_20261229.png?v=6f7b2582",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-e9938deb69",
           "name": "Burger vs Carlo biado | Bỉm Sữa",
           "type": "single",
@@ -377,6 +304,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dd893179b5_83f3eaea_20261229.png?v=83f3eaea",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-f090073166",
+          "name": "MIK LLC 8/10 vs JERSON CUMAYAS | 22:24 29/12 | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f090073166",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-f090073166",
+                  "name": "MIK LLC 8/10 vs JERSON CUMAYAS",
+                  "streams": [
+                    {
+                      "id": "st-f090073166",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f090073166",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12049/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "MIK LLC 8/10",
+            "team_b": "JERSON CUMAYAS",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798557866796_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798557867137_Screenshot%202026-11-24%20165734.png",
+            "time": "22:24:00",
+            "date": "29/12",
+            "blv": "Tào A Man",
+            "is_live": false,
+            "time_sort": 1798557840,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f090073166_ff7cd421_20261229.png?v=ff7cd421",
             "width": 1600,
             "height": 1200
           }
