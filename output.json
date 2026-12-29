@@ -453,6 +453,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-b7adea4e18",
+          "name": "Everton vs Man City | 03:15 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b7adea4e18",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b7adea4e18",
+                  "name": "Everton vs Man City",
+                  "streams": [
+                    {
+                      "id": "st-b7adea4e18",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b7adea4e18",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12035/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Everton",
+            "team_b": "Man City",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798537856068_Screenshot%202026-12-02%20163510.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798537861950_Screenshot%202026-12-02%20163326.png",
+            "time": "03:15:00",
+            "date": "30/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798575300,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b7adea4e18_35a3f245_20261229.png?v=35a3f245",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
