@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-6be97353f3",
-          "name": "Quốc Anh - Trung Năm vs WEI CHEN HSIANG - WU CHENG YANG | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6be97353f3",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-6be97353f3",
-                  "name": "Quốc Anh - Trung Năm vs WEI CHEN HSIANG - WU CHENG YANG",
-                  "streams": [
-                    {
-                      "id": "st-6be97353f3",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6be97353f3",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12022/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "GIAO HỮU QUỐC TẾ LIBA 2026 day3",
-            "team_a": "Quốc Anh - Trung Năm",
-            "team_b": "WEI CHEN HSIANG - WU CHENG YANG",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798519953657_Screenshot%202026-12-29%20115225.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798519953402_Screenshot%202026-12-29%20115228.png",
-            "time": "14:30:00",
-            "date": "29/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1798529400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-6be97353f3_117348a5_20261229.png?v=117348a5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-7b067c760e",
           "name": "Han Yu vs Fu Chen wei | Tào A Man",
           "type": "single",
@@ -231,79 +158,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7b067c760e_f804bbe6_20261229.png?v=f804bbe6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-fd5f919073",
-          "name": "- Tuyền Con vs LIN TZUNG YI | 16:50 29/12 | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fd5f919073",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-fd5f919073",
-                  "name": "- Tuyền Con vs LIN TZUNG YI",
-                  "streams": [
-                    {
-                      "id": "st-fd5f919073",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fd5f919073",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12023/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "GIAO HỮU QUỐC TẾ LIBA 2026 day3",
-            "team_a": "- Tuyền Con",
-            "team_b": "LIN TZUNG YI",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798519990233_Screenshot%202026-12-29%20115302.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798519989886_Screenshot%202026-12-29%20115305.png",
-            "time": "16:50:00",
-            "date": "29/12",
-            "blv": "Bỉm Sữa",
-            "is_live": false,
-            "time_sort": 1798537800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fd5f919073_6b72c171_20261229.png?v=6b72c171",
             "width": 1600,
             "height": 1200
           }
