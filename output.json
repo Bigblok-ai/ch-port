@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-cb1d2b8d43",
-          "name": "HSU Jui-An vs FU Che-We | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cb1d2b8d43",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-cb1d2b8d43",
-                  "name": "HSU Jui-An vs FU Che-We",
-                  "streams": [
-                    {
-                      "id": "st-cb1d2b8d43",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cb1d2b8d43",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12036/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "china",
-            "team_a": "HSU Jui-An",
-            "team_b": "FU Che-We",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798538951680_Screenshot%202026-11-24%20165812.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798538953876_Screenshot%202026-11-24%20165812.png",
-            "time": "17:09:00",
-            "date": "29/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1798538940,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-cb1d2b8d43_e1bfc88e_20261229.png?v=e1bfc88e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-1ef7f27d28",
           "name": "Bino TP / Lindey - EG vs Gia Huy / Út Nhị  kđ | Đại Kê",
