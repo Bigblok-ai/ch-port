@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -231,6 +231,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9131a0d7d6_e89bec4e_20261229.png?v=e89bec4e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3aaee07531",
+          "name": "QUẢ TRỨNG vs Huấn Râu | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3aaee07531",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3aaee07531",
+                  "name": "QUẢ TRỨNG vs Huấn Râu",
+                  "streams": [
+                    {
+                      "id": "st-3aaee07531",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3aaee07531",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12042/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "QUẢ TRỨNG",
+            "team_b": "Huấn Râu",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798545929359_Screenshot%202026-12-29%20190522.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798545941136_Screenshot%202026-12-29%20190534.png",
+            "time": "19:06:00",
+            "date": "29/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1798545960,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3aaee07531_6b81834d_20261229.png?v=6b81834d",
             "width": 1600,
             "height": 1200
           }
