@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-f090073166",
-          "name": "MIK LLC 8/10 vs JERSON CUMAYAS | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f090073166",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-f090073166",
-                  "name": "MIK LLC 8/10 vs JERSON CUMAYAS",
-                  "streams": [
-                    {
-                      "id": "st-f090073166",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f090073166",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12049/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "MIK LLC 8/10",
-            "team_b": "JERSON CUMAYAS",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798557866796_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798557867137_Screenshot%202026-11-24%20165734.png",
-            "time": "23:00:00",
-            "date": "29/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1798560000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f090073166_ff7cd421_20261230.png?v=ff7cd421",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-fff1a09e67",
           "name": "Patric Gonzales vs Johann Chua | Xinh Yeu",
           "type": "single",
@@ -158,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fff1a09e67_cf6f356d_20261230.png?v=cf6f356d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-4bdfb998a2",
+          "name": "Asiong/Harold vs Cactus/Cris | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4bdfb998a2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4bdfb998a2",
+                  "name": "Asiong/Harold vs Cactus/Cris",
+                  "streams": [
+                    {
+                      "id": "st-4bdfb998a2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4bdfb998a2",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12052/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Shooters Billiard Lounge Anabu",
+            "team_a": "Asiong/Harold",
+            "team_b": "Cactus/Cris",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798559550363_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798559552712_Screenshot%202026-11-24%20165734.png",
+            "time": "01:34:00",
+            "date": "30/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1798569240,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4bdfb998a2_cf6f356d_20261230.png?v=cf6f356d",
             "width": 1600,
             "height": 1200
           }
