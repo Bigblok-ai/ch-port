@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dd4ec59324_bfe799f7_20261229.png?v=bfe799f7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-a50f332080",
+          "name": "FU Che-Wei 傅哲偉 vs MI Le 米樂 | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a50f332080",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a50f332080",
+                  "name": "FU Che-Wei 傅哲偉 vs MI Le 米樂",
+                  "streams": [
+                    {
+                      "id": "st-a50f332080",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a50f332080",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12017/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "china",
+            "team_a": "FU Che-Wei 傅哲偉",
+            "team_b": "MI Le 米樂",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798513542226_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798513541927_Trung%20Qu%E1%BB%91c.png",
+            "time": "10:00:00",
+            "date": "29/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1798513200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a50f332080_0337de0a_20261229.png?v=0337de0a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-3dc22e0cf0",
+          "name": "Han Yu vs vs Lo Hosum | 10:00 29/12 | Tào A Man",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3dc22e0cf0",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3dc22e0cf0",
+                  "name": "Han Yu vs vs Lo Hosum",
+                  "streams": [
+                    {
+                      "id": "st-3dc22e0cf0",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3dc22e0cf0",
+                          "name": "Tào A Man",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12018/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "china",
+            "team_a": "Han Yu vs",
+            "team_b": "Lo Hosum",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798513771777_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798513788458_%C4%90%C3%A0i%20Loan.png",
+            "time": "10:00:00",
+            "date": "29/12",
+            "blv": "Tào A Man",
+            "is_live": false,
+            "time_sort": 1798513200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3dc22e0cf0_f6112683_20261229.png?v=f6112683",
             "width": 1600,
             "height": 1200
           }
