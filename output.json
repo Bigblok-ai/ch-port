@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,79 +85,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dd4ec59324_bfe799f7_20261229.png?v=bfe799f7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-91616dd856",
-          "name": "Tuấn Minh vs CHEN PO CHUN | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-91616dd856",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-91616dd856",
-                  "name": "Tuấn Minh vs CHEN PO CHUN",
-                  "streams": [
-                    {
-                      "id": "st-91616dd856",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-91616dd856",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12021/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "GIAO HỮU QUỐC TẾ LIBA 2026 day3",
-            "team_a": "Tuấn Minh",
-            "team_b": "CHEN PO CHUN",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798519914257_Screenshot%202026-12-29%20115144.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798519914170_Screenshot%202026-12-29%20115147.png",
-            "time": "13:00:00",
-            "date": "29/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1798524000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-91616dd856_4179b235_20261229.png?v=4179b235",
             "width": 1600,
             "height": 1200
           }
