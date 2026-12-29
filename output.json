@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,38 +90,38 @@
           }
         },
         {
-          "id": "chtv-3dc22e0cf0",
-          "name": "Han Yu vs Lo Hosum | Tào A Man",
+          "id": "chtv-7a95cfa0a6",
+          "name": "K vs S | 12:00 29/12 | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-3dc22e0cf0",
+              "id": "src-7a95cfa0a6",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-3dc22e0cf0",
-                  "name": "Han Yu vs Lo Hosum",
+                  "id": "ct-7a95cfa0a6",
+                  "name": "K vs S",
                   "streams": [
                     {
-                      "id": "st-3dc22e0cf0",
+                      "id": "st-7a95cfa0a6",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-3dc22e0cf0",
-                          "name": "Tào A Man",
+                          "id": "lnk-7a95cfa0a6",
+                          "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12018/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12025/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -141,23 +141,23 @@
             }
           ],
           "org_metadata": {
-            "league": "china",
-            "team_a": "Han Yu",
-            "team_b": "Lo Hosum",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798513771777_Trung%20Qu%E1%BB%91c.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798513834853_H%E1%BB%93ng%20K%C3%B4ng.png",
-            "time": "10:00:00",
+            "league": "EvoSports",
+            "team_a": "K",
+            "team_b": "S",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798521002237_Screenshot%202026-12-19%20165935.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798521002333_Screenshot%202026-12-19%20165935.png",
+            "time": "12:00:00",
             "date": "29/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1798513200,
+            "blv": "Bỉm Sữa",
+            "is_live": false,
+            "time_sort": 1798520400,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3dc22e0cf0_d5b27c56_20261229.png?v=d5b27c56",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-7a95cfa0a6_a960f244_20261229.png?v=a960f244",
             "width": 1600,
             "height": 1200
           }
