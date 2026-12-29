@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -304,6 +304,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8c01c6c2c4_21011f93_20261229.png?v=21011f93",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-ca8c9144e2",
+          "name": "áo đen vs áo hồng | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ca8c9144e2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-ca8c9144e2",
+                  "name": "áo đen vs áo hồng",
+                  "streams": [
+                    {
+                      "id": "st-ca8c9144e2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ca8c9144e2",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12045/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "áo đen",
+            "team_b": "áo hồng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798543107009_Screenshot%202026-11-27%20215836.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798543109249_Screenshot%202026-11-27%20215850.png",
+            "time": "21:18:00",
+            "date": "29/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1798553880,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ca8c9144e2_6f7b2582_20261229.png?v=6f7b2582",
             "width": 1600,
             "height": 1200
           }
