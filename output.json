@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-12f7c27e3f",
-          "name": "Huy Hưng / Yến Nhi vs Bino TP / Lindey | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-12f7c27e3f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-12f7c27e3f",
-                  "name": "Huy Hưng / Yến Nhi vs Bino TP / Lindey",
-                  "streams": [
-                    {
-                      "id": "st-12f7c27e3f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-12f7c27e3f",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12031/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bán kết",
-            "team_a": "Huy Hưng / Yến Nhi",
-            "team_b": "Bino TP / Lindey",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798535814022_Screenshot%202026-11-27%20215836.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798535813990_Screenshot%202026-11-27%20215850.png",
-            "time": "16:16:00",
-            "date": "29/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1798535760,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-12f7c27e3f_a3f12d4f_20261229.png?v=a3f12d4f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-cb1d2b8d43",
           "name": "HSU Jui-An vs FU Che-We | BÚN CHÓ",
           "type": "single",
@@ -237,16 +164,16 @@
         },
         {
           "id": "chtv-15e0aa6ec2",
-          "name": "XIA Baiyang vs HAN Yu | 17:30 29/12 | Đại Kê",
+          "name": "XIA Baiyang vs HAN Yu | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -295,7 +222,7 @@
             "time": "17:30:00",
             "date": "29/12",
             "blv": "Đại Kê",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1798540200,
             "cate_type": "billiards"
           },
