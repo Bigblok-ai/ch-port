@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-796e9d97b9",
-          "name": "JOHANN CHUA vs ART (5,7,10) | Kèn Kèn",
+          "id": "chtv-dd4ec59324",
+          "name": "Adrian Prasad vs Anthony Figueroa | Lee Min Hoo",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-796e9d97b9",
+              "id": "src-dd4ec59324",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-796e9d97b9",
-                  "name": "JOHANN CHUA vs ART (5,7,10)",
+                  "id": "ct-dd4ec59324",
+                  "name": "Adrian Prasad vs Anthony Figueroa",
                   "streams": [
                     {
-                      "id": "st-796e9d97b9",
+                      "id": "st-dd4ec59324",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-796e9d97b9",
-                          "name": "Kèn Kèn",
+                          "id": "lnk-dd4ec59324",
+                          "name": "Lee Min Hoo",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12012/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12014/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,23 +68,96 @@
             }
           ],
           "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "JOHANN CHUA",
-            "team_b": "ART (5,7,10)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798477252660_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798477252829_Screenshot%202026-11-24%20165734.png",
-            "time": "00:06:00",
+            "league": "top top",
+            "team_a": "Adrian Prasad",
+            "team_b": "Anthony Figueroa",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798507642615_M%E1%BB%B9.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798507691859_Philippines.png",
+            "time": "08:00:00",
             "date": "29/12",
-            "blv": "Kèn Kèn",
+            "blv": "Lee Min Hoo",
             "is_live": true,
-            "time_sort": 1798477560,
+            "time_sort": 1798506000,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-796e9d97b9_cbd599e4_20261229.png?v=cbd599e4",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dd4ec59324_bfe799f7_20261229.png?v=bfe799f7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-f437a76aad",
+          "name": "PIPI DE AZÚA vs EL BRUJO DE NAVARRETE | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f437a76aad",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-f437a76aad",
+                  "name": "PIPI DE AZÚA vs EL BRUJO DE NAVARRETE",
+                  "streams": [
+                    {
+                      "id": "st-f437a76aad",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f437a76aad",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12015/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "yt",
+            "team_a": "PIPI DE AZÚA",
+            "team_b": "EL BRUJO DE NAVARRETE",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798507671697_M%E1%BB%B9.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798507671188_M%E1%BB%B9.png",
+            "time": "08:00:00",
+            "date": "29/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1798506000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f437a76aad_9e652963_20261229.png?v=9e652963",
             "width": 1600,
             "height": 1200
           }
