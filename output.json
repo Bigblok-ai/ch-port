@@ -309,6 +309,79 @@
           }
         },
         {
+          "id": "chtv-e9938deb69",
+          "name": "Burger vs Carlo biado | 21:24 29/12 | Bỉm Sữa",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e9938deb69",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e9938deb69",
+                  "name": "Burger vs Carlo biado",
+                  "streams": [
+                    {
+                      "id": "st-e9938deb69",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e9938deb69",
+                          "name": "Bỉm Sữa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12047/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "Burger",
+            "team_b": "Carlo biado",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798554270611_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798554273095_Screenshot%202026-11-24%20165734.png",
+            "time": "21:24:00",
+            "date": "29/12",
+            "blv": "Bỉm Sữa",
+            "is_live": false,
+            "time_sort": 1798554240,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e9938deb69_de63dc9e_20261229.png?v=de63dc9e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-3724b3652b",
           "name": "Hull City vs Leeds United | 02:30 30/12",
           "type": "single",
