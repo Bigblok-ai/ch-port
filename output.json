@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,79 +163,6 @@
           }
         },
         {
-          "id": "chtv-ac43f906c5",
-          "name": "FU Che-Wei 傅哲偉 vs ZHU Xihe朱熙禾 | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ac43f906c5",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ac43f906c5",
-                  "name": "FU Che-Wei 傅哲偉 vs ZHU Xihe朱熙禾",
-                  "streams": [
-                    {
-                      "id": "st-ac43f906c5",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ac43f906c5",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12019/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "china",
-            "team_a": "FU Che-Wei 傅哲偉",
-            "team_b": "ZHU Xihe朱熙禾",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798514404218_Trung%20Qu%E1%BB%91c.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798514403788_Trung%20Qu%E1%BB%91c.png",
-            "time": "10:00:00",
-            "date": "29/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1798513200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ac43f906c5_c53b7209_20261229.png?v=c53b7209",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-91616dd856",
           "name": "Tuấn Minh vs CHEN PO CHUN | 13:00 29/12",
           "type": "single",
@@ -382,79 +309,6 @@
           }
         },
         {
-          "id": "chtv-84a6a731a2",
-          "name": "Tuyền Con - Trung Năm - Duy Nhỏ vs WU CHENG YANG - ZHUANG ZHI YU - HUANG WEI LUN | 16:50 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-84a6a731a2",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-84a6a731a2",
-                  "name": "Tuyền Con - Trung Năm - Duy Nhỏ vs WU CHENG YANG - ZHUANG ZHI YU - HUANG WEI LUN",
-                  "streams": [
-                    {
-                      "id": "st-84a6a731a2",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-84a6a731a2",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12024/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "GIAO HỮU QUỐC TẾ LIBA 2026 day3",
-            "team_a": "Tuyền Con - Trung Năm - Duy Nhỏ",
-            "team_b": "WU CHENG YANG - ZHUANG ZHI YU - HUANG WEI LUN",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798520042252_Screenshot%202026-12-29%20115352.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798520041841_Screenshot%202026-12-29%20115354.png",
-            "time": "16:50:00",
-            "date": "29/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798537800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-84a6a731a2_c8a63062_20261229.png?v=c8a63062",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-fd5f919073",
           "name": "- Tuyền Con vs LIN TZUNG YI | 16:50 29/12",
           "type": "single",
@@ -523,6 +377,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fd5f919073_6b72c171_20261229.png?v=6b72c171",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-84a6a731a2",
+          "name": "Tuyền Con - Trung Năm - Duy Nhỏ vs WU CHENG YANG - ZHUANG ZHI YU - HUANG WEI LUN | 16:50 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-84a6a731a2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-84a6a731a2",
+                  "name": "Tuyền Con - Trung Năm - Duy Nhỏ vs WU CHENG YANG - ZHUANG ZHI YU - HUANG WEI LUN",
+                  "streams": [
+                    {
+                      "id": "st-84a6a731a2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-84a6a731a2",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12024/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "GIAO HỮU QUỐC TẾ LIBA 2026 day3",
+            "team_a": "Tuyền Con - Trung Năm - Duy Nhỏ",
+            "team_b": "WU CHENG YANG - ZHUANG ZHI YU - HUANG WEI LUN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798520042252_Screenshot%202026-12-29%20115352.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798520041841_Screenshot%202026-12-29%20115354.png",
+            "time": "16:50:00",
+            "date": "29/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798537800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-84a6a731a2_c8a63062_20261229.png?v=c8a63062",
             "width": 1600,
             "height": 1200
           }
