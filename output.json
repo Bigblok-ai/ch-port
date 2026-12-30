@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-b7adea4e18",
-          "name": "Everton vs Man City | GIÀNG A PHỌ",
+          "id": "chtv-24fba97451",
+          "name": "KYLE KLEINDL vs AL SAUCEDA | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-b7adea4e18",
+              "id": "src-24fba97451",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-b7adea4e18",
-                  "name": "Everton vs Man City",
+                  "id": "ct-24fba97451",
+                  "name": "KYLE KLEINDL vs AL SAUCEDA",
                   "streams": [
                     {
-                      "id": "st-b7adea4e18",
+                      "id": "st-24fba97451",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-b7adea4e18",
-                          "name": "GIÀNG A PHỌ",
+                          "id": "lnk-24fba97451",
+                          "name": "Kèn Kèn",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12035/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12054/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -68,23 +68,96 @@
             }
           ],
           "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Everton",
-            "team_b": "Man City",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798537856068_Screenshot%202026-12-02%20163510.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798537861950_Screenshot%202026-12-02%20163326.png",
-            "time": "03:15:00",
+            "league": "mẽo",
+            "team_a": "KYLE KLEINDL",
+            "team_b": "AL SAUCEDA",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798599540166_M%E1%BB%B9.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798599540476_M%E1%BB%B9.png",
+            "time": "10:00:00",
             "date": "30/12",
-            "blv": "GIÀNG A PHỌ",
+            "blv": "Kèn Kèn",
             "is_live": true,
-            "time_sort": 1798575300,
+            "time_sort": 1798599600,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b7adea4e18_35a3f245_20261230.png?v=35a3f245",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-24fba97451_84ce24fe_20261230.png?v=84ce24fe",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-9184e51c87",
+          "name": "Billy Plane vs Dominic Brikho | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9184e51c87",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-9184e51c87",
+                  "name": "Billy Plane vs Dominic Brikho",
+                  "streams": [
+                    {
+                      "id": "st-9184e51c87",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9184e51c87",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12053/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "mẽo",
+            "team_a": "Billy Plane",
+            "team_b": "Dominic Brikho",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798599429900_M%E1%BB%B9.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798599429882_M%E1%BB%B9.png",
+            "time": "10:00:00",
+            "date": "30/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1798599600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9184e51c87_3f5102d0_20261230.png?v=3f5102d0",
             "width": 1600,
             "height": 1200
           }
