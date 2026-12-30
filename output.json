@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -309,38 +309,38 @@
           }
         },
         {
-          "id": "chtv-b3eda1c425",
-          "name": "Crystal Palace vs Bournemouth | 02:30 31/12",
+          "id": "chtv-bf09ab5a5b",
+          "name": "BẢO + TÙNG vs THANK + WIKE | Xinh Yeu",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-b3eda1c425",
+              "id": "src-bf09ab5a5b",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-b3eda1c425",
-                  "name": "Crystal Palace vs Bournemouth",
+                  "id": "ct-bf09ab5a5b",
+                  "name": "BẢO + TÙNG vs THANK + WIKE",
                   "streams": [
                     {
-                      "id": "st-b3eda1c425",
+                      "id": "st-bf09ab5a5b",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-b3eda1c425",
-                          "name": "Stream",
+                          "id": "lnk-bf09ab5a5b",
+                          "name": "Xinh Yeu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12068/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12084/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -360,23 +360,23 @@
             }
           ],
           "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Crystal Palace",
-            "team_b": "Bournemouth",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798623073063_Screenshot%202026-12-02%20163025.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798623094088_Screenshot%202026-12-30%20163127.png",
-            "time": "02:30:00",
-            "date": "31/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798659000,
+            "league": "MP POOL ARENA",
+            "team_a": "BẢO + TÙNG",
+            "team_b": "THANK + WIKE",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798643478353_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798643480663_Screenshot%202026-11-19%20180418.png",
+            "time": "22:11:00",
+            "date": "30/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798643460,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b3eda1c425_8be9c994_20261230.png?v=8be9c994",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bf09ab5a5b_f4938cb5_20261230.png?v=f4938cb5",
             "width": 1600,
             "height": 1200
           }
@@ -669,6 +669,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8a1c579b3d_c36cfe36_20261230.png?v=c36cfe36",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-b3eda1c425",
+          "name": "Crystal Palace vs Bournemouth | 02:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b3eda1c425",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b3eda1c425",
+                  "name": "Crystal Palace vs Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-b3eda1c425",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b3eda1c425",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12068/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Crystal Palace",
+            "team_b": "Bournemouth",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798623073063_Screenshot%202026-12-02%20163025.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798623094088_Screenshot%202026-12-30%20163127.png",
+            "time": "02:30:00",
+            "date": "31/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798659000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b3eda1c425_8be9c994_20261230.png?v=8be9c994",
             "width": 1600,
             "height": 1200
           }
