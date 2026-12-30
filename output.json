@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-9fb15049bd",
-          "name": "patric vs raymund | Đại Kê",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9fb15049bd",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-9fb15049bd",
-                  "name": "patric vs raymund",
-                  "streams": [
-                    {
-                      "id": "st-9fb15049bd",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9fb15049bd",
-                          "name": "Đại Kê",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12086/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "quá bịp",
-            "team_a": "patric",
-            "team_b": "raymund",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798649068255_Screenshot%202026-11-27%20215836.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798649071822_Screenshot%202026-11-27%20215850.png",
-            "time": "23:44:00",
-            "date": "30/12",
-            "blv": "Đại Kê",
-            "is_live": true,
-            "time_sort": 1798649040,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9fb15049bd_92d38232_20261231.png?v=92d38232",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-97c82df5b7",
           "name": "JESON vs WANING 9 10 | Xinh Yeu",
@@ -236,38 +163,38 @@
           }
         },
         {
-          "id": "chtv-d3c3724864",
-          "name": "Burger vs Mais 7/10 Under | GIÀNG A PHỌ",
+          "id": "chtv-e4296af9ce",
+          "name": "Man United vs Sunderland | 02:30 31/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-d3c3724864",
+              "id": "src-e4296af9ce",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-d3c3724864",
-                  "name": "Burger vs Mais 7/10 Under",
+                  "id": "ct-e4296af9ce",
+                  "name": "Man United vs Sunderland",
                   "streams": [
                     {
-                      "id": "st-d3c3724864",
+                      "id": "st-e4296af9ce",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-d3c3724864",
-                          "name": "GIÀNG A PHỌ",
+                          "id": "lnk-e4296af9ce",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12090/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12070/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -287,23 +214,96 @@
             }
           ],
           "org_metadata": {
-            "league": "3Cushion Sports Bar",
-            "team_a": "Burger",
-            "team_b": "Mais 7/10 Under",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798649255295_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798649257678_Screenshot%202026-11-24%20165734.png",
-            "time": "00:56:00",
+            "league": "bóng bánh",
+            "team_a": "Man United",
+            "team_b": "Sunderland",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798623160399_Screenshot%202026-12-02%20163824.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798623167948_Screenshot%202026-12-02%20163209.png",
+            "time": "02:30:00",
             "date": "31/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1798653360,
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798659000,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d3c3724864_284889c3_20261231.png?v=284889c3",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e4296af9ce_1f57a3d4_20261231.png?v=1f57a3d4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-8a1c579b3d",
+          "name": "Newcastle vs Nottingham Forest | 02:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8a1c579b3d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-8a1c579b3d",
+                  "name": "Newcastle vs Nottingham Forest",
+                  "streams": [
+                    {
+                      "id": "st-8a1c579b3d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8a1c579b3d",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12071/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Newcastle",
+            "team_b": "Nottingham Forest",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798623191796_Screenshot%202026-12-02%20163744.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798623216083_Screenshot%202026-12-30%20163329.png",
+            "time": "02:30:00",
+            "date": "31/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798659000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8a1c579b3d_c36cfe36_20261231.png?v=c36cfe36",
             "width": 1600,
             "height": 1200
           }
@@ -528,8 +528,8 @@
           }
         },
         {
-          "id": "chtv-e4296af9ce",
-          "name": "Man United vs Sunderland | 02:30 31/12",
+          "id": "chtv-600ec1d675",
+          "name": "Aston Villa vs Liverpool | 03:15 31/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -543,23 +543,23 @@
           ],
           "sources": [
             {
-              "id": "src-e4296af9ce",
+              "id": "src-600ec1d675",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-e4296af9ce",
-                  "name": "Man United vs Sunderland",
+                  "id": "ct-600ec1d675",
+                  "name": "Aston Villa vs Liverpool",
                   "streams": [
                     {
-                      "id": "st-e4296af9ce",
+                      "id": "st-600ec1d675",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-e4296af9ce",
+                          "id": "lnk-600ec1d675",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12070/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12072/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -580,95 +580,22 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Man United",
-            "team_b": "Sunderland",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798623160399_Screenshot%202026-12-02%20163824.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798623167948_Screenshot%202026-12-02%20163209.png",
-            "time": "02:30:00",
+            "team_a": "Aston Villa",
+            "team_b": "Liverpool",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798623240430_Screenshot%202026-12-02%20163446.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798623247634_Screenshot%202026-12-02%20163133.png",
+            "time": "03:15:00",
             "date": "31/12",
             "blv": "",
             "is_live": false,
-            "time_sort": 1798659000,
+            "time_sort": 1798661700,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e4296af9ce_1f57a3d4_20261231.png?v=1f57a3d4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-8a1c579b3d",
-          "name": "Newcastle vs Nottingham Forest | 02:30 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8a1c579b3d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-8a1c579b3d",
-                  "name": "Newcastle vs Nottingham Forest",
-                  "streams": [
-                    {
-                      "id": "st-8a1c579b3d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8a1c579b3d",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12071/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Newcastle",
-            "team_b": "Nottingham Forest",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798623191796_Screenshot%202026-12-02%20163744.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798623216083_Screenshot%202026-12-30%20163329.png",
-            "time": "02:30:00",
-            "date": "31/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798659000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8a1c579b3d_c36cfe36_20261231.png?v=c36cfe36",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-600ec1d675_91b7ce1e_20261231.png?v=91b7ce1e",
             "width": 1600,
             "height": 1200
           }
@@ -742,79 +669,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9af044c974_df66b3a7_20261231.png?v=df66b3a7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-600ec1d675",
-          "name": "Aston Villa vs Liverpool | 03:15 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-600ec1d675",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-600ec1d675",
-                  "name": "Aston Villa vs Liverpool",
-                  "streams": [
-                    {
-                      "id": "st-600ec1d675",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-600ec1d675",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12072/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Aston Villa",
-            "team_b": "Liverpool",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798623240430_Screenshot%202026-12-02%20163446.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798623247634_Screenshot%202026-12-02%20163133.png",
-            "time": "03:15:00",
-            "date": "31/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798661700,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-600ec1d675_91b7ce1e_20261231.png?v=91b7ce1e",
             "width": 1600,
             "height": 1200
           }
