@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -304,6 +304,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-523c7c941a_1eef879f_20261230.png?v=1eef879f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-95ee292684",
+          "name": "QUYỀN ĐEN vs YUKI NGUYỄN | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-95ee292684",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-95ee292684",
+                  "name": "QUYỀN ĐEN vs YUKI NGUYỄN",
+                  "streams": [
+                    {
+                      "id": "st-95ee292684",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-95ee292684",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12074/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CHUNG KẾT - GIẢI 99 TEAM CƠ SỞ 1 - 140 NGUYỄN VĂN GIÁP",
+            "team_a": "QUYỀN ĐEN",
+            "team_b": "YUKI NGUYỄN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798624069597_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798624071696_Screenshot%202026-11-19%20180418.png",
+            "time": "16:47:00",
+            "date": "30/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1798624020,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-95ee292684_4ecacfd4_20261230.png?v=4ecacfd4",
             "width": 1600,
             "height": 1200
           }
