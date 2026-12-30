@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-9184e51c87",
-          "name": "Billy Plane vs Dominic Brikho | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9184e51c87",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-9184e51c87",
-                  "name": "Billy Plane vs Dominic Brikho",
-                  "streams": [
-                    {
-                      "id": "st-9184e51c87",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9184e51c87",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12053/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "mẽo",
-            "team_a": "Billy Plane",
-            "team_b": "Dominic Brikho",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798599429900_M%E1%BB%B9.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798599429882_M%E1%BB%B9.png",
-            "time": "10:00:00",
-            "date": "30/12",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1798599600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9184e51c87_3f5102d0_20261230.png?v=3f5102d0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-b597265e37",
           "name": "Vương vs hùng | SÊ KÔÔ",
