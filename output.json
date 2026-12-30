@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,6 +90,79 @@
           }
         },
         {
+          "id": "chtv-500b2d678f",
+          "name": "JERICO BANARES vs DE LUNA | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-500b2d678f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-500b2d678f",
+                  "name": "JERICO BANARES vs DE LUNA",
+                  "streams": [
+                    {
+                      "id": "st-500b2d678f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-500b2d678f",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12089/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "JERICO BANARES",
+            "team_b": "DE LUNA",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798649974721_Screenshot%202026-12-30%20235928.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798650010667_Screenshot%202026-12-31%20000002.png",
+            "time": "00:00:00",
+            "date": "31/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1798650000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-500b2d678f_e2cabf36_20261231.png?v=e2cabf36",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-0e85a8b388",
           "name": "ALEX DIZON vs AIVHAN MALUTO | 23:47 30/12 | Tào A Man",
           "type": "single",
@@ -163,81 +236,8 @@
           }
         },
         {
-          "id": "chtv-500b2d678f",
-          "name": "JERICO BANARES vs DE LUNA | 00:00 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-500b2d678f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-500b2d678f",
-                  "name": "JERICO BANARES vs DE LUNA",
-                  "streams": [
-                    {
-                      "id": "st-500b2d678f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-500b2d678f",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12089/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "JERICO BANARES",
-            "team_b": "DE LUNA",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798649974721_Screenshot%202026-12-30%20235928.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798650010667_Screenshot%202026-12-31%20000002.png",
-            "time": "00:00:00",
-            "date": "31/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798650000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-500b2d678f_e2cabf36_20261231.png?v=e2cabf36",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-97c82df5b7",
-          "name": "JESON vs WANING 9 10 | 00:00 31/12",
+          "name": "JESON vs WANING 9 10 | 00:00 31/12 | Tào A Man",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -264,7 +264,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-97c82df5b7",
-                          "name": "Stream",
+                          "name": "Tào A Man",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live12088/index.m3u8",
@@ -294,7 +294,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1798649914166_Screenshot%202026-11-24%20165734.png",
             "time": "00:00:00",
             "date": "31/12",
-            "blv": "",
+            "blv": "Tào A Man",
             "is_live": false,
             "time_sort": 1798650000,
             "cate_type": "billiards"
