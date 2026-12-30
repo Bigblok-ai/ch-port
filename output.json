@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -85,6 +85,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-60a7a85e69_4cf7c850_20261230.png?v=4cf7c850",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-dda82c9519",
+          "name": "quân con vs đối | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-dda82c9519",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-dda82c9519",
+                  "name": "quân con vs đối",
+                  "streams": [
+                    {
+                      "id": "st-dda82c9519",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-dda82c9519",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12060/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "quân con",
+            "team_b": "đối",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798616849742_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798616848911_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:40:00",
+            "date": "30/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798616400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-dda82c9519_1eef879f_20261230.png?v=1eef879f",
             "width": 1600,
             "height": 1200
           }
