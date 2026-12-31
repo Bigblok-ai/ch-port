@@ -17,79 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-cfdf72e70a",
-          "name": "quân con vs đối | Xinh Yeu",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cfdf72e70a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-cfdf72e70a",
-                  "name": "quân con vs đối",
-                  "streams": [
-                    {
-                      "id": "st-cfdf72e70a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cfdf72e70a",
-                          "name": "Xinh Yeu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12098/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "quân con",
-            "team_b": "đối",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798699134905_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798699134971_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:30:00",
-            "date": "31/12",
-            "blv": "Xinh Yeu",
-            "is_live": true,
-            "time_sort": 1798698600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-cfdf72e70a_28486a6b_20261231.png?v=28486a6b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-6129bfcfa9",
           "name": "HE WENCHONG vs SHEN XINYANG | Bỉm Sữa",
           "type": "single",
@@ -164,16 +91,16 @@
         },
         {
           "id": "chtv-4c53e16791",
-          "name": "binh vs bư | 14:30 31/12 | GIÀNG A PHỌ",
+          "name": "binh vs bư | GIÀNG A PHỌ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -222,7 +149,7 @@
             "time": "14:30:00",
             "date": "31/12",
             "blv": "GIÀNG A PHỌ",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1798702200,
             "cate_type": "billiards"
           },
