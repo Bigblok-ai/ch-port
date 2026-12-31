@@ -234,6 +234,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-3866e06ec3",
+          "name": "áo đen vs áo xanh | 12:30 31/12 | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3866e06ec3",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3866e06ec3",
+                  "name": "áo đen vs áo xanh",
+                  "streams": [
+                    {
+                      "id": "st-3866e06ec3",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3866e06ec3",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12097/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "áo đen",
+            "team_b": "áo xanh",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798695460918_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798695461485_Vi%E1%BB%87t%20Nam.png",
+            "time": "12:30:00",
+            "date": "31/12",
+            "blv": "Xinh Yeu",
+            "is_live": false,
+            "time_sort": 1798695000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3866e06ec3_6f8c3be5_20261231.png?v=6f8c3be5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
