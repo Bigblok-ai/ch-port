@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,6 +90,79 @@
           }
         },
         {
+          "id": "chtv-3350363637",
+          "name": "quân con vs đối | Xinh Yeu",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3350363637",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-3350363637",
+                  "name": "quân con vs đối",
+                  "streams": [
+                    {
+                      "id": "st-3350363637",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3350363637",
+                          "name": "Xinh Yeu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12102/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "quân con",
+            "team_b": "đối",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798699134905_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798699134971_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:30:00",
+            "date": "31/12",
+            "blv": "Xinh Yeu",
+            "is_live": true,
+            "time_sort": 1798702200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3350363637_28486a6b_20261231.png?v=28486a6b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-4c53e16791",
           "name": "binh vs bư | GIÀNG A PHỌ",
           "type": "single",
@@ -163,8 +236,8 @@
           }
         },
         {
-          "id": "chtv-3350363637",
-          "name": "quân con vs đối | Xinh Yeu",
+          "id": "chtv-fdd38e92f9",
+          "name": "Khải tony vs hà thành | SÊ KÔÔ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -178,23 +251,23 @@
           ],
           "sources": [
             {
-              "id": "src-3350363637",
+              "id": "src-fdd38e92f9",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-3350363637",
-                  "name": "quân con vs đối",
+                  "id": "ct-fdd38e92f9",
+                  "name": "Khải tony vs hà thành",
                   "streams": [
                     {
-                      "id": "st-3350363637",
+                      "id": "st-fdd38e92f9",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-3350363637",
-                          "name": "Xinh Yeu",
+                          "id": "lnk-fdd38e92f9",
+                          "name": "SÊ KÔÔ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12102/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12103/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -215,22 +288,22 @@
           ],
           "org_metadata": {
             "league": "top top",
-            "team_a": "quân con",
-            "team_b": "đối",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798699134905_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798699134971_Vi%E1%BB%87t%20Nam.png",
-            "time": "14:30:00",
+            "team_a": "Khải tony",
+            "team_b": "hà thành",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798704382906_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798704385503_Screenshot%202026-11-19%20180418.png",
+            "time": "15:05:00",
             "date": "31/12",
-            "blv": "Xinh Yeu",
+            "blv": "SÊ KÔÔ",
             "is_live": true,
-            "time_sort": 1798702200,
+            "time_sort": 1798704300,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3350363637_28486a6b_20261231.png?v=28486a6b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fdd38e92f9_43ee08e8_20261231.png?v=43ee08e8",
             "width": 1600,
             "height": 1200
           }
