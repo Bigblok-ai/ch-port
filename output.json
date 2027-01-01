@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-28fd05208b",
-          "name": "WANING SURIGAO vs BOSS TORYAW 5 7 10 + 1 WIN | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-28fd05208b",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-28fd05208b",
-                  "name": "WANING SURIGAO vs BOSS TORYAW 5 7 10 + 1 WIN",
-                  "streams": [
-                    {
-                      "id": "st-28fd05208b",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-28fd05208b",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12128/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi quá bịp",
-            "team_a": "WANING SURIGAO",
-            "team_b": "BOSS TORYAW 5 7 10 + 1 WIN",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798802881082_Screenshot%202027-01-01%20182754.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798802959197_Screenshot%202027-01-01%20182821.png",
-            "time": "19:00:00",
-            "date": "01/01",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1798804800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-28fd05208b_a264967d_20270101.png?v=a264967d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-9119d4225b",
           "name": "Jonas Magpantay vs Kyle Amoroto | Đại Kê",
