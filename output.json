@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-bceeb9d7ff",
-          "name": "hưng95 vs đối | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bceeb9d7ff",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-bceeb9d7ff",
-                  "name": "hưng95 vs đối",
-                  "streams": [
-                    {
-                      "id": "st-bceeb9d7ff",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bceeb9d7ff",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12116/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "hưng95",
-            "team_b": "đối",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798782180857_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798782181055_Vi%E1%BB%87t%20Nam.png",
-            "time": "12:41:00",
-            "date": "01/01",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1798782060,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bceeb9d7ff_e7f6eaa1_20270101.png?v=e7f6eaa1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-5360d59b1a",
           "name": "Edgie Geronimo vs Paolo Gallito | 16:00 01/01",
