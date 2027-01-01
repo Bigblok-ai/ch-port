@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,79 +90,6 @@
           }
         },
         {
-          "id": "chtv-84b4aebad6",
-          "name": "Trịnh biên vs Huy hợp | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-84b4aebad6",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-84b4aebad6",
-                  "name": "Trịnh biên vs Huy hợp",
-                  "streams": [
-                    {
-                      "id": "st-84b4aebad6",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-84b4aebad6",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12129/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "Trịnh biên",
-            "team_b": "Huy hợp",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798803158569_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798803161786_Screenshot%202026-11-19%20180418.png",
-            "time": "18:32:00",
-            "date": "01/01",
-            "blv": "Kèn Kèn",
-            "is_live": true,
-            "time_sort": 1798803120,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-84b4aebad6_2790d2e1_20270101.png?v=2790d2e1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-28fd05208b",
           "name": "WANING SURIGAO vs BOSS TORYAW 5 7 10 + 1 WIN | BÚN CHÓ",
           "type": "single",
@@ -231,6 +158,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-28fd05208b_a264967d_20270101.png?v=a264967d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-b722f5b000",
+          "name": "duy đen vs nguyên nhỏ | 19:33 01/01 | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b722f5b000",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b722f5b000",
+                  "name": "duy đen vs nguyên nhỏ",
+                  "streams": [
+                    {
+                      "id": "st-b722f5b000",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b722f5b000",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12130/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "top top",
+            "team_a": "duy đen",
+            "team_b": "nguyên nhỏ",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798806823974_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798806827038_Screenshot%202026-11-19%20180418.png",
+            "time": "19:33:00",
+            "date": "01/01",
+            "blv": "Kèn Kèn",
+            "is_live": false,
+            "time_sort": 1798806780,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b722f5b000_625a3542_20270101.png?v=625a3542",
             "width": 1600,
             "height": 1200
           }
