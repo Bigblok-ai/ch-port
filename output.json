@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -163,38 +163,38 @@
           }
         },
         {
-          "id": "chtv-712b0b1d01",
-          "name": "TÙNG KỀU vs NGUYÊN QUỐC OAI | SÊ KÔÔ",
+          "id": "chtv-152fd837fe",
+          "name": "HOÀNG DŨNG vs KHÁNH BÚA | 18:00 02/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-712b0b1d01",
+              "id": "src-152fd837fe",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-712b0b1d01",
-                  "name": "TÙNG KỀU vs NGUYÊN QUỐC OAI",
+                  "id": "ct-152fd837fe",
+                  "name": "HOÀNG DŨNG vs KHÁNH BÚA",
                   "streams": [
                     {
-                      "id": "st-712b0b1d01",
+                      "id": "st-152fd837fe",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-712b0b1d01",
-                          "name": "SÊ KÔÔ",
+                          "id": "lnk-152fd837fe",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12162/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12171/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -215,22 +215,22 @@
           ],
           "org_metadata": {
             "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
-            "team_a": "TÙNG KỀU",
-            "team_b": "NGUYÊN QUỐC OAI",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798878762407_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798878772329_Screenshot%202026-11-19%20180418.png",
-            "time": "16:00:00",
+            "team_a": "HOÀNG DŨNG",
+            "team_b": "KHÁNH BÚA",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798884895605_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798884896160_Screenshot%202026-11-19%20180418.png",
+            "time": "18:00:00",
             "date": "02/01",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1798880400,
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798887600,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-712b0b1d01_ffd08d67_20270102.png?v=ffd08d67",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-152fd837fe_62393e8d_20270102.png?v=62393e8d",
             "width": 1600,
             "height": 1200
           }
@@ -304,6 +304,152 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b17cd3a3e5_e658d4e8_20270102.png?v=e658d4e8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-264188bf70",
+          "name": "RÔ RÔ vs DŨNG MOI | 18:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-264188bf70",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-264188bf70",
+                  "name": "RÔ RÔ vs DŨNG MOI",
+                  "streams": [
+                    {
+                      "id": "st-264188bf70",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-264188bf70",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12170/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
+            "team_a": "RÔ RÔ",
+            "team_b": "DŨNG MOI",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798884879094_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798884879489_Screenshot%202026-11-19%20180418.png",
+            "time": "18:00:00",
+            "date": "02/01",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798887600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-264188bf70_5316f6b5_20270102.png?v=5316f6b5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-a9864407aa",
+          "name": "TÙNG KỀU vs CHÍ BÉ | 18:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a9864407aa",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a9864407aa",
+                  "name": "TÙNG KỀU vs CHÍ BÉ",
+                  "streams": [
+                    {
+                      "id": "st-a9864407aa",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a9864407aa",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12169/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
+            "team_a": "TÙNG KỀU",
+            "team_b": "CHÍ BÉ",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798884847969_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798884850478_Screenshot%202026-11-19%20180418.png",
+            "time": "18:00:00",
+            "date": "02/01",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798887600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a9864407aa_eb245c54_20270102.png?v=eb245c54",
             "width": 1600,
             "height": 1200
           }
@@ -523,79 +669,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4f9c6b9db6_8cfcd0d6_20270102.png?v=8cfcd0d6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-046b5c01d5",
-          "name": "Sunderland vs Hull City | 22:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-046b5c01d5",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-046b5c01d5",
-                  "name": "Sunderland vs Hull City",
-                  "streams": [
-                    {
-                      "id": "st-046b5c01d5",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-046b5c01d5",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12125/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Sunderland",
-            "team_b": "Hull City",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798801475945_Screenshot%202026-12-02%20163209.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798801493870_Screenshot%202026-12-18%20191713.png",
-            "time": "22:00:00",
-            "date": "02/01",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798902000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-046b5c01d5_63a96ae6_20270102.png?v=63a96ae6",
             "width": 1600,
             "height": 1200
           }
@@ -888,6 +961,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-aacd1653cb_184a88d9_20270102.png?v=184a88d9",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-046b5c01d5",
+          "name": "Sunderland vs Hull City | 22:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-046b5c01d5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-046b5c01d5",
+                  "name": "Sunderland vs Hull City",
+                  "streams": [
+                    {
+                      "id": "st-046b5c01d5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-046b5c01d5",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12125/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Sunderland",
+            "team_b": "Hull City",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798801475945_Screenshot%202026-12-02%20163209.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798801493870_Screenshot%202026-12-18%20191713.png",
+            "time": "22:00:00",
+            "date": "02/01",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798902000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-046b5c01d5_63a96ae6_20270102.png?v=63a96ae6",
             "width": 1600,
             "height": 1200
           }
