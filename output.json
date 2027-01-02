@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -90,38 +90,38 @@
           }
         },
         {
-          "id": "chtv-a36f72d06b",
-          "name": "VŨ QUÝ VINH vs HOÀNG DŨNG | 12:00 02/01",
+          "id": "chtv-0f2084606d",
+          "name": "CHEN Siming 陳思明 vs SHI Xin 石鑫 | BÚN CHÓ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-a36f72d06b",
+              "id": "src-0f2084606d",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-a36f72d06b",
-                  "name": "VŨ QUÝ VINH vs HOÀNG DŨNG",
+                  "id": "ct-0f2084606d",
+                  "name": "CHEN Siming 陳思明 vs SHI Xin 石鑫",
                   "streams": [
                     {
-                      "id": "st-a36f72d06b",
+                      "id": "st-0f2084606d",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-a36f72d06b",
-                          "name": "Stream",
+                          "id": "lnk-0f2084606d",
+                          "name": "BÚN CHÓ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12147/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12150/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -141,23 +141,23 @@
             }
           ],
           "org_metadata": {
-            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
-            "team_a": "VŨ QUÝ VINH",
-            "team_b": "HOÀNG DŨNG",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798732612232_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798732612232_Screenshot%202026-11-19%20180418.png",
-            "time": "12:00:00",
+            "league": "china",
+            "team_a": "CHEN Siming 陳思明",
+            "team_b": "SHI Xin 石鑫",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798861295271_Trung%20Qu%E1%BB%91c.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798861295091_Trung%20Qu%E1%BB%91c.png",
+            "time": "10:40:00",
             "date": "02/01",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798866000,
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1798861200,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a36f72d06b_71dad7a2_20270102.png?v=71dad7a2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f2084606d_dd859d3b_20270102.png?v=dd859d3b",
             "width": 1600,
             "height": 1200
           }
@@ -596,6 +596,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d21be603b8_efcfbb7f_20270102.png?v=efcfbb7f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-a36f72d06b",
+          "name": "VŨ QUÝ VINH vs HOÀNG DŨNG | 12:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a36f72d06b",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a36f72d06b",
+                  "name": "VŨ QUÝ VINH vs HOÀNG DŨNG",
+                  "streams": [
+                    {
+                      "id": "st-a36f72d06b",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a36f72d06b",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12147/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
+            "team_a": "VŨ QUÝ VINH",
+            "team_b": "HOÀNG DŨNG",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798732612232_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798732612232_Screenshot%202026-11-19%20180418.png",
+            "time": "12:00:00",
+            "date": "02/01",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798866000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a36f72d06b_71dad7a2_20270102.png?v=71dad7a2",
             "width": 1600,
             "height": 1200
           }
