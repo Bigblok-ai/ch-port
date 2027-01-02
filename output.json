@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -91,16 +91,16 @@
         },
         {
           "id": "chtv-3e713c99b7",
-          "name": "HOÀNG PT vs HẢI RÔ | 14:00 02/01",
+          "name": "HOÀNG PT vs HẢI RÔ | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -118,7 +118,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-3e713c99b7",
-                          "name": "Stream",
+                          "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live12153/index.m3u8",
@@ -148,6 +148,152 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1798870647559_Vi%E1%BB%87t%20Nam.png",
             "time": "14:00:00",
             "date": "02/01",
+            "blv": "Bỉm Sữa",
+            "is_live": true,
+            "time_sort": 1798873200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3e713c99b7_8277afcc_20270102.png?v=8277afcc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-a5fd9ea59f",
+          "name": "THANH NAM vs LONG TỄU | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a5fd9ea59f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a5fd9ea59f",
+                  "name": "THANH NAM vs LONG TỄU",
+                  "streams": [
+                    {
+                      "id": "st-a5fd9ea59f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a5fd9ea59f",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12159/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
+            "team_a": "THANH NAM",
+            "team_b": "LONG TỄU",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798872651783_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798872651422_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:00:00",
+            "date": "02/01",
+            "blv": "SÊ KÔÔ",
+            "is_live": true,
+            "time_sort": 1798873200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a5fd9ea59f_7218b2c8_20270102.png?v=7218b2c8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c7b6ba007f",
+          "name": "TKON vs VŨ QUÝ VINH | 14:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c7b6ba007f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c7b6ba007f",
+                  "name": "TKON vs VŨ QUÝ VINH",
+                  "streams": [
+                    {
+                      "id": "st-c7b6ba007f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c7b6ba007f",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12156/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
+            "team_a": "TKON",
+            "team_b": "VŨ QUÝ VINH",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798870742197_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798870742993_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:00:00",
+            "date": "02/01",
             "blv": "",
             "is_live": false,
             "time_sort": 1798873200,
@@ -157,7 +303,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3e713c99b7_8277afcc_20270102.png?v=8277afcc",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c7b6ba007f_c6075b83_20270102.png?v=c6075b83",
             "width": 1600,
             "height": 1200
           }
@@ -231,6 +377,79 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b982ae974c_8071bb0e_20270102.png?v=8071bb0e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-fa0978b7ad",
+          "name": "LINH TQ vs LÂM NGUYỄN | 14:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fa0978b7ad",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-fa0978b7ad",
+                  "name": "LINH TQ vs LÂM NGUYỄN",
+                  "streams": [
+                    {
+                      "id": "st-fa0978b7ad",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fa0978b7ad",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12158/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
+            "team_a": "LINH TQ",
+            "team_b": "LÂM NGUYỄN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798872208162_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798872208433_Vi%E1%BB%87t%20Nam.png",
+            "time": "14:00:00",
+            "date": "02/01",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798873200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fa0978b7ad_5199a482_20270102.png?v=5199a482",
             "width": 1600,
             "height": 1200
           }
@@ -377,152 +596,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2b8be74877_3125a1d3_20270102.png?v=3125a1d3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-c7b6ba007f",
-          "name": "TKON vs VŨ QUÝ VINH | 14:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c7b6ba007f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c7b6ba007f",
-                  "name": "TKON vs VŨ QUÝ VINH",
-                  "streams": [
-                    {
-                      "id": "st-c7b6ba007f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c7b6ba007f",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12156/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
-            "team_a": "TKON",
-            "team_b": "VŨ QUÝ VINH",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798870742197_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798870742993_Vi%E1%BB%87t%20Nam.png",
-            "time": "14:00:00",
-            "date": "02/01",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798873200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c7b6ba007f_c6075b83_20270102.png?v=c6075b83",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-fa0978b7ad",
-          "name": "LINH TQ vs LÂM NGUYỄN | 14:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fa0978b7ad",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-fa0978b7ad",
-                  "name": "LINH TQ vs LÂM NGUYỄN",
-                  "streams": [
-                    {
-                      "id": "st-fa0978b7ad",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fa0978b7ad",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12158/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
-            "team_a": "LINH TQ",
-            "team_b": "LÂM NGUYỄN",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798872208162_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798872208433_Vi%E1%BB%87t%20Nam.png",
-            "time": "14:00:00",
-            "date": "02/01",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798873200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fa0978b7ad_5199a482_20270102.png?v=5199a482",
             "width": 1600,
             "height": 1200
           }
