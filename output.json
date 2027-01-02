@@ -11,84 +11,11 @@
   "groups": [
     {
       "id": "cate_billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-bec46b6cc4",
-          "name": "BASETH MOCAIBAT vs ALEX (6,8,10) | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bec46b6cc4",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-bec46b6cc4",
-                  "name": "BASETH MOCAIBAT vs ALEX (6,8,10)",
-                  "streams": [
-                    {
-                      "id": "st-bec46b6cc4",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bec46b6cc4",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12183/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "BASETH MOCAIBAT",
-            "team_b": "ALEX (6,8,10)",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798895138942_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798895141687_Screenshot%202026-11-24%20165734.png",
-            "time": "20:05:00",
-            "date": "02/01",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1798895100,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-bec46b6cc4_ad780f81_20270102.png?v=ad780f81",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-434c4f9e28",
           "name": "AJ Manas vs Ado Tadique +2 | Tào A Man",
