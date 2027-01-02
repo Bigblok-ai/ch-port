@@ -672,6 +672,79 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-297df8dd04",
+          "name": "Espanyol vs Barcelona | 03:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-297df8dd04",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-297df8dd04",
+                  "name": "Espanyol vs Barcelona",
+                  "streams": [
+                    {
+                      "id": "st-297df8dd04",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-297df8dd04",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12179/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Espanyol",
+            "team_b": "Barcelona",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798886281667_Screenshot%202027-01-02%20173755.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798886291466_Screenshot%202026-12-02%20164056.png",
+            "time": "03:00:00",
+            "date": "03/01",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798920000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-297df8dd04_cf5eedd5_20270102.png?v=cf5eedd5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
